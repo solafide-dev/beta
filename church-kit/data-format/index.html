@@ -1,0 +1,543 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The data format · ChurchKit · Sola Fide</title><meta name="description" content="Free software that helps an AI agent take on a church's weekly work: posting sermons and clips, making bulletins and slides, organizing songs, getting approvals, and keeping up with events, retreats and building maintenance."><meta name="theme-color" content="#070707"><meta name="color-scheme" content="dark"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://beta.solafide.dev/church-kit/data-format/"><meta property="og:title" content="The data format · ChurchKit · Sola Fide"><meta property="og:description" content="Free software that helps an AI agent take on a church's weekly work: posting sermons and clips, making bulletins and slides, organizing songs, getting approvals, and keeping up with events, retreats and building maintenance."><meta property="og:url" content="https://beta.solafide.dev/church-kit/data-format/"><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Mark.C5EacCSS.css"><link rel="stylesheet" href="/_astro/600.3ONRQ5RP.css"><link rel="stylesheet" href="/_astro/Docs.l00b3Ah-.css"></head><body><p class="beta">Draft. The real site is <a href="https://solafide.dev">solafide.dev</a>.</p><header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" aria-hidden="true"><path class="edge" stroke-width="2" d="M50 4 96 50 50 96 4 50Z"></path><path class="edge" stroke-width="0.8" d="M50 14 86 50 50 86 14 50Z"></path><g stroke-width="2.6"><path class="dim" d="M41.3 67 20.6 55"></path><path class="dim" d="M45 63.3 32 40.8"></path><path class="lit" d="M50 62V24"></path><path class="dim" d="M55 63.3 68 40.8"></path><path class="dim" d="M58.7 67 79.4 55"></path></g></svg><span>Sola Fide</span></a><a class="repo" href="https://github.com/solafide-dev/church-kit">GitHub</a></header><div class="shell"><nav class="side" aria-label="Everything on this site"><details class="menu" open><summary>Menu</summary><form class="search" role="search" data-search><input type="search" name="q" placeholder="Search this site" aria-label="Search this site" autocomplete="off" spellcheck="false"></form><a class="home" href="/documentation/">Documentation</a><details class="proj"><summary>What We Confess</summary><a class="over" href="/what-we-confess/">What We Confess</a><a class="over" href="/creeds-and-confessions/">Creeds and confessions</a><details class="grp"><summary>The creeds</summary><ol><li><a href="/creeds-and-confessions/apostles-creed/">The Apostles&#39; Creed</a></li><li><a href="/creeds-and-confessions/nicene-creed/">The Nicene Creed</a></li><li><a href="/creeds-and-confessions/chalcedonian-definition/">The Definition of Chalcedon</a></li><li><a href="/creeds-and-confessions/athanasian-creed/">The Athanasian Creed</a></li></ol></details><details class="grp"><summary>The Westminster Standards</summary><ol><li><a href="/creeds-and-confessions/westminster-confession/">The Westminster Confession</a></li><li><a href="/creeds-and-confessions/westminster-shorter-catechism/">The Shorter Catechism</a></li><li><a href="/creeds-and-confessions/westminster-larger-catechism/">The Larger Catechism</a></li></ol></details><details class="grp"><summary>The Second London Baptist Confession</summary><ol><li><a href="/creeds-and-confessions/london-baptist-1689/">The London Baptist Confession of 1689</a></li></ol></details><details class="grp"><summary>The Three Forms of Unity</summary><ol><li><a href="/creeds-and-confessions/belgic-confession/">The Belgic Confession</a></li><li><a href="/creeds-and-confessions/heidelberg-catechism/">The Heidelberg Catechism</a></li><li><a href="/creeds-and-confessions/canons-of-dort/">The Canons of Dort</a></li></ol></details></details><details class="proj" open><summary>ChurchKit</summary><a class="over" href="/church-kit/">Overview</a><details class="grp"><summary>Start here</summary><ol><li><a href="/church-kit/ideas/">What you could do with it</a></li><li><a href="/church-kit/start/">Start here</a></li><li><a href="/church-kit/ai-agents/">Working with an AI agent</a></li><li><a href="/church-kit/for-the-agent/">For the agent: the details</a></li><li><a href="/church-kit/under-the-hood/">Under the hood</a></li><li><a href="/church-kit/by-yourself/">Set up by yourself</a></li></ol></details><details class="grp"><summary>Sermons every week</summary><ol><li><a href="/church-kit/automate-the-week/">Automate the whole week</a></li><li><a href="/church-kit/early-in-the-week/">Early in the week</a></li><li><a href="/church-kit/from-drive/">The week from a Drive folder</a></li><li><a href="/church-kit/from-a-live-stream/">A sermon video from your live stream</a></li><li><a href="/church-kit/podcast-to-video/">Add video to your podcast</a></li><li><a href="/church-kit/publishing/">Posting your sermons</a></li></ol></details><details class="grp"><summary>Sermons you already have</summary><ol><li><a href="/church-kit/website-from-posts/">A website from what you already post</a></li><li><a href="/church-kit/old-recordings/">Put years of old recordings online</a></li><li><a href="/church-kit/fill-the-gaps/">Fill the gaps</a></li><li><a href="/church-kit/fixing-things/">Fixing things</a></li></ol></details><details class="grp"><summary>Clips</summary><ol><li><a href="/church-kit/clips/">Clips</a></li><li><a href="/church-kit/clips-look/">How a clip looks</a></li><li><a href="/church-kit/clips-in-detail/">Clips in detail</a></li></ol></details><details class="grp"><summary>Sunday services</summary><ol><li><a href="/church-kit/bulletin/">Make a bulletin</a></li><li><a href="/church-kit/orders-of-service/">Orders of service</a></li><li><a href="/church-kit/songs/">Songs</a></li></ol></details><details class="grp"><summary>Branding</summary><ol><li><a href="/church-kit/design-language/">Your church&#39;s look</a></li></ol></details><details class="grp"><summary>People and approvals</summary><ol><li><a href="/church-kit/people/">People</a></li></ol></details><details class="grp"><summary>Everything else you do</summary><ol><li><a href="/church-kit/data-types/">Keeping track of anything else</a></li><li><a href="/church-kit/your-own-flow/">Your own flow</a></li><li><a href="/church-kit/looking-after-flows/">Looking after your flows</a></li><li><a href="/church-kit/custom/">Build your own</a></li><li><a href="/church-kit/reports/">Report a problem, share what you built</a></li></ol></details><details class="grp"><summary>Keep it running</summary><ol><li><a href="/church-kit/on-a-schedule/">Running it on a schedule</a></li><li><a href="/church-kit/saving/">Saving the church&#39;s work</a></li><li><a href="/church-kit/updating/">Updating</a></li></ol></details><details class="grp" open><summary>Reference</summary><ol><li><a href="/church-kit/how-it-works/">How it fits together</a></li><li><a href="/church-kit/flows/">Flows</a></li><li><a href="/church-kit/settings/">Settings</a></li><li><a href="/church-kit/providers-and-ways-in/">Providers and ways in</a></li><li><a href="/church-kit/checks/">Checks</a></li><li><a href="/church-kit/data-format/" aria-current="page">The data format</a></li><li><a href="/church-kit/tools/">The tools</a></li><li><a href="/church-kit/tasks/">Pieces and tasks</a></li></ol></details><details class="grp"><summary>Services you can connect</summary><ol><li><a href="/church-kit/providers/">The providers</a></li><li><a href="/church-kit/providers/github/">GitHub</a></li><li><a href="/church-kit/providers/github-pages/">GitHub Pages</a></li><li><a href="/church-kit/providers/church-website/">The church&#39;s own website</a></li><li><a href="/church-kit/providers/youtube/">YouTube</a></li><li><a href="/church-kit/providers/spotify/">Spotify</a></li><li><a href="/church-kit/providers/facebook/">Facebook</a></li><li><a href="/church-kit/providers/podcast/">A podcast&#39;s feed</a></li><li><a href="/church-kit/providers/drive/">Google Drive</a></li><li><a href="/church-kit/providers/folder/">A folder</a></li><li><a href="/church-kit/providers/churchtrac/">ChurchTrac</a></li><li><a href="/church-kit/providers/email/">Email</a></li><li><a href="/church-kit/providers/muse-network/">Muse Network</a></li><li><a href="/church-kit/providers/chat/">The agent&#39;s own chat</a></li><li><a href="/church-kit/providers/agent/">The church&#39;s agent</a></li><li><a href="/church-kit/providers/gemini/">Google Gemini</a></li></ol></details><details class="grp"><summary>Under the hood</summary><ol><li><a href="/church-kit/under-the-hood/a-steps-states/">A step&#39;s states and order</a></li><li><a href="/church-kit/under-the-hood/agent-jobs/">A job for the agent, and how its answer is checked</a></li><li><a href="/church-kit/under-the-hood/asking-several-ways/">Asking several ways</a></li><li><a href="/church-kit/under-the-hood/checks/">The checks</a></li><li><a href="/church-kit/under-the-hood/clips/">Clips</a></li><li><a href="/church-kit/under-the-hood/contracts/">Pieces, tasks and tools as contracts</a></li><li><a href="/church-kit/under-the-hood/cutting/">Cutting a sermon from a service</a></li><li><a href="/church-kit/under-the-hood/days/">A day for a post</a></li><li><a href="/church-kit/under-the-hood/designs/">Cards and designs</a></li><li><a href="/church-kit/under-the-hood/done-again/">What is done again when something changes</a></li><li><a href="/church-kit/under-the-hood/every-command/">What every command does</a></li><li><a href="/church-kit/under-the-hood/faults-and-reports/">Faults and reports</a></li><li><a href="/church-kit/under-the-hood/for-the-church-as-a-whole/">Work for the church as a whole</a></li><li><a href="/church-kit/under-the-hood/history-and-sources/">History and who gave what</a></li><li><a href="/church-kit/under-the-hood/how-an-agent-comes-to-the-kit/">How an agent comes to the kit</a></li><li><a href="/church-kit/under-the-hood/how-work-moves/">How work moves</a></li><li><a href="/church-kit/under-the-hood/keys-and-sign-ins/">Keys and sign-ins</a></li><li><a href="/church-kit/under-the-hood/looking-after-flows/">Looking after flows</a></li><li><a href="/church-kit/under-the-hood/make-and-send/">Make and send</a></li><li><a href="/church-kit/under-the-hood/no-answer/">No answer</a></li><li><a href="/church-kit/under-the-hood/own-types-and-tools/">A church&#39;s own types, tools and checks</a></li><li><a href="/church-kit/under-the-hood/owner-and-admins/">The owner and the admins</a></li><li><a href="/church-kit/under-the-hood/people-titles-and-roles/">People, titles and roles</a></li><li><a href="/church-kit/under-the-hood/posting/">Posting, and never twice</a></li><li><a href="/church-kit/under-the-hood/private-and-public/">What is private and what is public</a></li><li><a href="/church-kit/under-the-hood/providers/">Providers, ways in, and falling back</a></li><li><a href="/church-kit/under-the-hood/records-and-files/">Records and files</a></li><li><a href="/church-kit/under-the-hood/reminders-and-schedules/">Reminders and schedules</a></li><li><a href="/church-kit/under-the-hood/saving/">Saving, and GitHub&#39;s own runs</a></li><li><a href="/church-kit/under-the-hood/songs-and-services/">Songs, services and what is made of them</a></li><li><a href="/church-kit/under-the-hood/sound-and-video/">Sound and video</a></li><li><a href="/church-kit/under-the-hood/taking-in-a-version/">Taking in a version</a></li><li><a href="/church-kit/under-the-hood/the-flow-file/">The flow file</a></li><li><a href="/church-kit/under-the-hood/the-life-of-a-question/">The life of a question</a></li><li><a href="/church-kit/under-the-hood/transcribing/">Transcribing</a></li><li><a href="/church-kit/under-the-hood/two-at-once-and-dying/">Two at once, and one that dies</a></li><li><a href="/church-kit/under-the-hood/website/">The sermon website, from the data to online</a></li><li><a href="/church-kit/under-the-hood/what-a-report-leaves-out/">What a report leaves out</a></li><li><a href="/church-kit/under-the-hood/what-an-agent-writes-down/">What an agent writes down</a></li><li><a href="/church-kit/under-the-hood/what-an-update-replaces/">What an update replaces</a></li><li><a href="/church-kit/under-the-hood/what-the-agent-checks-itself/">What the agent checks itself</a></li><li><a href="/church-kit/under-the-hood/what-was-agreed-to/">What was agreed to, and a change that waits</a></li><li><a href="/church-kit/under-the-hood/who-may-ask-for-what/">Who may ask for what</a></li></ol></details><details class="grp"><summary>Under the hood: commands</summary><ol><li><a href="/church-kit/under-the-hood/commands/agree/">churchkit agree</a></li><li><a href="/church-kit/under-the-hood/commands/answer/">churchkit answer</a></li><li><a href="/church-kit/under-the-hood/commands/ask/">churchkit ask</a></li><li><a href="/church-kit/under-the-hood/commands/asked/">churchkit asked</a></li><li><a href="/church-kit/under-the-hood/commands/build/">churchkit build</a></li><li><a href="/church-kit/under-the-hood/commands/check/">churchkit check</a></li><li><a href="/church-kit/under-the-hood/commands/checks/">churchkit checks</a></li><li><a href="/church-kit/under-the-hood/commands/clips/">churchkit clips</a></li><li><a href="/church-kit/under-the-hood/commands/design/">churchkit design</a></li><li><a href="/church-kit/under-the-hood/commands/do/">churchkit do</a></li><li><a href="/church-kit/under-the-hood/commands/edges/">churchkit edges</a></li><li><a href="/church-kit/under-the-hood/commands/fetch/">churchkit fetch</a></li><li><a href="/church-kit/under-the-hood/commands/find/">churchkit find</a></li><li><a href="/church-kit/under-the-hood/commands/flows/">churchkit flows</a></li><li><a href="/church-kit/under-the-hood/commands/go/">churchkit go</a></li><li><a href="/church-kit/under-the-hood/commands/join/">churchkit join</a></li><li><a href="/church-kit/under-the-hood/commands/leave/">churchkit leave</a></li><li><a href="/church-kit/under-the-hood/commands/make/">churchkit make</a></li><li><a href="/church-kit/under-the-hood/commands/map/">churchkit map</a></li><li><a href="/church-kit/under-the-hood/commands/may/">churchkit may</a></li><li><a href="/church-kit/under-the-hood/commands/migrate/">churchkit migrate</a></li><li><a href="/church-kit/under-the-hood/commands/next/">churchkit next</a></li><li><a href="/church-kit/under-the-hood/commands/note/">churchkit note</a></li><li><a href="/church-kit/under-the-hood/commands/pass/">churchkit pass</a></li><li><a href="/church-kit/under-the-hood/commands/people/">churchkit people</a></li><li><a href="/church-kit/under-the-hood/commands/pieces/">churchkit pieces</a></li><li><a href="/church-kit/under-the-hood/commands/place/">churchkit place</a></li><li><a href="/church-kit/under-the-hood/commands/plan/">churchkit plan</a></li><li><a href="/church-kit/under-the-hood/commands/provider/">churchkit provider</a></li><li><a href="/church-kit/under-the-hood/commands/providers/">churchkit providers</a></li><li><a href="/church-kit/under-the-hood/commands/pull/">churchkit pull</a></li><li><a href="/church-kit/under-the-hood/commands/reference/">churchkit reference</a></li><li><a href="/church-kit/under-the-hood/commands/remind/">churchkit remind</a></li><li><a href="/church-kit/under-the-hood/commands/report/">churchkit report</a></li><li><a href="/church-kit/under-the-hood/commands/requests/">churchkit requests</a></li><li><a href="/church-kit/under-the-hood/commands/run/">churchkit run</a></li><li><a href="/church-kit/under-the-hood/commands/save/">churchkit save</a></li><li><a href="/church-kit/under-the-hood/commands/save-order/">churchkit save-order</a></li><li><a href="/church-kit/under-the-hood/commands/send/">churchkit send</a></li><li><a href="/church-kit/under-the-hood/commands/serving/">churchkit serving</a></li><li><a href="/church-kit/under-the-hood/commands/set/">churchkit set</a></li><li><a href="/church-kit/under-the-hood/commands/setup/">churchkit setup</a></li><li><a href="/church-kit/under-the-hood/commands/show/">churchkit show</a></li><li><a href="/church-kit/under-the-hood/commands/skills/">churchkit skills</a></li><li><a href="/church-kit/under-the-hood/commands/songs/">churchkit songs</a></li><li><a href="/church-kit/under-the-hood/commands/start/">churchkit start</a></li><li><a href="/church-kit/under-the-hood/commands/tasks/">churchkit tasks</a></li><li><a href="/church-kit/under-the-hood/commands/tell/">churchkit tell</a></li><li><a href="/church-kit/under-the-hood/commands/tool/">churchkit tool</a></li><li><a href="/church-kit/under-the-hood/commands/tools/">churchkit tools</a></li><li><a href="/church-kit/under-the-hood/commands/transcripts/">churchkit transcripts</a></li><li><a href="/church-kit/under-the-hood/commands/unset/">churchkit unset</a></li><li><a href="/church-kit/under-the-hood/commands/update/">churchkit update</a></li><li><a href="/church-kit/under-the-hood/commands/use/">churchkit use</a></li><li><a href="/church-kit/under-the-hood/commands/version/">churchkit version</a></li><li><a href="/church-kit/under-the-hood/commands/who/">churchkit who</a></li></ol></details><details class="grp"><summary>Under the hood: providers</summary><ol><li><a href="/church-kit/under-the-hood/providers/agent/">The provider agent</a></li><li><a href="/church-kit/under-the-hood/providers/chat/">The provider chat</a></li><li><a href="/church-kit/under-the-hood/providers/church-website/">The provider church-website</a></li><li><a href="/church-kit/under-the-hood/providers/churchtrac/">The provider churchtrac</a></li><li><a href="/church-kit/under-the-hood/providers/drive/">The provider drive</a></li><li><a href="/church-kit/under-the-hood/providers/email/">The provider email</a></li><li><a href="/church-kit/under-the-hood/providers/facebook/">The provider facebook</a></li><li><a href="/church-kit/under-the-hood/providers/folder/">The provider folder</a></li><li><a href="/church-kit/under-the-hood/providers/gemini/">The provider gemini</a></li><li><a href="/church-kit/under-the-hood/providers/github/">The provider github</a></li><li><a href="/church-kit/under-the-hood/providers/github-pages/">The provider github-pages</a></li><li><a href="/church-kit/under-the-hood/providers/muse-network/">The provider muse-network</a></li><li><a href="/church-kit/under-the-hood/providers/podcast/">The provider podcast</a></li><li><a href="/church-kit/under-the-hood/providers/spotify/">The provider spotify</a></li><li><a href="/church-kit/under-the-hood/providers/youtube/">The provider youtube</a></li></ol></details></details><details class="proj"><summary>Sermon Indexer</summary><a class="over" href="/sermon-indexer/">Overview</a><details class="grp"><summary>Getting started</summary><ol><li><a href="/sermon-indexer/beside-what-you-have/">Add it beside what your church already does</a></li><li><a href="/sermon-indexer/online/">Putting it online</a></li></ol></details><details class="grp"><summary>Making it yours</summary><ol><li><a href="/sermon-indexer/look/">Making it look like your church</a></li><li><a href="/sermon-indexer/inside/">Inside the church&#39;s own website</a></li><li><a href="/sermon-indexer/players/">Listening and watching</a></li><li><a href="/sermon-indexer/scripture/">Scripture on the site</a></li><li><a href="/sermon-indexer/sections/">Sections of your own</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/sermon-indexer/data/">The data it reads</a></li><li><a href="/sermon-indexer/form/">The pages without a frame</a></li><li><a href="/sermon-indexer/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Rafters</summary><a class="over" href="/rafters/">Overview</a></details><details class="proj"><summary>VivaVox</summary><a class="over" href="/vivavox/">Overview</a><details class="grp"><summary>Guides</summary><ol><li><a href="/vivavox/freeshow/">Starting and stopping from FreeShow</a></li></ol></details></details><details class="proj"><summary>ExAuditu</summary><a class="over" href="/exauditu/">Overview</a><details class="grp"><summary>The guides</summary><ol><li><a href="/exauditu/getting-started/">Getting started</a></li><li><a href="/exauditu/audio-sources/">Audio sources</a></li><li><a href="/exauditu/speech-engines/">Speech engines</a></li><li><a href="/exauditu/bible-plugin/">The Bible plugin</a></li><li><a href="/exauditu/phrases-plugin/">The Phrases plugin</a></li><li><a href="/exauditu/actions/">Actions</a></li><li><a href="/exauditu/settings-file/">The settings file</a></li><li><a href="/exauditu/command-line/">The command line</a></li><li><a href="/exauditu/writing-a-plugin/">Writing a plugin</a></li><li><a href="/exauditu/troubleshooting/">When something goes wrong</a></li></ol></details><details class="grp"><summary>More</summary><ol><li><a href="/exauditu/readme/">ExAuditu&#39;s guides</a></li><li><a href="/exauditu/reference/plugins/">Plugins and their details</a></li><li><a href="/exauditu/reference/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Study</summary><a class="over" href="/about-study/">Overview</a><details class="grp"><summary>Using it</summary><ol><li><a href="/about-study/using/">Using Study</a></li></ol></details><details class="grp"><summary>The data</summary><ol><li><a href="/about-study/sources/">Sources and licenses</a></li><li><a href="/about-study/data/">The data files</a></li></ol></details><details class="grp"><summary>Working on it</summary><ol><li><a href="/about-study/building/">Building Study</a></li></ol></details></details><details class="proj"><summary>Lectern</summary><a class="over" href="/lectern/">Overview</a></details><details class="proj"><summary>Scriptorium</summary><a class="over" href="/scriptorium/">Overview</a></details></details><script>
+        if (matchMedia('(max-width: 52rem)').matches) document.currentScript.previousElementSibling.open = false;
+      </script></nav><main class="doc"><section class="results" data-results hidden aria-live="polite"></section><div data-page><article class="prose" data-pagefind-body data-pagefind-meta="project:ChurchKit"><h1 id="the-data-format">The data format</h1>
+<p>This page is for programmers. It describes every file in <code>data/</code>, in case you’re writing a tool or connecting a system of your own. This is
+data format 3.</p>
+<p>You don’t need any of this to correct a sermon. Use <code>churchkit set</code> for that
+(<a href="/church-kit/fixing-things/">Fixing things</a>). To see what’s saved for one sermon, run <code>churchkit show SERMON</code>.</p>
+<pre><code>data/
+  kit.json                         the format: {"format": 3}
+  topics.json                      the church's list of topics
+  sermons/&#x3C;id>.json                a sermon: what lasts
+  transcripts/&#x3C;id>.json            its transcript
+  pictures/&#x3C;id>.jpg                its picture
+  services/&#x3C;id>.json               an order of service
+  songs/&#x3C;id>.json                  a song
+  saved-orders/&#x3C;id>.json           an order that services begin from
+  clips/&#x3C;id>.json                  a clip of a sermon
+  people/&#x3C;id>.json                 a person: their titles, and how they are reached
+  agreed/                          how flows, settings, titles and ways were when somebody who may said yes, a file for each; and each word given
+  agreed-&#x3C;provider or tool>.json   the same, of a setting that the website is sent by
+  custom-&#x3C;type>/&#x3C;id>.json          a record of a type of the church's own
+  progress/&#x3C;type>/&#x3C;id>.json        the work still being done on one of them
+work/
+  &#x3C;id>/                            a sermon's recording, video and subtitles
+  &#x3C;type>/&#x3C;id>/                     the files made from anything else, such as a bulletin
+</code></pre>
+<p><code>data/</code> is saved in the church’s repository. <code>work/</code> stays on the computer. The records are UTF-8 JSON.
+<code>churchkit check</code> checks every file and doesn’t change anything. The shape of each piece is a JSON Schema in
+<code>contracts/pieces/</code>, and <code>churchkit pieces --schema</code> prints them all.</p>
+<p><strong>A sermon has two files.</strong> The record has everything that lasts: what the sermon is, where its recording
+is, what was posted, where each detail came from, and its history. The progress file has the work that’s still going
+on: which flows the sermon is on, which steps are done, the working files, and any posts that haven’t gone out yet. When
+the last flow is finished, ChurchKit deletes the progress file and adds a line to the record’s history.</p>
+<h2 id="the-least-a-sermon-needs">The least a sermon needs</h2>
+<pre><code class="language-json">{
+ "id": "2026-03-08-the-good-shepherd",
+ "type": "sermon",
+ "title": "The Good Shepherd",
+ "date": "2026-03-08",
+ "public": true,
+ "media": [
+  {"id": "podcast", "at": "podcast", "kind": "audio", "url": "https://example.org/41", "file_url": "https://example.org/41.mp3"}
+ ]
+}
+</code></pre>
+<p>That’s enough for a page on the website. Use ChurchKit’s commands instead of writing files yourself, if you can. They check
+the format and record where each detail came from. If your program does write files, run <code>churchkit check</code> afterward.</p>
+<h2 id="a-sermon">A sermon</h2>
+<pre><code class="language-json">{
+ "id": "2026-03-08-the-good-shepherd",
+ "type": "sermon",
+ "title": "The Good Shepherd",
+ "date": "2026-03-08",
+ "speaker": "John Smith",
+ "passage": "John 10:1-18",
+ "summary": "In this sermon on John 10, John shows ...",
+ "topics": ["Who Jesus Is", "Assurance of Salvation"],
+ "sections": [
+  {"topic": "The Gospel", "start": 1412, "end": 1630, "note": "The shepherd lays down his life"}
+ ],
+ "picture": {"file": "pictures/2026-03-08-the-good-shepherd.jpg"},
+ "public": true,
+ "media": [
+  {"id": "stream", "at": "youtube", "kind": "video", "url": "https://www.youtube.com/watch?v=zyx987WVU_1", "duration": 5400, "sermon_bounds": {"start": 1680, "end": 4092.5}, "play": false},
+  {"id": "youtube", "at": "youtube", "kind": "video", "url": "https://www.youtube.com/watch?v=abc123XYZ_0", "id_there": "abc123XYZ_0", "duration": 2412.5, "sermon_bounds": {"start": 0, "end": 2412.5}}
+ ],
+ "transcript": {"file": "transcripts/2026-03-08-the-good-shepherd.json", "model": "large-v3-turbo", "duration": 2412.4, "made": "sha256:...", "timed_on": "youtube"},
+ "posts": [
+  {"at": "youtube", "when": "2026-03-08T18:20:00+00:00", "media": "youtube", "title": "The Good Shepherd | John 10:1-18", "words": "The words under the video."},
+  {"at": "facebook", "when": "2026-03-08T18:24:00+00:00", "url": "https://www.facebook.com/100064/posts/122", "title": "The Good Shepherd", "words": "This Sunday ..."}
+ ],
+ "sources": {
+  "summary": {"by": "agent", "tool": "read-transcript", "at": "2026-03-08T17:52:00+00:00", "kit": "0.8.0", "model": "agent"},
+  "media.youtube": {"by": "agent", "tool": "post", "at": "2026-03-08T18:20:00+00:00", "kit": "0.8.0"}
+ },
+ "history": [
+  {"at": "2026-03-08T17:40:00+00:00", "kit": "0.8.0", "what": "made", "by": "person", "tool": "take-in"},
+  {"at": "2026-03-08T18:25:00+00:00", "kit": "0.8.0", "what": "finished", "flow": "weekly", "approved": [{"step": "approve", "by": "the pastor", "at": "2026-03-08T18:05:00+00:00", "note": "by email"}], "steps": ["take-in", "read", "approve", "youtube", "facebook", "publish"]}
+ ]
+}
+</code></pre>
+<h3 id="what-it-is">What it is</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>The name of its files, and the last part of its web address: the date and the title, in lower case with hyphens. It never changes once the sermon is public. If two sermons have the same day and title, the second one ends in <code>-2</code>. A sermon with no title yet uses <code>sermon</code> instead, and gets its real id when you add the title.</td>
+</tr>
+<tr>
+<td><code>type</code></td>
+<td><code>"sermon"</code>.</td>
+</tr>
+<tr>
+<td><code>title</code>, <code>date</code>, <code>speaker</code></td>
+<td>The title, the day (in the church’s time zone), and who preached.</td>
+</tr>
+<tr>
+<td><code>passage</code></td>
+<td><code>"Ephesians 6:10-20"</code>. Separate several passages with <code>"; "</code>, and more verses from the same chapter with a comma: <code>"Isaiah 54:7-8, 10"</code>.</td>
+</tr>
+<tr>
+<td><code>topical</code></td>
+<td><code>true</code> if the sermon draws on several passages instead of being preached from one.</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>The church’s own description, as it was posted.</td>
+</tr>
+<tr>
+<td><code>summary</code>, <code>topics</code>, <code>sections</code></td>
+<td>A short summary that comes only from the transcript; the sermon’s topics, using names from <code>data/topics.json</code>; and which parts of the sermon cover each topic, in seconds.</td>
+</tr>
+<tr>
+<td><code>picture</code></td>
+<td><code>file</code>, a copy inside <code>data/</code> of at most about 400 KB, or <code>url</code>, an <code>https://</code> address.</td>
+</tr>
+<tr>
+<td><code>ai_content</code></td>
+<td><code>true</code> if the recording was made or altered with AI, such as a test sermon with an AI voice. YouTube posts then say so.</td>
+</tr>
+<tr>
+<td><code>public</code></td>
+<td>Whether the website can show it. See <a href="#when-it-is-on-the-website">below</a>.</td>
+</tr>
+<tr>
+<td><code>note</code></td>
+<td>A note shown under the transcript: “The recording ends early.”</td>
+</tr>
+<tr>
+<td><code>transcript</code></td>
+<td>The name of the transcript file, the <code>model</code> that made it, its <code>duration</code>, a fingerprint of the words as ChurchKit wrote them (<code>made</code>), and <code>timed_on</code>, the copy of the recording that its times match.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="where-the-recording-exists-media">Where the recording exists: <code>media</code></h3>
+<p>There’s one entry for each copy of the recording: a livestream, a podcast episode, a video, or the original in a folder.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>The name of this copy: <code>"stream"</code>, <code>"youtube"</code>, <code>"podcast"</code>.</td>
+</tr>
+<tr>
+<td><code>at</code></td>
+<td>Where it is: <code>"youtube"</code>, <code>"spotify"</code>, <code>"podcast"</code>, <code>"drive"</code>, or any other name.</td>
+</tr>
+<tr>
+<td><code>kind</code></td>
+<td><code>"audio"</code> or <code>"video"</code>.</td>
+</tr>
+<tr>
+<td><code>url</code></td>
+<td>The page where a person can open it.</td>
+</tr>
+<tr>
+<td><code>file_url</code>, <code>bytes</code></td>
+<td>The address of the audio file itself, so the website can play it, and its size.</td>
+</tr>
+<tr>
+<td><code>id_there</code></td>
+<td>That site’s own id for it.</td>
+</tr>
+<tr>
+<td><code>duration</code></td>
+<td>How long the whole file is, in seconds.</td>
+</tr>
+<tr>
+<td><code>sermon_bounds</code></td>
+<td>Where the sermon starts and ends in this file: <code>start</code> and <code>end</code>, in seconds. If the file is just the sermon, that’s 0 and the last second.</td>
+</tr>
+<tr>
+<td><code>shift</code></td>
+<td>How many seconds later this copy’s times are than the transcript’s. It’s only there if the two <code>start</code> times don’t already show that.</td>
+</tr>
+<tr>
+<td><code>play</code></td>
+<td><code>false</code> if the website shouldn’t play it, because it was taken down, made private, or is only for the church.</td>
+</tr>
+</tbody>
+</table>
+<p>ChurchKit works out the sermon’s length from these entries, and where to start playing a recording of the whole
+service. It doesn’t save either one anywhere else.</p>
+<h3 id="the-day-it-goes-out-goes_out">The day it goes out: <code>goes_out</code></h3>
+<p>A date, with or without a time, in the church’s time zone: <code>"2026-12-28"</code>, <code>"2026-12-28 18:00"</code>. The posting steps wait for it. Without one, a sermon or clip doesn’t wait.</p>
+<h3 id="where-it-goes-goes_to">Where it goes: <code>goes_to</code></h3>
+<p>A list of places, <code>["facebook", "facebook-story"]</code>, using the names from the posting steps. Without it, the sermon or clip goes everywhere its flow posts.</p>
+<h3 id="what-was-put-out-posts">What was put out: <code>posts</code></h3>
+<p>There’s one entry for each post. ChurchKit checks this list before it posts anything, so nothing gets
+posted twice.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>at</code></td>
+<td>The place, using the name in the church’s flow.</td>
+</tr>
+<tr>
+<td><code>when</code></td>
+<td>When it was posted, with the time zone.</td>
+</tr>
+<tr>
+<td><code>media</code></td>
+<td>The <code>id</code> of the copy in the post. If the post only had a link, this is left out.</td>
+</tr>
+<tr>
+<td><code>url</code>, <code>id_there</code></td>
+<td>The post’s address and that site’s id for it, if they’re different from the copy’s.</td>
+</tr>
+<tr>
+<td><code>title</code>, <code>words</code></td>
+<td>The title and text of the post.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="who-gave-what-sources">Who gave what: <code>sources</code></h3>
+<p>There’s one entry for each detail. For example, <code>media.youtube</code> is one copy of the recording, <code>media.youtube.sermon_bounds</code> is where the sermon is
+in it, <code>posts.facebook</code> is one post, and <code>posts.facebook.words</code> is its text.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>by</code></td>
+<td><code>"person"</code>, <code>"agent"</code> (an agent, or a language model) or <code>"tool"</code> (a program).</td>
+</tr>
+<tr>
+<td><code>tool</code>, <code>model</code></td>
+<td>The tool, and the model if one answered. The tool <code>measure</code> means ChurchKit only measured the file. <code>shift</code> means it worked out the value from another copy.</td>
+</tr>
+<tr>
+<td><code>at</code>, <code>kit</code></td>
+<td>When, and which version of ChurchKit.</td>
+</tr>
+<tr>
+<td><code>was</code></td>
+<td>The old value, if it’s short and a tool replaced another tool’s.</td>
+</tr>
+</tbody>
+</table>
+<p>Three rules:</p>
+<ul>
+<li><strong>If a detail has no entry, a person entered it.</strong> So a file you write by hand doesn’t need <code>sources</code>.</li>
+<li><strong>A tool or an agent never replaces what a person entered.</strong> ChurchKit tells you when it keeps a person’s version.</li>
+<li><strong>A tool, an agent or a person can replace what a tool entered.</strong></li>
+</ul>
+<p>There’s one exception: a job that’s meant to change something. Cutting a recording, for example, adjusts the
+times in the transcript. The transcript still counts as the person’s.</p>
+<h3 id="what-has-happened-to-it-history">What has happened to it: <code>history</code></h3>
+<p>A list of events, oldest first. ChurchKit only adds to it and never rewrites it.</p>
+<table>
+<thead>
+<tr>
+<th><code>what</code></th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>made</code></td>
+<td>The record was started.</td>
+</tr>
+<tr>
+<td><code>finished</code></td>
+<td>It finished a flow. This has the <code>flow</code>, the <code>steps</code> that were done, who <code>approved</code> it and when, details about the recording (<code>recording</code>), and any text that was never posted (<code>unsent</code>). If the pause named people, it also has who was asked and what they answered.</td>
+</tr>
+<tr>
+<td><code>left</code></td>
+<td>It was taken off a <code>flow</code> before it finished, or the flow lost a step while it was on it (<code>still_on</code>, and the <code>note</code> says which). This has the <code>steps</code> that were done, who <code>approved</code> them, and what was <code>asked</code> and never settled.</td>
+</tr>
+<tr>
+<td><code>changed</code></td>
+<td>Something changed after that: which <code>parts</code>, what it <code>was</code> if that’s short, and a <code>note</code> that says why.</td>
+</tr>
+<tr>
+<td><code>repaired</code></td>
+<td>Something was repaired, such as a transcript that was made again.</td>
+</tr>
+<tr>
+<td><code>moved</code></td>
+<td>It was converted to a newer data format.</td>
+</tr>
+<tr>
+<td><code>noted</code></td>
+<td>Someone added a note (<code>churchkit note</code>).</td>
+</tr>
+</tbody>
+</table>
+<p>Normal weekly steps don’t add anything here. You’ll find those in <code>sources</code>.</p>
+<h3 id="when-it-is-on-the-website">When it is on the website</h3>
+<p><code>public</code> becomes <code>true</code> when someone approves the sermon at the pause in its flow, or right away if the flow has no pause. If a
+person sets it, it stays that way. <code>public: false</code> keeps the sermon off the website, and nobody is asked to work on it. If ChurchKit can’t
+read the flow’s file, it doesn’t change <code>public</code>.</p>
+<p>The website then shows the sermon once it has a title, a date, and either something to play or a transcript to read. The website
+can play a copy that has a <code>file_url</code> or is a YouTube video, unless it says <code>play: false</code>.</p>
+<h2 id="the-work-on-it">The work on it</h2>
+<p><code>data/progress/sermon/&#x3C;id>.json</code>:</p>
+<pre><code class="language-json">{
+ "for": "sermon/2026-03-15-the-true-vine",
+ "files": {
+  "recording": {"file": "leveled.mp3", "original": "Sunday morning.wav", "kind": "audio", "duration": 2412.5, "loudness": -16.1, "sermon_bounds": {"start": 0, "end": 2412.5}},
+  "video": {"file": "video.mp4"}
+ },
+ "words": {
+  "facebook": {"title": "The True Vine", "words": "This Sunday ..."}
+ },
+ "flows": {
+  "weekly": {
+   "transcribe": {"done": "2026-03-15T17:50:00+00:00", "tool": "transcribe", "by": "tool"},
+   "approve": {"waits_for": "a person", "asked": "2026-03-15T18:10:00+00:00", "asked_about": {"title": "9b1c..."}}
+  }
+ },
+ "sources": {
+  "recording": {"by": "tool", "tool": "level-audio", "at": "2026-03-15T17:44:00+00:00", "kit": "0.8.0"}
+ }
+}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>flows</code></td>
+<td>Each flow it’s on, with notes about each step. A step can have: when it was <code>done</code>, the <code>tool</code> and who did it (<code>by</code>), and a <code>note</code>; <code>showed</code>, a short digest of the details that are visible in what it made; <code>again</code>, if it has to be redone; and <code>not_yet</code>, the reason a tool gave for waiting. A question has when it was <code>asked</code>, what it was about, and a mark for each card it <code>offered</code> as a choice. If the pause names people, it also has <code>asked_of</code> (who was asked, <code>at</code> what time, and which <code>way</code>), <code>answers</code> (who answered, <code>by</code>; what they <code>said</code>; and their <code>words</code>), <code>earlier</code> (the same for an earlier version of the question), and <code>of</code> (everyone who counted as “all” when it was asked). <code>(missing)</code>, in place of a step, has who was asked for missing details.</td>
+</tr>
+<tr>
+<td><code>finished</code></td>
+<td>The flows it has finished, if it’s still on another one.</td>
+</tr>
+<tr>
+<td><code>files</code></td>
+<td>The working files, by their names in <code>work/&#x3C;id>/</code> on the computer that made them. For the recording, it also has the length, the loudness, and where the sermon is in it.</td>
+</tr>
+<tr>
+<td><code>words</code></td>
+<td>The title and text for each place where it hasn’t been posted yet. They move to the post when it goes out.</td>
+</tr>
+<tr>
+<td><code>filed</code>, <code>cut_again</code></td>
+<td>That the original recording was moved to the folder for finished ones; and a new start and end that are waiting for approval.</td>
+</tr>
+<tr>
+<td><code>stand_in_id</code>, <code>page_stays</code></td>
+<td>That the id is temporary until there’s a title; and that the sermon already had a page, which stays.</td>
+</tr>
+</tbody>
+</table>
+<p>Each fact is only in one of the two files.</p>
+<p>A flow for the whole church saves its run in <code>data/progress/church/&#x3C;flow>.json</code>, with <code>run</code> (when it
+started), <code>about</code> (what people were asked), <code>last</code> (the run before it), and <code>kept</code> (every earlier run that asked people something and got an answer).</p>
+<h2 id="the-other-types">The other types</h2>
+<p>Orders of service, songs and your own types of records all have <code>id</code>, <code>type</code>, <code>sources</code> and
+<code>history</code> too, plus their own details: <a href="/church-kit/orders-of-service/#what-a-service-holds">Orders of service</a>,
+<a href="/church-kit/songs/#what-a-song-holds">Songs</a>, <a href="/church-kit/clips-in-detail/#a-clip-is-a-thing-of-its-own">Clips in detail</a>, <a href="/church-kit/data-types/">Keeping track of anything else</a>. A person has <code>name</code>, <code>also_called</code>,
+<code>titles</code>, <code>reach</code> (a list of ways to reach them, with <code>by</code> and <code>at</code>), and <code>at_once</code>, which is true if they’re asked every way at the same time (<a href="/church-kit/people/">People</a>). If a record came from another
+system, <code>from</code> says where, or <code>copies</code> for a song. It has the place (<code>at</code>), the record’s <code>id</code> there, and when it was
+<code>fetched</code>.</p>
+<p>If you keep a type on one computer only, it isn’t in <code>data/</code>. The record is
+<code>work/&#x3C;type>/&#x3C;id>/record.json</code>, with <code>progress.json</code> next to it
+(<a href="/church-kit/settings/#where-each-kind-of-thing-is-kept">Settings</a>).</p>
+<h2 id="a-transcript">A transcript</h2>
+<p><code>data/transcripts/&#x3C;id>.json</code>, with one sentence on a line:</p>
+<pre><code class="language-json">{
+ "model": "large-v3-turbo",
+ "duration": 2412.4,
+ "segments": [
+  [6.77, 10.63, "Good morning. Please turn with me to John chapter ten."],
+  [11.96, 18.22, "This morning we come to one of the best known pictures in all of Scripture."]
+ ]
+}
+</code></pre>
+<p>Each segment has a start and an end, in seconds, and the words. The other keys show what the transcriber found.
+Their times are in seconds, too:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>filled</code></td>
+<td>Each part that had sound but no words after the first pass, and was transcribed again by itself. This includes speech between songs that was found by listening to a long part once more.</td>
+</tr>
+<tr>
+<td><code>refill</code></td>
+<td>The shortest part it looked for, in seconds.</td>
+</tr>
+<tr>
+<td><code>punctuated</code></td>
+<td>How many words in a row without a period make ChurchKit read a passage again for its punctuation. It’s there even if no passage needed it.</td>
+</tr>
+<tr>
+<td><code>invented</code></td>
+<td>Everything that was left out, with its times: lines the transcriber probably made up during music or a pause, lines it kept repeating, and words it wrote twice where two parts meet. If something was really said, put it back with <code>churchkit transcripts SERMON --put-back "LINE"</code>.</td>
+</tr>
+<tr>
+<td><code>unheard</code></td>
+<td>Each part that has sound but still no words: the start, the end, and how many seconds have sound.</td>
+</tr>
+<tr>
+<td><code>measured</code></td>
+<td>The shortest part ChurchKit looked for when it checked an older transcript later.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-topic-list">The topic list</h2>
+<p><code>data/topics.json</code> has groups of topics:</p>
+<pre><code class="language-json">[
+ {
+  "group": "Knowing God",
+  "topics": [
+   {
+    "name": "God's Sovereignty",
+    "about": "God's rule over all things, and his plan that cannot fail.",
+    "synonyms": ["sovereign", "providence", "God's will", "election"]
+   }
+  ]
+ }
+]
+</code></pre>
+<p><code>synonyms</code> help the agent choose a topic, and help people find it when they search. Each topic needs a different
+name. If a sermon uses a topic that isn’t on this list, the website doesn’t show that topic, and
+<code>churchkit check</code> tells you.</p></article><nav class="pager" aria-label="More guides"><a href="/church-kit/checks/"><small>Previous</small>Checks</a><a class="next" href="/church-kit/tools/"><small>Next</small>The tools</a></nav><p class="source">This page is <a href="https://github.com/solafide-dev/church-kit/blob/main/docs/data-format.md">docs/data-format.md</a> in the project's repository.</p></div></main></div><script type="module" src="/_astro/Docs.astro_astro_type_script_index_0_lang.CLN_qB21.js"></script><script>
+    // Every heading can be linked to: choosing a heading, or the # beside it, puts its
+    // anchor in the address (/what-we-confess/#ai-and-the-work-of-the-church), ready to
+    // copy. A heading with no id of its own takes the id of the chapter, article or
+    // question it heads (the creeds and confessions).
+    (() => {
+      for (const h of document.querySelectorAll('main.doc :is(h1, h2, h3, h4)')) {
+        const id = h.id || h.closest('.part[id], .item[id]')?.id;
+        if (!id || h.querySelector('a.hx')) continue;
+        const a = document.createElement('a');
+        a.className = 'hx';
+        a.href = '#' + encodeURIComponent(id);
+        a.textContent = '#';
+        a.setAttribute('aria-label', 'Link to this section: ' + h.textContent.trim());
+        h.classList.add('linked');
+        h.append(' ', a);
+        h.addEventListener('click', (event) => {
+          if (event.target.closest('a') || getSelection()?.toString()) return;
+          location.hash = a.hash;
+        });
+      }
+    })();
+  </script><script type="module">
+    const form = document.querySelector('[data-search]');
+    const input = form.querySelector('input');
+    const out = document.querySelector('[data-results]');
+    const page = document.querySelector('[data-page]');
+    let pagefind;
+    let latest = 0;
+
+    const show = (nodes) => {
+      out.replaceChildren(...nodes);
+      out.hidden = false;
+      page.hidden = true;
+    };
+    const el = (tag, cls, text) => {
+      const node = document.createElement(tag);
+      if (cls) node.className = cls;
+      if (text) node.textContent = text;
+      return node;
+    };
+    const close = () => {
+      out.hidden = true;
+      page.hidden = false;
+    };
+
+    async function search() {
+      const words = input.value.trim();
+      const mine = ++latest;
+      if (!words) return close();
+      try {
+        pagefind ??= await import('/pagefind/pagefind.js');
+      } catch {
+        return show([el('p', 'none', 'Search works on the published site. It is not built in this preview.')]);
+      }
+      const found = await pagefind.search(words);
+      const top = await Promise.all(found.results.slice(0, 12).map((r) => r.data()));
+      if (mine !== latest) return; // a later search has started
+      const heading = el('h1', 'title', 'Search');
+      const count = el('p', 'count', top.length
+        ? `${found.results.length} ${found.results.length === 1 ? 'page mentions' : 'pages mention'} "${words}".${found.results.length > top.length ? ` The first ${top.length} are shown.` : ''}`
+        : `Nothing on this site mentions "${words}".`);
+      const list = el('ol', 'hits');
+      for (const hit of top) {
+        const item = el('li');
+        const link = el('a');
+        link.href = hit.url;
+        link.append(el('small', '', hit.meta.project ?? ''), el('b', '', hit.meta.title ?? hit.url));
+        const excerpt = el('p');
+        excerpt.innerHTML = hit.excerpt; // Pagefind escapes the page's text and adds only <mark>
+        link.append(excerpt);
+        item.append(link);
+        list.append(item);
+      }
+      const back = el('button', 'back', 'Back to the page');
+      back.type = 'button';
+      back.addEventListener('click', () => { input.value = ''; close(); });
+      show([heading, count, list, back]);
+    }
+
+    let timer;
+    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 180); });
+    form.addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(timer); search(); });
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') { input.value = ''; close(); }
+    });
+    // "/" puts the cursor in the search box, as on most documentation sites.
+    document.addEventListener('keydown', (event) => {
+      if (event.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) {
+        event.preventDefault();
+        document.querySelector('.side .menu').open = true;
+        input.focus();
+      }
+    });
+  </script></body></html>

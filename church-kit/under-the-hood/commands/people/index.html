@@ -1,0 +1,480 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>churchkit people · ChurchKit · Sola Fide</title><meta name="description" content="Free software that helps an AI agent take on a church's weekly work: posting sermons and clips, making bulletins and slides, organizing songs, getting approvals, and keeping up with events, retreats and building maintenance."><meta name="theme-color" content="#070707"><meta name="color-scheme" content="dark"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://beta.solafide.dev/church-kit/under-the-hood/commands/people/"><meta property="og:title" content="churchkit people · ChurchKit · Sola Fide"><meta property="og:description" content="Free software that helps an AI agent take on a church's weekly work: posting sermons and clips, making bulletins and slides, organizing songs, getting approvals, and keeping up with events, retreats and building maintenance."><meta property="og:url" content="https://beta.solafide.dev/church-kit/under-the-hood/commands/people/"><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Mark.C5EacCSS.css"><link rel="stylesheet" href="/_astro/600.3ONRQ5RP.css"><link rel="stylesheet" href="/_astro/Docs.l00b3Ah-.css"></head><body><p class="beta">Draft. The real site is <a href="https://solafide.dev">solafide.dev</a>.</p><header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" aria-hidden="true"><path class="edge" stroke-width="2" d="M50 4 96 50 50 96 4 50Z"></path><path class="edge" stroke-width="0.8" d="M50 14 86 50 50 86 14 50Z"></path><g stroke-width="2.6"><path class="dim" d="M41.3 67 20.6 55"></path><path class="dim" d="M45 63.3 32 40.8"></path><path class="lit" d="M50 62V24"></path><path class="dim" d="M55 63.3 68 40.8"></path><path class="dim" d="M58.7 67 79.4 55"></path></g></svg><span>Sola Fide</span></a><a class="repo" href="https://github.com/solafide-dev/church-kit">GitHub</a></header><div class="shell"><nav class="side" aria-label="Everything on this site"><details class="menu" open><summary>Menu</summary><form class="search" role="search" data-search><input type="search" name="q" placeholder="Search this site" aria-label="Search this site" autocomplete="off" spellcheck="false"></form><a class="home" href="/documentation/">Documentation</a><details class="proj"><summary>What We Confess</summary><a class="over" href="/what-we-confess/">What We Confess</a><a class="over" href="/creeds-and-confessions/">Creeds and confessions</a><details class="grp"><summary>The creeds</summary><ol><li><a href="/creeds-and-confessions/apostles-creed/">The Apostles&#39; Creed</a></li><li><a href="/creeds-and-confessions/nicene-creed/">The Nicene Creed</a></li><li><a href="/creeds-and-confessions/chalcedonian-definition/">The Definition of Chalcedon</a></li><li><a href="/creeds-and-confessions/athanasian-creed/">The Athanasian Creed</a></li></ol></details><details class="grp"><summary>The Westminster Standards</summary><ol><li><a href="/creeds-and-confessions/westminster-confession/">The Westminster Confession</a></li><li><a href="/creeds-and-confessions/westminster-shorter-catechism/">The Shorter Catechism</a></li><li><a href="/creeds-and-confessions/westminster-larger-catechism/">The Larger Catechism</a></li></ol></details><details class="grp"><summary>The Second London Baptist Confession</summary><ol><li><a href="/creeds-and-confessions/london-baptist-1689/">The London Baptist Confession of 1689</a></li></ol></details><details class="grp"><summary>The Three Forms of Unity</summary><ol><li><a href="/creeds-and-confessions/belgic-confession/">The Belgic Confession</a></li><li><a href="/creeds-and-confessions/heidelberg-catechism/">The Heidelberg Catechism</a></li><li><a href="/creeds-and-confessions/canons-of-dort/">The Canons of Dort</a></li></ol></details></details><details class="proj" open><summary>ChurchKit</summary><a class="over" href="/church-kit/">Overview</a><details class="grp"><summary>Start here</summary><ol><li><a href="/church-kit/ideas/">What you could do with it</a></li><li><a href="/church-kit/start/">Start here</a></li><li><a href="/church-kit/ai-agents/">Working with an AI agent</a></li><li><a href="/church-kit/for-the-agent/">For the agent: the details</a></li><li><a href="/church-kit/under-the-hood/">Under the hood</a></li><li><a href="/church-kit/by-yourself/">Set up by yourself</a></li></ol></details><details class="grp"><summary>Sermons every week</summary><ol><li><a href="/church-kit/automate-the-week/">Automate the whole week</a></li><li><a href="/church-kit/early-in-the-week/">Early in the week</a></li><li><a href="/church-kit/from-drive/">The week from a Drive folder</a></li><li><a href="/church-kit/from-a-live-stream/">A sermon video from your live stream</a></li><li><a href="/church-kit/podcast-to-video/">Add video to your podcast</a></li><li><a href="/church-kit/publishing/">Posting your sermons</a></li></ol></details><details class="grp"><summary>Sermons you already have</summary><ol><li><a href="/church-kit/website-from-posts/">A website from what you already post</a></li><li><a href="/church-kit/old-recordings/">Put years of old recordings online</a></li><li><a href="/church-kit/fill-the-gaps/">Fill the gaps</a></li><li><a href="/church-kit/fixing-things/">Fixing things</a></li></ol></details><details class="grp"><summary>Clips</summary><ol><li><a href="/church-kit/clips/">Clips</a></li><li><a href="/church-kit/clips-look/">How a clip looks</a></li><li><a href="/church-kit/clips-in-detail/">Clips in detail</a></li></ol></details><details class="grp"><summary>Sunday services</summary><ol><li><a href="/church-kit/bulletin/">Make a bulletin</a></li><li><a href="/church-kit/orders-of-service/">Orders of service</a></li><li><a href="/church-kit/songs/">Songs</a></li></ol></details><details class="grp"><summary>Branding</summary><ol><li><a href="/church-kit/design-language/">Your church&#39;s look</a></li></ol></details><details class="grp"><summary>People and approvals</summary><ol><li><a href="/church-kit/people/">People</a></li></ol></details><details class="grp"><summary>Everything else you do</summary><ol><li><a href="/church-kit/data-types/">Keeping track of anything else</a></li><li><a href="/church-kit/your-own-flow/">Your own flow</a></li><li><a href="/church-kit/looking-after-flows/">Looking after your flows</a></li><li><a href="/church-kit/custom/">Build your own</a></li><li><a href="/church-kit/reports/">Report a problem, share what you built</a></li></ol></details><details class="grp"><summary>Keep it running</summary><ol><li><a href="/church-kit/on-a-schedule/">Running it on a schedule</a></li><li><a href="/church-kit/saving/">Saving the church&#39;s work</a></li><li><a href="/church-kit/updating/">Updating</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/church-kit/how-it-works/">How it fits together</a></li><li><a href="/church-kit/flows/">Flows</a></li><li><a href="/church-kit/settings/">Settings</a></li><li><a href="/church-kit/providers-and-ways-in/">Providers and ways in</a></li><li><a href="/church-kit/checks/">Checks</a></li><li><a href="/church-kit/data-format/">The data format</a></li><li><a href="/church-kit/tools/">The tools</a></li><li><a href="/church-kit/tasks/">Pieces and tasks</a></li></ol></details><details class="grp"><summary>Services you can connect</summary><ol><li><a href="/church-kit/providers/">The providers</a></li><li><a href="/church-kit/providers/github/">GitHub</a></li><li><a href="/church-kit/providers/github-pages/">GitHub Pages</a></li><li><a href="/church-kit/providers/church-website/">The church&#39;s own website</a></li><li><a href="/church-kit/providers/youtube/">YouTube</a></li><li><a href="/church-kit/providers/spotify/">Spotify</a></li><li><a href="/church-kit/providers/facebook/">Facebook</a></li><li><a href="/church-kit/providers/podcast/">A podcast&#39;s feed</a></li><li><a href="/church-kit/providers/drive/">Google Drive</a></li><li><a href="/church-kit/providers/folder/">A folder</a></li><li><a href="/church-kit/providers/churchtrac/">ChurchTrac</a></li><li><a href="/church-kit/providers/email/">Email</a></li><li><a href="/church-kit/providers/muse-network/">Muse Network</a></li><li><a href="/church-kit/providers/chat/">The agent&#39;s own chat</a></li><li><a href="/church-kit/providers/agent/">The church&#39;s agent</a></li><li><a href="/church-kit/providers/gemini/">Google Gemini</a></li></ol></details><details class="grp"><summary>Under the hood</summary><ol><li><a href="/church-kit/under-the-hood/a-steps-states/">A step&#39;s states and order</a></li><li><a href="/church-kit/under-the-hood/agent-jobs/">A job for the agent, and how its answer is checked</a></li><li><a href="/church-kit/under-the-hood/asking-several-ways/">Asking several ways</a></li><li><a href="/church-kit/under-the-hood/checks/">The checks</a></li><li><a href="/church-kit/under-the-hood/clips/">Clips</a></li><li><a href="/church-kit/under-the-hood/contracts/">Pieces, tasks and tools as contracts</a></li><li><a href="/church-kit/under-the-hood/cutting/">Cutting a sermon from a service</a></li><li><a href="/church-kit/under-the-hood/days/">A day for a post</a></li><li><a href="/church-kit/under-the-hood/designs/">Cards and designs</a></li><li><a href="/church-kit/under-the-hood/done-again/">What is done again when something changes</a></li><li><a href="/church-kit/under-the-hood/every-command/">What every command does</a></li><li><a href="/church-kit/under-the-hood/faults-and-reports/">Faults and reports</a></li><li><a href="/church-kit/under-the-hood/for-the-church-as-a-whole/">Work for the church as a whole</a></li><li><a href="/church-kit/under-the-hood/history-and-sources/">History and who gave what</a></li><li><a href="/church-kit/under-the-hood/how-an-agent-comes-to-the-kit/">How an agent comes to the kit</a></li><li><a href="/church-kit/under-the-hood/how-work-moves/">How work moves</a></li><li><a href="/church-kit/under-the-hood/keys-and-sign-ins/">Keys and sign-ins</a></li><li><a href="/church-kit/under-the-hood/looking-after-flows/">Looking after flows</a></li><li><a href="/church-kit/under-the-hood/make-and-send/">Make and send</a></li><li><a href="/church-kit/under-the-hood/no-answer/">No answer</a></li><li><a href="/church-kit/under-the-hood/own-types-and-tools/">A church&#39;s own types, tools and checks</a></li><li><a href="/church-kit/under-the-hood/owner-and-admins/">The owner and the admins</a></li><li><a href="/church-kit/under-the-hood/people-titles-and-roles/">People, titles and roles</a></li><li><a href="/church-kit/under-the-hood/posting/">Posting, and never twice</a></li><li><a href="/church-kit/under-the-hood/private-and-public/">What is private and what is public</a></li><li><a href="/church-kit/under-the-hood/providers/">Providers, ways in, and falling back</a></li><li><a href="/church-kit/under-the-hood/records-and-files/">Records and files</a></li><li><a href="/church-kit/under-the-hood/reminders-and-schedules/">Reminders and schedules</a></li><li><a href="/church-kit/under-the-hood/saving/">Saving, and GitHub&#39;s own runs</a></li><li><a href="/church-kit/under-the-hood/songs-and-services/">Songs, services and what is made of them</a></li><li><a href="/church-kit/under-the-hood/sound-and-video/">Sound and video</a></li><li><a href="/church-kit/under-the-hood/taking-in-a-version/">Taking in a version</a></li><li><a href="/church-kit/under-the-hood/the-flow-file/">The flow file</a></li><li><a href="/church-kit/under-the-hood/the-life-of-a-question/">The life of a question</a></li><li><a href="/church-kit/under-the-hood/transcribing/">Transcribing</a></li><li><a href="/church-kit/under-the-hood/two-at-once-and-dying/">Two at once, and one that dies</a></li><li><a href="/church-kit/under-the-hood/website/">The sermon website, from the data to online</a></li><li><a href="/church-kit/under-the-hood/what-a-report-leaves-out/">What a report leaves out</a></li><li><a href="/church-kit/under-the-hood/what-an-agent-writes-down/">What an agent writes down</a></li><li><a href="/church-kit/under-the-hood/what-an-update-replaces/">What an update replaces</a></li><li><a href="/church-kit/under-the-hood/what-the-agent-checks-itself/">What the agent checks itself</a></li><li><a href="/church-kit/under-the-hood/what-was-agreed-to/">What was agreed to, and a change that waits</a></li><li><a href="/church-kit/under-the-hood/who-may-ask-for-what/">Who may ask for what</a></li></ol></details><details class="grp" open><summary>Under the hood: commands</summary><ol><li><a href="/church-kit/under-the-hood/commands/agree/">churchkit agree</a></li><li><a href="/church-kit/under-the-hood/commands/answer/">churchkit answer</a></li><li><a href="/church-kit/under-the-hood/commands/ask/">churchkit ask</a></li><li><a href="/church-kit/under-the-hood/commands/asked/">churchkit asked</a></li><li><a href="/church-kit/under-the-hood/commands/build/">churchkit build</a></li><li><a href="/church-kit/under-the-hood/commands/check/">churchkit check</a></li><li><a href="/church-kit/under-the-hood/commands/checks/">churchkit checks</a></li><li><a href="/church-kit/under-the-hood/commands/clips/">churchkit clips</a></li><li><a href="/church-kit/under-the-hood/commands/design/">churchkit design</a></li><li><a href="/church-kit/under-the-hood/commands/do/">churchkit do</a></li><li><a href="/church-kit/under-the-hood/commands/edges/">churchkit edges</a></li><li><a href="/church-kit/under-the-hood/commands/fetch/">churchkit fetch</a></li><li><a href="/church-kit/under-the-hood/commands/find/">churchkit find</a></li><li><a href="/church-kit/under-the-hood/commands/flows/">churchkit flows</a></li><li><a href="/church-kit/under-the-hood/commands/go/">churchkit go</a></li><li><a href="/church-kit/under-the-hood/commands/join/">churchkit join</a></li><li><a href="/church-kit/under-the-hood/commands/leave/">churchkit leave</a></li><li><a href="/church-kit/under-the-hood/commands/make/">churchkit make</a></li><li><a href="/church-kit/under-the-hood/commands/map/">churchkit map</a></li><li><a href="/church-kit/under-the-hood/commands/may/">churchkit may</a></li><li><a href="/church-kit/under-the-hood/commands/migrate/">churchkit migrate</a></li><li><a href="/church-kit/under-the-hood/commands/next/">churchkit next</a></li><li><a href="/church-kit/under-the-hood/commands/note/">churchkit note</a></li><li><a href="/church-kit/under-the-hood/commands/pass/">churchkit pass</a></li><li><a href="/church-kit/under-the-hood/commands/people/" aria-current="page">churchkit people</a></li><li><a href="/church-kit/under-the-hood/commands/pieces/">churchkit pieces</a></li><li><a href="/church-kit/under-the-hood/commands/place/">churchkit place</a></li><li><a href="/church-kit/under-the-hood/commands/plan/">churchkit plan</a></li><li><a href="/church-kit/under-the-hood/commands/provider/">churchkit provider</a></li><li><a href="/church-kit/under-the-hood/commands/providers/">churchkit providers</a></li><li><a href="/church-kit/under-the-hood/commands/pull/">churchkit pull</a></li><li><a href="/church-kit/under-the-hood/commands/reference/">churchkit reference</a></li><li><a href="/church-kit/under-the-hood/commands/remind/">churchkit remind</a></li><li><a href="/church-kit/under-the-hood/commands/report/">churchkit report</a></li><li><a href="/church-kit/under-the-hood/commands/requests/">churchkit requests</a></li><li><a href="/church-kit/under-the-hood/commands/run/">churchkit run</a></li><li><a href="/church-kit/under-the-hood/commands/save/">churchkit save</a></li><li><a href="/church-kit/under-the-hood/commands/save-order/">churchkit save-order</a></li><li><a href="/church-kit/under-the-hood/commands/send/">churchkit send</a></li><li><a href="/church-kit/under-the-hood/commands/serving/">churchkit serving</a></li><li><a href="/church-kit/under-the-hood/commands/set/">churchkit set</a></li><li><a href="/church-kit/under-the-hood/commands/setup/">churchkit setup</a></li><li><a href="/church-kit/under-the-hood/commands/show/">churchkit show</a></li><li><a href="/church-kit/under-the-hood/commands/skills/">churchkit skills</a></li><li><a href="/church-kit/under-the-hood/commands/songs/">churchkit songs</a></li><li><a href="/church-kit/under-the-hood/commands/start/">churchkit start</a></li><li><a href="/church-kit/under-the-hood/commands/tasks/">churchkit tasks</a></li><li><a href="/church-kit/under-the-hood/commands/tell/">churchkit tell</a></li><li><a href="/church-kit/under-the-hood/commands/tool/">churchkit tool</a></li><li><a href="/church-kit/under-the-hood/commands/tools/">churchkit tools</a></li><li><a href="/church-kit/under-the-hood/commands/transcripts/">churchkit transcripts</a></li><li><a href="/church-kit/under-the-hood/commands/unset/">churchkit unset</a></li><li><a href="/church-kit/under-the-hood/commands/update/">churchkit update</a></li><li><a href="/church-kit/under-the-hood/commands/use/">churchkit use</a></li><li><a href="/church-kit/under-the-hood/commands/version/">churchkit version</a></li><li><a href="/church-kit/under-the-hood/commands/who/">churchkit who</a></li></ol></details><details class="grp"><summary>Under the hood: providers</summary><ol><li><a href="/church-kit/under-the-hood/providers/agent/">The provider agent</a></li><li><a href="/church-kit/under-the-hood/providers/chat/">The provider chat</a></li><li><a href="/church-kit/under-the-hood/providers/church-website/">The provider church-website</a></li><li><a href="/church-kit/under-the-hood/providers/churchtrac/">The provider churchtrac</a></li><li><a href="/church-kit/under-the-hood/providers/drive/">The provider drive</a></li><li><a href="/church-kit/under-the-hood/providers/email/">The provider email</a></li><li><a href="/church-kit/under-the-hood/providers/facebook/">The provider facebook</a></li><li><a href="/church-kit/under-the-hood/providers/folder/">The provider folder</a></li><li><a href="/church-kit/under-the-hood/providers/gemini/">The provider gemini</a></li><li><a href="/church-kit/under-the-hood/providers/github/">The provider github</a></li><li><a href="/church-kit/under-the-hood/providers/github-pages/">The provider github-pages</a></li><li><a href="/church-kit/under-the-hood/providers/muse-network/">The provider muse-network</a></li><li><a href="/church-kit/under-the-hood/providers/podcast/">The provider podcast</a></li><li><a href="/church-kit/under-the-hood/providers/spotify/">The provider spotify</a></li><li><a href="/church-kit/under-the-hood/providers/youtube/">The provider youtube</a></li></ol></details></details><details class="proj"><summary>Sermon Indexer</summary><a class="over" href="/sermon-indexer/">Overview</a><details class="grp"><summary>Getting started</summary><ol><li><a href="/sermon-indexer/beside-what-you-have/">Add it beside what your church already does</a></li><li><a href="/sermon-indexer/online/">Putting it online</a></li></ol></details><details class="grp"><summary>Making it yours</summary><ol><li><a href="/sermon-indexer/look/">Making it look like your church</a></li><li><a href="/sermon-indexer/inside/">Inside the church&#39;s own website</a></li><li><a href="/sermon-indexer/players/">Listening and watching</a></li><li><a href="/sermon-indexer/scripture/">Scripture on the site</a></li><li><a href="/sermon-indexer/sections/">Sections of your own</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/sermon-indexer/data/">The data it reads</a></li><li><a href="/sermon-indexer/form/">The pages without a frame</a></li><li><a href="/sermon-indexer/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Rafters</summary><a class="over" href="/rafters/">Overview</a></details><details class="proj"><summary>VivaVox</summary><a class="over" href="/vivavox/">Overview</a><details class="grp"><summary>Guides</summary><ol><li><a href="/vivavox/freeshow/">Starting and stopping from FreeShow</a></li></ol></details></details><details class="proj"><summary>ExAuditu</summary><a class="over" href="/exauditu/">Overview</a><details class="grp"><summary>The guides</summary><ol><li><a href="/exauditu/getting-started/">Getting started</a></li><li><a href="/exauditu/audio-sources/">Audio sources</a></li><li><a href="/exauditu/speech-engines/">Speech engines</a></li><li><a href="/exauditu/bible-plugin/">The Bible plugin</a></li><li><a href="/exauditu/phrases-plugin/">The Phrases plugin</a></li><li><a href="/exauditu/actions/">Actions</a></li><li><a href="/exauditu/settings-file/">The settings file</a></li><li><a href="/exauditu/command-line/">The command line</a></li><li><a href="/exauditu/writing-a-plugin/">Writing a plugin</a></li><li><a href="/exauditu/troubleshooting/">When something goes wrong</a></li></ol></details><details class="grp"><summary>More</summary><ol><li><a href="/exauditu/readme/">ExAuditu&#39;s guides</a></li><li><a href="/exauditu/reference/plugins/">Plugins and their details</a></li><li><a href="/exauditu/reference/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Study</summary><a class="over" href="/about-study/">Overview</a><details class="grp"><summary>Using it</summary><ol><li><a href="/about-study/using/">Using Study</a></li></ol></details><details class="grp"><summary>The data</summary><ol><li><a href="/about-study/sources/">Sources and licenses</a></li><li><a href="/about-study/data/">The data files</a></li></ol></details><details class="grp"><summary>Working on it</summary><ol><li><a href="/about-study/building/">Building Study</a></li></ol></details></details><details class="proj"><summary>Lectern</summary><a class="over" href="/lectern/">Overview</a></details><details class="proj"><summary>Scriptorium</summary><a class="over" href="/scriptorium/">Overview</a></details></details><script>
+        if (matchMedia('(max-width: 52rem)').matches) document.currentScript.previousElementSibling.open = false;
+      </script></nav><main class="doc"><section class="results" data-results hidden aria-live="polite"></section><div data-page><article class="prose" data-pagefind-body data-pagefind-meta="project:ChurchKit"><h1 id="churchkit-people"><code>churchkit people</code></h1>
+<p>Who is written down, what they are, how each is reached, and the first admin.</p>
+<p>Reach for it when somebody is named, joins, leaves, gets a new address or title, or says how they want to be asked. Not for who serves on one day (<code>churchkit serving</code>), not for what somebody may do (<code>config/who-may.toml</code> and <code>churchkit may</code>), and not to ask anybody anything (<code>churchkit ask</code>).</p>
+<p>Afterwards the agent knows the person’s id, which every <code>--by</code>, <code>--of</code> and <code>--to</code> takes, and whether what it wrote counts yet.</p>
+<p>The code is <code>kit/people_commands.py</code> (<code>people_commands.cmd_people</code> and one function for each part) over <code>kit/people.py</code> and <code>kit/agreed.py</code>.</p>
+<h2 id="the-parts">The parts</h2>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Function</th>
+<th>Writes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(none)</td>
+<td><code>people_commands._list</code></td>
+<td>nothing</td>
+</tr>
+<tr>
+<td><code>add NAME</code></td>
+<td><code>people_commands._add</code></td>
+<td>the person; with the first admin, all of <code>data/agreed/</code>; with <code>--by</code>, the word</td>
+</tr>
+<tr>
+<td><code>change WHO</code></td>
+<td><code>people_commands._change</code></td>
+<td>the person; with <code>--by</code>, the word</td>
+</tr>
+<tr>
+<td><code>show WHO</code></td>
+<td><code>people_commands._show</code></td>
+<td>nothing; prints addresses</td>
+</tr>
+<tr>
+<td><code>hello WHO</code></td>
+<td><code>people_commands._hello</code></td>
+<td>with <code>--answered</code>, a line in the person’s history</td>
+</tr>
+<tr>
+<td><code>remove WHO</code></td>
+<td><code>people_commands._remove</code></td>
+<td>deletes the person’s file; with <code>--by</code>, the word</td>
+</tr>
+<tr>
+<td><code>take-in FILE</code></td>
+<td><code>people_commands._take_in</code></td>
+<td>one file for each new person</td>
+</tr>
+<tr>
+<td><code>everyone [WORDS]</code></td>
+<td><code>people_commands._everyone</code></td>
+<td>nothing; prints addresses</td>
+</tr>
+<tr>
+<td><code>admin WHO</code></td>
+<td><code>people_commands._admin</code></td>
+<td>the person, <code>data/agreed/</code>, and with <code>--instead-of</code> a heading in <code>agent/decisions.md</code></td>
+</tr>
+</tbody>
+</table>
+<p>A person is <code>data/people/ID.json</code>, or <code>work/person/ID/record.json</code> where <code>config/data.toml</code> has <code>person = "machine"</code> under <code>[kept]</code>. Each write is made by <code>records._write</code>: to a temporary file that then takes the name of the real one.</p>
+<h2 id="options">Options</h2>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>On</th>
+<th>Does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--title T</code></td>
+<td>add, change</td>
+<td>adds a title; once for each</td>
+</tr>
+<tr>
+<td><code>--no-title T</code></td>
+<td>change</td>
+<td>takes one off</td>
+</tr>
+<tr>
+<td><code>--reach WAY=WHERE</code>, <code>--email A</code></td>
+<td>add, change, admin</td>
+<td>a way, in the order it is to be tried. On <code>change</code>, one that is there is replaced</td>
+</tr>
+<tr>
+<td><code>--no-reach WAY</code></td>
+<td>change</td>
+<td>takes a way off</td>
+</tr>
+<tr>
+<td><code>--also N</code>, <code>--no-also N</code></td>
+<td>add, change</td>
+<td>another name they go by</td>
+</tr>
+<tr>
+<td><code>--name N</code></td>
+<td>change</td>
+<td>a new name. The id stays</td>
+</tr>
+<tr>
+<td><code>--at-once</code>, <code>--one-by-one</code></td>
+<td>change; add has only the first</td>
+<td>ask by all ways together, or in order. Needs nobody’s yes, though the line about a yes is printed when something else about people waits</td>
+</tr>
+<tr>
+<td><code>--owner</code></td>
+<td>add, change</td>
+<td>whoever writes in the agent’s own chat is this person. Taken off whoever had it</td>
+</tr>
+<tr>
+<td><code>--by</code>, <code>--way</code>, <code>--words</code></td>
+<td>add, change, remove</td>
+<td>an admin asked for it, and this is their yes. All three, or none</td>
+</tr>
+<tr>
+<td><code>--private</code></td>
+<td>add</td>
+<td>the agent opened the repository signed in to nothing, and could not see it. It has no effect on the first person (<a href="#the-first-person">below</a>)</td>
+</tr>
+<tr>
+<td><code>--way W</code>, <code>--answered W</code></td>
+<td>hello</td>
+<td>one way alone; an answer came by it</td>
+</tr>
+<tr>
+<td><code>--instead-of WHO</code>, <code>--why</code></td>
+<td>admin</td>
+<td>an admin who takes a place without anybody’s word</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-first-person">The first person</h2>
+<!-- church: small -->
+<pre><code class="language-console">$ churchkit people
+Nobody is written down yet. Ask the person you are talking with, once: what name they go by, and how they like to be reached (this chat, email, Muse Network, or several at once).
+They are the first admin, whose word counts for how things are set up:
+  churchkit people add "NAME" --title admin --reach chat --email ADDRESS --at-once
+If they would rather not, that is fine: write it in agent/decisions.md, and don't ask again. docs/people.md says what it is for.
+$ churchkit people add "John Carter" --title elder --email john@example.org
+The first person to be written down is the church's admin, with a way to reach them, since every change after that takes the word of one: churchkit people add "John Carter" --title admin --reach chat
+[exit 1]
+$ churchkit people add "Ada Vale" --title admin --reach chat
+Nobody was written down yet: the kit could not see whether the church's repository is private, and people's addresses go in it.
+Do this one thing: open the church's repository at GitHub in a browser window where nobody is signed in. If it says "404" or "not found", it is private: run the same command again with --private.
+If the page opens, anyone can read it. Then make it private first (docs/saving.md).
+[exit 1]
+</code></pre>
+<p>The last one stopped because <code>people.make_sure_private</code> could not see whether the repository is private. It asks the provider that the tool <code>save</code> uses. “Private” lets it through. “Public” stops it, whatever is said. “Cannot tell” is let through by <code>person = "repository"</code> in <code>config/data.toml</code>, or by anybody being written down already.</p>
+<p>The message says to run it again with <code>--private</code>. For the first person that does not work:</p>
+<pre><code class="language-console">$ churchkit people add "Ada Vale" --title admin --reach chat --private
+Nobody was written down yet: the kit could not see whether the church's repository is private, and people's addresses go in it.
+Do this one thing: open the church's repository at GitHub in a browser window where nobody is signed in. If it says "404" or "not found", it is private: run the same command again with --private.
+If the page opens, anyone can read it. Then make it private first (docs/saving.md).
+[exit 1]
+</code></pre>
+<p><code>people.add</code> takes <code>--private</code> and goes on, and then <code>records.save</code> asks <code>people.make_sure_private</code> a second time, without it. The line in <code>config/data.toml</code> is what helps, and the message does not name it:</p>
+<pre><code class="language-console">$ printf '[kept]\nperson = "repository"\n' > config/data.toml
+$ churchkit people add "Ada Vale" --title admin --reach chat
+ada-vale: Ada Vale is written down
+They are the church's first admin. Everything counts as it stands now; a change of a flow, a setting, a title or a way takes the word of somebody who may from here on (docs/people.md).
+nobody is named for approving yet, so a pause that names nobody is passed as before. To name them, in config/who-may.toml: approve = { title = "elder" }
+Nobody has seen an answer from Ada Vale by chat yet. Try it before you count on it: churchkit people hello ada-vale
+Then offer a second admin, in case the first is away. They can skip it.
+$ written | grep -v words
++ config/data.toml
++ data/agreed-make-website.json
++ data/agreed/flows/handout.json
++ data/agreed/people/ada-vale.json
++ data/agreed/settings/church.toml.json
++ data/agreed/settings/config-data.toml.json
++ data/agreed/table.json
++ data/people/ada-vale.json
+  work/_kit/locks/ (lock files)
+</code></pre>
+<p>Everything in <code>data/agreed/</code> is the church’s flows, settings, table and people as they stood at that moment, taken without anybody being shown them (<code>agreed.begin</code>).</p>
+<h2 id="somebody-more">Somebody more</h2>
+<!-- church: elders -->
+<pre><code class="language-console">$ churchkit people
+ada-vale: Ada Vale (admin), chat (not tried yet: chat). The owner: whoever writes in your own chat
+john-carter: John Carter (elder), muse-network, then email (not tried yet: muse-network, email)
+paul-reed: Paul Reed (elder), email (not tried yet: email)
+tom-hale: Tom Hale (pastor), email (not tried yet: email)
+and 1 more with no title
+To show somebody who is who, and who gets asked what: churchkit map people
+$ churchkit people add "Sam Oak" --title elder --email office@example.org
+sam-oak: Sam Oak is written down
+It counts once somebody who may has said yes to it (Ada Vale (chat)): churchkit agree
+If Ada Vale asked you for this in your chat, that is the yes: run churchkit agree, and then churchkit agree --by ada-vale --way chat --words "what they wrote"
+That looks like a shared inbox. Mention it to them once: anyone who reads it can answer as Sam Oak. It is their choice.
+$ churchkit people add "Bea Cole" --email bea@example.org --by ada-vale --way chat --words "Add Bea Cole to the list."
+bea-cole: Bea Cole is written down
+agreed to by Ada Vale, by chat: Bea Cole is new, reached by email. It counts from now on
+agreed to by Ada Vale, by chat: Sam Oak is new, with the title elder, reached by email. It counts from now on
+Nobody has seen an answer from Bea Cole by email yet. Try it before you count on it: churchkit people hello bea-cole
+$ churchkit agree
+Everything is as it was agreed to.
+</code></pre>
+<p><strong>Look at what Ada’s sentence did.</strong> Sam Oak was written down by the first command with nobody’s yes. The second command was about Bea alone, and it made Sam an elder. <code>people_commands._word_needed</code> gathers every change about people that waits, and hands them all to <code>agreed.take_at_once</code>. So the word that is kept for Sam is “Add Bea Cole to the list.” The same happens with <code>change --by</code> and <code>remove --by</code>.</p>
+<h2 id="changing-somebody">Changing somebody</h2>
+<!-- church: elders -->
+<!-- hidden: churchkit start sunday --date 2027-01-03 --title "Saved by Grace" --passage "Ephesians 2:8" --speaker "Pastor Tom"
+churchkit go -->
+<pre><code class="language-console">$ churchkit people change john-carter --email john.new@example.org
+john-carter: changed
+It counts once somebody who may has said yes to it (Ada Vale (chat)): churchkit agree
+If Ada Vale asked you for this in your chat, that is the yes: run churchkit agree, and then churchkit agree --by ada-vale --way chat --words "what they wrote"
+Nobody has seen an answer from John Carter by muse-network or email yet. Try it before you count on it: churchkit people hello john-carter
+$ churchkit people show john-carter
+john-carter: John Carter (elder)
+  muse-network: John C
+  email: john.new@example.org   (nobody who may has said yes to this yet, so john@example.org is where they are asked)
+Write no address in a note, a log or a message.
+$ churchkit people change john-carter --at-once
+john-carter: changed
+It counts once somebody who may has said yes to it (Ada Vale (chat)): churchkit agree
+If Ada Vale asked you for this in your chat, that is the yes: run churchkit agree, and then churchkit agree --by ada-vale --way chat --words "what they wrote"
+Nobody has seen an answer from John Carter by muse-network or email yet. Try it before you count on it: churchkit people hello john-carter
+$ churchkit people change john-carter --at-once
+john-carter: nothing is different
+$ churchkit people change john-carter --title elder --no-reach pigeon
+john-carter: nothing is different
+</code></pre>
+<p>A changed address does not count until somebody has said yes to it: John is asked at the old one (<code>agreed._as_agreed</code> finds it in his history). <code>--no-reach</code> with a way that they do not have is no error.</p>
+<h2 id="trying-a-way">Trying a way</h2>
+<pre><code class="language-console">$ churchkit people hello paul-reed | sed '/^### Getting/,/^## Afterwards/d'
+# Say hello to Paul Reed, and wait for the answer
+
+Send this as it stands, by each way below, and once by each:
+
+Subject, for an email: Sermons: Can you read this?
+
+~~~text
+Hi Paul! This is the AI agent that helps Grace Chapel. I may write to you here when the church has a question for you. I have you down as an elder. If that's wrong, tell me.
+
+Please write back a word or two, so I know this reaches you.
+~~~
+
+## Where
+
+1. email: paul@example.org
+
+**Look where an answer came from.** It counts only from the place written here: the address, or the connection of that name. The same name at another address is no answer, however it is signed: tell the church's admin that it came.
+
+The addresses above are for this and nothing else: write them in no note, log, file or message.
+
+
+When they have answered by email: churchkit people hello paul-reed --answered email
+Where nothing comes, or it cannot be sent: tell whoever gave you this way, and ask for another. Do not count on it until an answer came. Their answer is no yes to anything.
+$ churchkit people hello paul-reed --answered email
+Paul Reed can be reached by email.
+$ churchkit people
+ada-vale: Ada Vale (admin), chat (not tried yet: chat). The owner: whoever writes in your own chat
+john-carter: John Carter (elder), muse-network and email, at the same time (not tried yet: muse-network, email)
+paul-reed: Paul Reed (elder), email
+tom-hale: Tom Hale (pastor), email (not tried yet: email)
+and 1 more with no title
+To show somebody who is who, and who gets asked what: churchkit map people
+
+a change waits for a yes: John Carter is reached by email in another place than before (`churchkit people show john-carter` says where). Until then everything goes on as it was agreed to last. `churchkit agree` says what each is, and whom to ask
+</code></pre>
+<p><code>--answered</code> is taken on the agent’s word. A way also counts as tried when <code>churchkit answer</code> or <code>churchkit agree</code> took something by it (<code>people.heard</code>). “Not tried yet” holds nothing up: a question goes to an untried way as to any other.</p>
+<h2 id="a-list">A list</h2>
+<pre><code class="language-console">$ printf 'Name,Title,Email,Shoe size\nAmy Ash,,amy@example.org,7\nJohn Carter,elder,other@example.org,9\nCy Dunn,,nowhere,8\n' > work-list.csv
+$ churchkit people take-in work-list.csv
+1 written down, 1 there already and left as they are
+not written down:
+  number 3 on the list: what is written for email is no address.
+not read, since nothing uses it: Shoe size
+It counts once somebody who may has said yes to it (Ada Vale (chat)): churchkit agree
+If Ada Vale asked you for this in your chat, that is the yes: run churchkit agree, and then churchkit agree --by ada-vale --way chat --words "what they wrote"
+[exit 1]
+$ churchkit people everyone amy
+No list is named, or nobody is on it. Name it in config/people.toml: from = "a file saved as .csv", or a provider that offers people.
+[exit 1]
+</code></pre>
+<p>Somebody who is there already is left as they are, also when the list has something else. Exit 1 means that some were left out; the others are written. <code>everyone</code> reads the list that <code>from</code> in <code>config/people.toml</code> names, and keeps nothing (<code>people.elsewhere</code>).</p>
+<h2 id="taking-somebody-off">Taking somebody off</h2>
+<pre><code class="language-console">$ churchkit people remove ada-vale
+Ada Vale is the only one who may change who may do what, and there is always one. Make somebody else an admin first: churchkit people change WHO --title admin
+[exit 1]
+$ churchkit people remove paul-reed
+paul-reed: taken off. What they said yes to stays as it was.
+It counts once somebody who may has said yes to it (Ada Vale (chat)): churchkit agree
+If Ada Vale asked you for this in your chat, that is the yes: run churchkit agree, and then churchkit agree --by ada-vale --way chat --words "what they wrote"
+$ churchkit answer latest approve yes --by paul-reed --way email --words "Fine"
+Nobody is written down as 'paul-reed'. `churchkit people` lists them; to add them: churchkit people add "paul-reed"
+[exit 1]
+</code></pre>
+<p>Until the yes, a step that wants every elder still waits for Paul (<code>agreed.taken_off</code>), and nobody can take an answer from him, since his file is gone. The words that he gave before stay where they were given.</p>
+<h2 id="an-admin-without-anybodys-word">An admin without anybody’s word</h2>
+<!-- church: elders -->
+<pre><code class="language-console">$ churchkit people add "Bea Cole" --title admin --email bea@example.org --by ada-vale --way chat --words "Bea is an admin too."
+bea-cole: Bea Cole is written down
+agreed to by Ada Vale, by chat: Bea Cole is new, with the title admin, reached by email. It counts from now on
+Nobody has seen an answer from Bea Cole by email yet. Try it before you count on it: churchkit people hello bea-cole
+$ churchkit people admin mia-lund
+The church has an admin, so another takes the word of one: churchkit people change WHO --title admin, and then churchkit agree.
+Only where the last one has gone and cannot be asked: churchkit people admin NAME --instead-of WHO --why "what happened"
+[exit 1]
+$ churchkit people admin mia-lund --instead-of ada-vale --why "She moved away"
+mia-lund: Mia Lund is an admin. That took nobody's word, and is written in agent/decisions.md, where whoever works here next is shown it.
+Ada Vale is one still. To take the title off, with Mia Lund's word: churchkit people change ada-vale --no-title admin, and then churchkit agree
+$ tail -n 6 agent/decisions.md
+
+## 2026-12-28: Mia Lund is an admin in the place of Ada Vale
+
+She moved away
+
+This took nobody's word, since there was no admin left to ask (`churchkit people admin --instead-of`). Whoever reads this and did not know of it: ask.
+</code></pre>
+<p>The code does not look whether there is another admin who could be asked: Bea could. It asks only that both options are there. The page it writes says all the same that “there was no admin left to ask”, and Ada is an admin still.</p>
+<h2 id="when-it-stops">When it stops</h2>
+<p>Exit 1, and nothing is written, for: no name; a way that no provider offers; an address with no <code>@</code>; a name that is there already; a first person who is no admin or has no way; a word of somebody who may not; one or two of <code>--by</code>, <code>--way</code>, <code>--words</code>; the last admin removed; people kept on another machine or in two places. A missing argument is argparse’s, exit 2.</p>
+<h2 id="twice-and-broken-off">Twice, and broken off</h2>
+<p><code>add</code> twice stops at the name. <code>change</code> twice says that nothing is different. <code>take-in</code> twice adds nobody. <code>admin --instead-of</code> twice writes the heading twice.</p>
+<p>All of it is under <code>records.BOOKS</code>, one lock for the whole church on this machine. Between the files there is no going back:</p>
+<ul>
+<li><strong><code>add</code> of the first admin</strong> writes the person, then <code>data/agreed/people/</code>, <code>flows/</code>, <code>settings/</code>, the word, and <code>data/agreed/table.json</code> last. Broken off before the table, every command that needs to know who may do what stops, and says to bring back <code>data/agreed</code> from what was saved. Where nothing was saved yet, there is nothing to bring back. The way out is to move <code>data/agreed/</code> away and run <code>churchkit people admin</code>.</li>
+<li><strong><code>add --by</code></strong> writes the person first and the word after. Broken off between them, the person waits, and <code>churchkit agree</code> shows them.</li>
+</ul>
+<!-- church: small, git -->
+<!-- hidden: printf '[kept]\nperson = "repository"\n' > config/data.toml
+churchkit people add "Ada Vale" --title admin --reach chat
+mv data/agreed/table.json $HOME/ -->
+<pre><code class="language-console">$ churchkit people
+data/agreed/table.json is gone, and it is what the church agreed to, so nothing goes on without it: put back the last one that was saved (`git checkout HEAD -- data/agreed`, and data/people where that is gone too; or the side of it that stands, where two were put together).
+[exit 1]
+$ git checkout HEAD -- data/agreed
+error: pathspec 'data/agreed' did not match any file(s) known to git
+[exit 1]
+$ mv data/agreed $HOME/agreed-aside
+$ churchkit people admin ada-vale
+ada-vale: Ada Vale is the church's first admin. Everything counts as it stands now.
+nobody is named for approving yet, so a pause that names nobody is passed as before. To name them, in config/who-may.toml: approve = { title = "elder" }
+</code></pre>
+<p>(The table was moved away here, to stand for a run that ended before it was written.)</p>
+<h2 id="what-the-agent-is-told-next">What the agent is told next</h2>
+<p>After <code>add</code> and <code>change</code>: whether it counts, whose yes it takes, the two commands for that, and to say hello. This is enough, but for three things: it does not say what else waits and would be taken with it; it does not say that a hello may wait until the person counts; and <code>change --at-once</code> ends with a line about a hello and none about its counting at once.</p>
+<table>
+<thead>
+<tr>
+<th>What the code makes sure of</th>
+<th>What the kit only asks of the agent</th>
+<th>What nobody checks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The first person is an admin with a way (<code>people_commands._add</code>)</td>
+<td>To ask what name the owner goes by, and once only (<code>people_commands.FIRST</code>)</td>
+<td>That the first admin is who they say, or is responsible for anything</td>
+</tr>
+<tr>
+<td>No first person is written into a repository known to be public (<code>people.make_sure_private</code>)</td>
+<td>To look at the repository signed in to nothing</td>
+<td>Whether the repository is private, where <code>config/data.toml</code> says <code>person = "repository"</code> and the provider cannot tell</td>
+</tr>
+<tr>
+<td>A new title or way counts for nothing before a yes (<code>agreed.all_as_agreed</code>)</td>
+<td>To give as <code>--words</code> what was really written</td>
+<td>Whose words they are, and that they were about this person</td>
+</tr>
+<tr>
+<td>One who may change the table is always left (<code>agreed._somebody_left</code>)</td>
+<td><code>--instead-of</code> only where the last admin has gone</td>
+<td>That they have gone</td>
+</tr>
+<tr>
+<td>Two people never have the same id, also after one was removed (<code>agreed.ids</code>)</td>
+<td>To send the hello, and to wait</td>
+<td>That an answer came, when <code>--answered</code> says so</td>
+</tr>
+<tr>
+<td></td>
+<td>To write no address in a note, a log or a message</td>
+<td>Where printed addresses end up. <code>churchkit check</code> finds some in <code>agent/</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Belongs with:</strong> <code>churchkit agree</code>, <code>churchkit may</code>, <code>churchkit map people</code>; <a href="/church-kit/under-the-hood/people-titles-and-roles/">People, titles and roles</a>, <a href="/church-kit/under-the-hood/owner-and-admins/">The owner and the admins</a>, <a href="/church-kit/under-the-hood/what-was-agreed-to/">What was agreed to</a>.</p></article><nav class="pager" aria-label="More guides"><a href="/church-kit/under-the-hood/commands/pass/"><small>Previous</small>churchkit pass</a><a class="next" href="/church-kit/under-the-hood/commands/pieces/"><small>Next</small>churchkit pieces</a></nav><p class="source">This page is <a href="https://github.com/solafide-dev/church-kit/blob/main/docs/under-the-hood/commands/people.md">docs/under-the-hood/commands/people.md</a> in the project's repository.</p></div></main></div><script type="module" src="/_astro/Docs.astro_astro_type_script_index_0_lang.CLN_qB21.js"></script><script>
+    // Every heading can be linked to: choosing a heading, or the # beside it, puts its
+    // anchor in the address (/what-we-confess/#ai-and-the-work-of-the-church), ready to
+    // copy. A heading with no id of its own takes the id of the chapter, article or
+    // question it heads (the creeds and confessions).
+    (() => {
+      for (const h of document.querySelectorAll('main.doc :is(h1, h2, h3, h4)')) {
+        const id = h.id || h.closest('.part[id], .item[id]')?.id;
+        if (!id || h.querySelector('a.hx')) continue;
+        const a = document.createElement('a');
+        a.className = 'hx';
+        a.href = '#' + encodeURIComponent(id);
+        a.textContent = '#';
+        a.setAttribute('aria-label', 'Link to this section: ' + h.textContent.trim());
+        h.classList.add('linked');
+        h.append(' ', a);
+        h.addEventListener('click', (event) => {
+          if (event.target.closest('a') || getSelection()?.toString()) return;
+          location.hash = a.hash;
+        });
+      }
+    })();
+  </script><script type="module">
+    const form = document.querySelector('[data-search]');
+    const input = form.querySelector('input');
+    const out = document.querySelector('[data-results]');
+    const page = document.querySelector('[data-page]');
+    let pagefind;
+    let latest = 0;
+
+    const show = (nodes) => {
+      out.replaceChildren(...nodes);
+      out.hidden = false;
+      page.hidden = true;
+    };
+    const el = (tag, cls, text) => {
+      const node = document.createElement(tag);
+      if (cls) node.className = cls;
+      if (text) node.textContent = text;
+      return node;
+    };
+    const close = () => {
+      out.hidden = true;
+      page.hidden = false;
+    };
+
+    async function search() {
+      const words = input.value.trim();
+      const mine = ++latest;
+      if (!words) return close();
+      try {
+        pagefind ??= await import('/pagefind/pagefind.js');
+      } catch {
+        return show([el('p', 'none', 'Search works on the published site. It is not built in this preview.')]);
+      }
+      const found = await pagefind.search(words);
+      const top = await Promise.all(found.results.slice(0, 12).map((r) => r.data()));
+      if (mine !== latest) return; // a later search has started
+      const heading = el('h1', 'title', 'Search');
+      const count = el('p', 'count', top.length
+        ? `${found.results.length} ${found.results.length === 1 ? 'page mentions' : 'pages mention'} "${words}".${found.results.length > top.length ? ` The first ${top.length} are shown.` : ''}`
+        : `Nothing on this site mentions "${words}".`);
+      const list = el('ol', 'hits');
+      for (const hit of top) {
+        const item = el('li');
+        const link = el('a');
+        link.href = hit.url;
+        link.append(el('small', '', hit.meta.project ?? ''), el('b', '', hit.meta.title ?? hit.url));
+        const excerpt = el('p');
+        excerpt.innerHTML = hit.excerpt; // Pagefind escapes the page's text and adds only <mark>
+        link.append(excerpt);
+        item.append(link);
+        list.append(item);
+      }
+      const back = el('button', 'back', 'Back to the page');
+      back.type = 'button';
+      back.addEventListener('click', () => { input.value = ''; close(); });
+      show([heading, count, list, back]);
+    }
+
+    let timer;
+    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 180); });
+    form.addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(timer); search(); });
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') { input.value = ''; close(); }
+    });
+    // "/" puts the cursor in the search box, as on most documentation sites.
+    document.addEventListener('keydown', (event) => {
+      if (event.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) {
+        event.preventDefault();
+        document.querySelector('.side .menu').open = true;
+        input.focus();
+      }
+    });
+  </script></body></html>

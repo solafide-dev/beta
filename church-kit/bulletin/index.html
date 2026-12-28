@@ -1,0 +1,729 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Make a bulletin · ChurchKit · Sola Fide</title><meta name="description" content="Free software that helps an AI agent take on a church's weekly work: posting sermons and clips, making bulletins and slides, organizing songs, getting approvals, and keeping up with events, retreats and building maintenance."><meta name="theme-color" content="#070707"><meta name="color-scheme" content="dark"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://beta.solafide.dev/church-kit/bulletin/"><meta property="og:title" content="Make a bulletin · ChurchKit · Sola Fide"><meta property="og:description" content="Free software that helps an AI agent take on a church's weekly work: posting sermons and clips, making bulletins and slides, organizing songs, getting approvals, and keeping up with events, retreats and building maintenance."><meta property="og:url" content="https://beta.solafide.dev/church-kit/bulletin/"><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Mark.C5EacCSS.css"><link rel="stylesheet" href="/_astro/600.3ONRQ5RP.css"><link rel="stylesheet" href="/_astro/Docs.l00b3Ah-.css"></head><body><p class="beta">Draft. The real site is <a href="https://solafide.dev">solafide.dev</a>.</p><header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" aria-hidden="true"><path class="edge" stroke-width="2" d="M50 4 96 50 50 96 4 50Z"></path><path class="edge" stroke-width="0.8" d="M50 14 86 50 50 86 14 50Z"></path><g stroke-width="2.6"><path class="dim" d="M41.3 67 20.6 55"></path><path class="dim" d="M45 63.3 32 40.8"></path><path class="lit" d="M50 62V24"></path><path class="dim" d="M55 63.3 68 40.8"></path><path class="dim" d="M58.7 67 79.4 55"></path></g></svg><span>Sola Fide</span></a><a class="repo" href="https://github.com/solafide-dev/church-kit">GitHub</a></header><div class="shell"><nav class="side" aria-label="Everything on this site"><details class="menu" open><summary>Menu</summary><form class="search" role="search" data-search><input type="search" name="q" placeholder="Search this site" aria-label="Search this site" autocomplete="off" spellcheck="false"></form><a class="home" href="/documentation/">Documentation</a><details class="proj"><summary>What We Confess</summary><a class="over" href="/what-we-confess/">What We Confess</a><a class="over" href="/creeds-and-confessions/">Creeds and confessions</a><details class="grp"><summary>The creeds</summary><ol><li><a href="/creeds-and-confessions/apostles-creed/">The Apostles&#39; Creed</a></li><li><a href="/creeds-and-confessions/nicene-creed/">The Nicene Creed</a></li><li><a href="/creeds-and-confessions/chalcedonian-definition/">The Definition of Chalcedon</a></li><li><a href="/creeds-and-confessions/athanasian-creed/">The Athanasian Creed</a></li></ol></details><details class="grp"><summary>The Westminster Standards</summary><ol><li><a href="/creeds-and-confessions/westminster-confession/">The Westminster Confession</a></li><li><a href="/creeds-and-confessions/westminster-shorter-catechism/">The Shorter Catechism</a></li><li><a href="/creeds-and-confessions/westminster-larger-catechism/">The Larger Catechism</a></li></ol></details><details class="grp"><summary>The Second London Baptist Confession</summary><ol><li><a href="/creeds-and-confessions/london-baptist-1689/">The London Baptist Confession of 1689</a></li></ol></details><details class="grp"><summary>The Three Forms of Unity</summary><ol><li><a href="/creeds-and-confessions/belgic-confession/">The Belgic Confession</a></li><li><a href="/creeds-and-confessions/heidelberg-catechism/">The Heidelberg Catechism</a></li><li><a href="/creeds-and-confessions/canons-of-dort/">The Canons of Dort</a></li></ol></details></details><details class="proj" open><summary>ChurchKit</summary><a class="over" href="/church-kit/">Overview</a><details class="grp"><summary>Start here</summary><ol><li><a href="/church-kit/ideas/">What you could do with it</a></li><li><a href="/church-kit/start/">Start here</a></li><li><a href="/church-kit/ai-agents/">Working with an AI agent</a></li><li><a href="/church-kit/for-the-agent/">For the agent: the details</a></li><li><a href="/church-kit/under-the-hood/">Under the hood</a></li><li><a href="/church-kit/by-yourself/">Set up by yourself</a></li></ol></details><details class="grp"><summary>Sermons every week</summary><ol><li><a href="/church-kit/automate-the-week/">Automate the whole week</a></li><li><a href="/church-kit/early-in-the-week/">Early in the week</a></li><li><a href="/church-kit/from-drive/">The week from a Drive folder</a></li><li><a href="/church-kit/from-a-live-stream/">A sermon video from your live stream</a></li><li><a href="/church-kit/podcast-to-video/">Add video to your podcast</a></li><li><a href="/church-kit/publishing/">Posting your sermons</a></li></ol></details><details class="grp"><summary>Sermons you already have</summary><ol><li><a href="/church-kit/website-from-posts/">A website from what you already post</a></li><li><a href="/church-kit/old-recordings/">Put years of old recordings online</a></li><li><a href="/church-kit/fill-the-gaps/">Fill the gaps</a></li><li><a href="/church-kit/fixing-things/">Fixing things</a></li></ol></details><details class="grp"><summary>Clips</summary><ol><li><a href="/church-kit/clips/">Clips</a></li><li><a href="/church-kit/clips-look/">How a clip looks</a></li><li><a href="/church-kit/clips-in-detail/">Clips in detail</a></li></ol></details><details class="grp" open><summary>Sunday services</summary><ol><li><a href="/church-kit/bulletin/" aria-current="page">Make a bulletin</a></li><li><a href="/church-kit/orders-of-service/">Orders of service</a></li><li><a href="/church-kit/songs/">Songs</a></li></ol></details><details class="grp"><summary>Branding</summary><ol><li><a href="/church-kit/design-language/">Your church&#39;s look</a></li></ol></details><details class="grp"><summary>People and approvals</summary><ol><li><a href="/church-kit/people/">People</a></li></ol></details><details class="grp"><summary>Everything else you do</summary><ol><li><a href="/church-kit/data-types/">Keeping track of anything else</a></li><li><a href="/church-kit/your-own-flow/">Your own flow</a></li><li><a href="/church-kit/looking-after-flows/">Looking after your flows</a></li><li><a href="/church-kit/custom/">Build your own</a></li><li><a href="/church-kit/reports/">Report a problem, share what you built</a></li></ol></details><details class="grp"><summary>Keep it running</summary><ol><li><a href="/church-kit/on-a-schedule/">Running it on a schedule</a></li><li><a href="/church-kit/saving/">Saving the church&#39;s work</a></li><li><a href="/church-kit/updating/">Updating</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/church-kit/how-it-works/">How it fits together</a></li><li><a href="/church-kit/flows/">Flows</a></li><li><a href="/church-kit/settings/">Settings</a></li><li><a href="/church-kit/providers-and-ways-in/">Providers and ways in</a></li><li><a href="/church-kit/checks/">Checks</a></li><li><a href="/church-kit/data-format/">The data format</a></li><li><a href="/church-kit/tools/">The tools</a></li><li><a href="/church-kit/tasks/">Pieces and tasks</a></li></ol></details><details class="grp"><summary>Services you can connect</summary><ol><li><a href="/church-kit/providers/">The providers</a></li><li><a href="/church-kit/providers/github/">GitHub</a></li><li><a href="/church-kit/providers/github-pages/">GitHub Pages</a></li><li><a href="/church-kit/providers/church-website/">The church&#39;s own website</a></li><li><a href="/church-kit/providers/youtube/">YouTube</a></li><li><a href="/church-kit/providers/spotify/">Spotify</a></li><li><a href="/church-kit/providers/facebook/">Facebook</a></li><li><a href="/church-kit/providers/podcast/">A podcast&#39;s feed</a></li><li><a href="/church-kit/providers/drive/">Google Drive</a></li><li><a href="/church-kit/providers/folder/">A folder</a></li><li><a href="/church-kit/providers/churchtrac/">ChurchTrac</a></li><li><a href="/church-kit/providers/email/">Email</a></li><li><a href="/church-kit/providers/muse-network/">Muse Network</a></li><li><a href="/church-kit/providers/chat/">The agent&#39;s own chat</a></li><li><a href="/church-kit/providers/agent/">The church&#39;s agent</a></li><li><a href="/church-kit/providers/gemini/">Google Gemini</a></li></ol></details><details class="grp"><summary>Under the hood</summary><ol><li><a href="/church-kit/under-the-hood/a-steps-states/">A step&#39;s states and order</a></li><li><a href="/church-kit/under-the-hood/agent-jobs/">A job for the agent, and how its answer is checked</a></li><li><a href="/church-kit/under-the-hood/asking-several-ways/">Asking several ways</a></li><li><a href="/church-kit/under-the-hood/checks/">The checks</a></li><li><a href="/church-kit/under-the-hood/clips/">Clips</a></li><li><a href="/church-kit/under-the-hood/contracts/">Pieces, tasks and tools as contracts</a></li><li><a href="/church-kit/under-the-hood/cutting/">Cutting a sermon from a service</a></li><li><a href="/church-kit/under-the-hood/days/">A day for a post</a></li><li><a href="/church-kit/under-the-hood/designs/">Cards and designs</a></li><li><a href="/church-kit/under-the-hood/done-again/">What is done again when something changes</a></li><li><a href="/church-kit/under-the-hood/every-command/">What every command does</a></li><li><a href="/church-kit/under-the-hood/faults-and-reports/">Faults and reports</a></li><li><a href="/church-kit/under-the-hood/for-the-church-as-a-whole/">Work for the church as a whole</a></li><li><a href="/church-kit/under-the-hood/history-and-sources/">History and who gave what</a></li><li><a href="/church-kit/under-the-hood/how-an-agent-comes-to-the-kit/">How an agent comes to the kit</a></li><li><a href="/church-kit/under-the-hood/how-work-moves/">How work moves</a></li><li><a href="/church-kit/under-the-hood/keys-and-sign-ins/">Keys and sign-ins</a></li><li><a href="/church-kit/under-the-hood/looking-after-flows/">Looking after flows</a></li><li><a href="/church-kit/under-the-hood/make-and-send/">Make and send</a></li><li><a href="/church-kit/under-the-hood/no-answer/">No answer</a></li><li><a href="/church-kit/under-the-hood/own-types-and-tools/">A church&#39;s own types, tools and checks</a></li><li><a href="/church-kit/under-the-hood/owner-and-admins/">The owner and the admins</a></li><li><a href="/church-kit/under-the-hood/people-titles-and-roles/">People, titles and roles</a></li><li><a href="/church-kit/under-the-hood/posting/">Posting, and never twice</a></li><li><a href="/church-kit/under-the-hood/private-and-public/">What is private and what is public</a></li><li><a href="/church-kit/under-the-hood/providers/">Providers, ways in, and falling back</a></li><li><a href="/church-kit/under-the-hood/records-and-files/">Records and files</a></li><li><a href="/church-kit/under-the-hood/reminders-and-schedules/">Reminders and schedules</a></li><li><a href="/church-kit/under-the-hood/saving/">Saving, and GitHub&#39;s own runs</a></li><li><a href="/church-kit/under-the-hood/songs-and-services/">Songs, services and what is made of them</a></li><li><a href="/church-kit/under-the-hood/sound-and-video/">Sound and video</a></li><li><a href="/church-kit/under-the-hood/taking-in-a-version/">Taking in a version</a></li><li><a href="/church-kit/under-the-hood/the-flow-file/">The flow file</a></li><li><a href="/church-kit/under-the-hood/the-life-of-a-question/">The life of a question</a></li><li><a href="/church-kit/under-the-hood/transcribing/">Transcribing</a></li><li><a href="/church-kit/under-the-hood/two-at-once-and-dying/">Two at once, and one that dies</a></li><li><a href="/church-kit/under-the-hood/website/">The sermon website, from the data to online</a></li><li><a href="/church-kit/under-the-hood/what-a-report-leaves-out/">What a report leaves out</a></li><li><a href="/church-kit/under-the-hood/what-an-agent-writes-down/">What an agent writes down</a></li><li><a href="/church-kit/under-the-hood/what-an-update-replaces/">What an update replaces</a></li><li><a href="/church-kit/under-the-hood/what-the-agent-checks-itself/">What the agent checks itself</a></li><li><a href="/church-kit/under-the-hood/what-was-agreed-to/">What was agreed to, and a change that waits</a></li><li><a href="/church-kit/under-the-hood/who-may-ask-for-what/">Who may ask for what</a></li></ol></details><details class="grp"><summary>Under the hood: commands</summary><ol><li><a href="/church-kit/under-the-hood/commands/agree/">churchkit agree</a></li><li><a href="/church-kit/under-the-hood/commands/answer/">churchkit answer</a></li><li><a href="/church-kit/under-the-hood/commands/ask/">churchkit ask</a></li><li><a href="/church-kit/under-the-hood/commands/asked/">churchkit asked</a></li><li><a href="/church-kit/under-the-hood/commands/build/">churchkit build</a></li><li><a href="/church-kit/under-the-hood/commands/check/">churchkit check</a></li><li><a href="/church-kit/under-the-hood/commands/checks/">churchkit checks</a></li><li><a href="/church-kit/under-the-hood/commands/clips/">churchkit clips</a></li><li><a href="/church-kit/under-the-hood/commands/design/">churchkit design</a></li><li><a href="/church-kit/under-the-hood/commands/do/">churchkit do</a></li><li><a href="/church-kit/under-the-hood/commands/edges/">churchkit edges</a></li><li><a href="/church-kit/under-the-hood/commands/fetch/">churchkit fetch</a></li><li><a href="/church-kit/under-the-hood/commands/find/">churchkit find</a></li><li><a href="/church-kit/under-the-hood/commands/flows/">churchkit flows</a></li><li><a href="/church-kit/under-the-hood/commands/go/">churchkit go</a></li><li><a href="/church-kit/under-the-hood/commands/join/">churchkit join</a></li><li><a href="/church-kit/under-the-hood/commands/leave/">churchkit leave</a></li><li><a href="/church-kit/under-the-hood/commands/make/">churchkit make</a></li><li><a href="/church-kit/under-the-hood/commands/map/">churchkit map</a></li><li><a href="/church-kit/under-the-hood/commands/may/">churchkit may</a></li><li><a href="/church-kit/under-the-hood/commands/migrate/">churchkit migrate</a></li><li><a href="/church-kit/under-the-hood/commands/next/">churchkit next</a></li><li><a href="/church-kit/under-the-hood/commands/note/">churchkit note</a></li><li><a href="/church-kit/under-the-hood/commands/pass/">churchkit pass</a></li><li><a href="/church-kit/under-the-hood/commands/people/">churchkit people</a></li><li><a href="/church-kit/under-the-hood/commands/pieces/">churchkit pieces</a></li><li><a href="/church-kit/under-the-hood/commands/place/">churchkit place</a></li><li><a href="/church-kit/under-the-hood/commands/plan/">churchkit plan</a></li><li><a href="/church-kit/under-the-hood/commands/provider/">churchkit provider</a></li><li><a href="/church-kit/under-the-hood/commands/providers/">churchkit providers</a></li><li><a href="/church-kit/under-the-hood/commands/pull/">churchkit pull</a></li><li><a href="/church-kit/under-the-hood/commands/reference/">churchkit reference</a></li><li><a href="/church-kit/under-the-hood/commands/remind/">churchkit remind</a></li><li><a href="/church-kit/under-the-hood/commands/report/">churchkit report</a></li><li><a href="/church-kit/under-the-hood/commands/requests/">churchkit requests</a></li><li><a href="/church-kit/under-the-hood/commands/run/">churchkit run</a></li><li><a href="/church-kit/under-the-hood/commands/save/">churchkit save</a></li><li><a href="/church-kit/under-the-hood/commands/save-order/">churchkit save-order</a></li><li><a href="/church-kit/under-the-hood/commands/send/">churchkit send</a></li><li><a href="/church-kit/under-the-hood/commands/serving/">churchkit serving</a></li><li><a href="/church-kit/under-the-hood/commands/set/">churchkit set</a></li><li><a href="/church-kit/under-the-hood/commands/setup/">churchkit setup</a></li><li><a href="/church-kit/under-the-hood/commands/show/">churchkit show</a></li><li><a href="/church-kit/under-the-hood/commands/skills/">churchkit skills</a></li><li><a href="/church-kit/under-the-hood/commands/songs/">churchkit songs</a></li><li><a href="/church-kit/under-the-hood/commands/start/">churchkit start</a></li><li><a href="/church-kit/under-the-hood/commands/tasks/">churchkit tasks</a></li><li><a href="/church-kit/under-the-hood/commands/tell/">churchkit tell</a></li><li><a href="/church-kit/under-the-hood/commands/tool/">churchkit tool</a></li><li><a href="/church-kit/under-the-hood/commands/tools/">churchkit tools</a></li><li><a href="/church-kit/under-the-hood/commands/transcripts/">churchkit transcripts</a></li><li><a href="/church-kit/under-the-hood/commands/unset/">churchkit unset</a></li><li><a href="/church-kit/under-the-hood/commands/update/">churchkit update</a></li><li><a href="/church-kit/under-the-hood/commands/use/">churchkit use</a></li><li><a href="/church-kit/under-the-hood/commands/version/">churchkit version</a></li><li><a href="/church-kit/under-the-hood/commands/who/">churchkit who</a></li></ol></details><details class="grp"><summary>Under the hood: providers</summary><ol><li><a href="/church-kit/under-the-hood/providers/agent/">The provider agent</a></li><li><a href="/church-kit/under-the-hood/providers/chat/">The provider chat</a></li><li><a href="/church-kit/under-the-hood/providers/church-website/">The provider church-website</a></li><li><a href="/church-kit/under-the-hood/providers/churchtrac/">The provider churchtrac</a></li><li><a href="/church-kit/under-the-hood/providers/drive/">The provider drive</a></li><li><a href="/church-kit/under-the-hood/providers/email/">The provider email</a></li><li><a href="/church-kit/under-the-hood/providers/facebook/">The provider facebook</a></li><li><a href="/church-kit/under-the-hood/providers/folder/">The provider folder</a></li><li><a href="/church-kit/under-the-hood/providers/gemini/">The provider gemini</a></li><li><a href="/church-kit/under-the-hood/providers/github/">The provider github</a></li><li><a href="/church-kit/under-the-hood/providers/github-pages/">The provider github-pages</a></li><li><a href="/church-kit/under-the-hood/providers/muse-network/">The provider muse-network</a></li><li><a href="/church-kit/under-the-hood/providers/podcast/">The provider podcast</a></li><li><a href="/church-kit/under-the-hood/providers/spotify/">The provider spotify</a></li><li><a href="/church-kit/under-the-hood/providers/youtube/">The provider youtube</a></li></ol></details></details><details class="proj"><summary>Sermon Indexer</summary><a class="over" href="/sermon-indexer/">Overview</a><details class="grp"><summary>Getting started</summary><ol><li><a href="/sermon-indexer/beside-what-you-have/">Add it beside what your church already does</a></li><li><a href="/sermon-indexer/online/">Putting it online</a></li></ol></details><details class="grp"><summary>Making it yours</summary><ol><li><a href="/sermon-indexer/look/">Making it look like your church</a></li><li><a href="/sermon-indexer/inside/">Inside the church&#39;s own website</a></li><li><a href="/sermon-indexer/players/">Listening and watching</a></li><li><a href="/sermon-indexer/scripture/">Scripture on the site</a></li><li><a href="/sermon-indexer/sections/">Sections of your own</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/sermon-indexer/data/">The data it reads</a></li><li><a href="/sermon-indexer/form/">The pages without a frame</a></li><li><a href="/sermon-indexer/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Rafters</summary><a class="over" href="/rafters/">Overview</a></details><details class="proj"><summary>VivaVox</summary><a class="over" href="/vivavox/">Overview</a><details class="grp"><summary>Guides</summary><ol><li><a href="/vivavox/freeshow/">Starting and stopping from FreeShow</a></li></ol></details></details><details class="proj"><summary>ExAuditu</summary><a class="over" href="/exauditu/">Overview</a><details class="grp"><summary>The guides</summary><ol><li><a href="/exauditu/getting-started/">Getting started</a></li><li><a href="/exauditu/audio-sources/">Audio sources</a></li><li><a href="/exauditu/speech-engines/">Speech engines</a></li><li><a href="/exauditu/bible-plugin/">The Bible plugin</a></li><li><a href="/exauditu/phrases-plugin/">The Phrases plugin</a></li><li><a href="/exauditu/actions/">Actions</a></li><li><a href="/exauditu/settings-file/">The settings file</a></li><li><a href="/exauditu/command-line/">The command line</a></li><li><a href="/exauditu/writing-a-plugin/">Writing a plugin</a></li><li><a href="/exauditu/troubleshooting/">When something goes wrong</a></li></ol></details><details class="grp"><summary>More</summary><ol><li><a href="/exauditu/readme/">ExAuditu&#39;s guides</a></li><li><a href="/exauditu/reference/plugins/">Plugins and their details</a></li><li><a href="/exauditu/reference/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Study</summary><a class="over" href="/about-study/">Overview</a><details class="grp"><summary>Using it</summary><ol><li><a href="/about-study/using/">Using Study</a></li></ol></details><details class="grp"><summary>The data</summary><ol><li><a href="/about-study/sources/">Sources and licenses</a></li><li><a href="/about-study/data/">The data files</a></li></ol></details><details class="grp"><summary>Working on it</summary><ol><li><a href="/about-study/building/">Building Study</a></li></ol></details></details><details class="proj"><summary>Lectern</summary><a class="over" href="/lectern/">Overview</a></details><details class="proj"><summary>Scriptorium</summary><a class="over" href="/scriptorium/">Overview</a></details></details><script>
+        if (matchMedia('(max-width: 52rem)').matches) document.currentScript.previousElementSibling.open = false;
+      </script></nav><main class="doc"><section class="results" data-results hidden aria-live="polite"></section><div data-page><article class="prose" data-pagefind-body data-pagefind-meta="project:ChurchKit"><h1 id="make-a-bulletin">Make a bulletin</h1>
+<blockquote>
+<p>“The bulletin takes up my whole Friday.”</p>
+</blockquote>
+<p>Send your agent the order of service, and ChurchKit makes a bulletin you can print, in your church’s colors and fonts. You approve it. If a
+hymn changes after that, it makes a new one and checks with you again.</p>
+<p><img alt="Two pages of a folded bulletin: one with a call to worship for leader and people, two songs with all their words and a psalm, and one with the news, what is coming up, and lines for notes" loading="lazy" decoding="async" width="1576" height="1061" src="/_astro/bulletin-week.L7ugkNpy_1yzSU6.webp"></p>
+<p>It can include:</p>
+<ul>
+<li>the order of service, with who leads and when to stand;</li>
+<li><strong>responsive readings,</strong> creeds and prayers, with what everyone says in bold;</li>
+<li><strong>songs</strong> by title, by hymnal number, or with <strong>all the words,</strong> if you don’t use a screen;</li>
+<li>Scripture readings, printed out or just the reference;</li>
+<li><strong>this week’s announcements</strong> and <strong>upcoming events;</strong></li>
+<li>who’s serving, a QR code for giving, a picture, and room for sermon notes.</li>
+</ul>
+<p>Print it on letter, legal or whatever you use: flat, folded into a booklet, folded in three, or two to a sheet and cut.</p>
+<h2 id="what-to-say-to-your-agent">What to say to your agent</h2>
+<blockquote>
+<p>Make our bulletin for Sunday. Here’s a photo of the order of service, and here’s an old bulletin we like. Show me pictures
+after each change.</p>
+</blockquote>
+<p>It will ask what paper you print on, whether it folds, and what you want in it. After that, a normal week sounds like this:</p>
+<blockquote>
+<p>Here’s Sunday’s order of service. For announcements: the roof is finished, and thank you to everyone who gave.</p>
+</blockquote>
+<p><strong>Upcoming events</strong> can fill themselves in. Ask your agent to <a href="/church-kit/data-types/#another-example-events-in-the-bulletin">keep track of your events</a>, and the
+next few weeks are in the bulletin without anyone typing them again.</p>
+<p><strong>Before you print:</strong> songs still under copyright need a license if you print the lyrics. And have the agent check the order of service one last time, in case
+something changed.</p>
+<hr>
+<p>The rest of this page is for your agent, or for you at a command line.</p>
+<h2 id="how-it-works">How it works</h2>
+<p>The tool <code>make-bulletin</code> makes a PDF from an <a href="/church-kit/orders-of-service/">order of service</a>. It uses the colors, fonts and logo you’ve set for everything
+(<a href="/church-kit/design-language/">Your church’s look</a>). You can change as much of the rest as you like, one step at a time:</p>
+<ol>
+<li>pick a design, or a <a href="/church-kit/design-language/#the-first-talk">starting point</a> that includes a bulletin;</li>
+<li>change its colors, fonts and style;</li>
+<li>choose what goes in it, using blocks;</li>
+<li>choose the paper and the fold;</li>
+<li>add a stylesheet;</li>
+<li>replace one of the templates;</li>
+<li>make your own blocks.</li>
+</ol>
+<p>Stop as soon as you like what you see. Updates keep all of your changes.</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>How it looks (steps 1, 2, 5 and 6)</td>
+<td><code>design/bulletin.toml</code>, and the folder <code>design/bulletin/</code></td>
+</tr>
+<tr>
+<td>What is on it and on what paper (steps 3 and 4)</td>
+<td><code>config/make-bulletin.toml</code>, with the files its blocks name in <code>resources/make-bulletin/</code></td>
+</tr>
+<tr>
+<td>Your own blocks (step 7)</td>
+<td><code>custom/blocks/</code></td>
+</tr>
+</tbody>
+</table>
+<p>The bulletin in the picture above is this, in <code>config/make-bulletin.toml</code>:</p>
+<pre><code class="language-toml"># config/make-bulletin.toml
+songs = "words"
+layout = "folded"
+
+[[blocks]]
+block = "cover"
+size = "page"
+
+[[blocks]]
+block = "order"
+
+[[blocks]]
+block = "text"
+title = "News"
+page = "new"
+text = "The roof is finished. Thank you to everybody who gave."
+
+[[blocks]]
+title = "Coming up"
+type = "custom-event"
+label = "{title}"
+detail = "{date}, {time}, {custom-where}"
+words = "{custom-news}"
+days = 21
+many = 5
+
+[[blocks]]
+block = "notes"
+lines = 9
+</code></pre>
+<p><img alt="The two designs that come with the kit, Classic and Modern, with the same service" loading="lazy" decoding="async" width="1724" height="668" src="/_astro/bulletin.Cf3olDIT_ZPleXb.webp"></p>
+<p><img alt="Three made-up churches: a half sheet made with settings alone, a magazine with blocks of its own, and a sheet folded in three with templates of its own" loading="lazy" decoding="async" width="1930" height="608" src="/_astro/bulletin-three.KcRki71U_ZghjIs.webp"></p>
+<p>The kit’s own part needs <code>churchkit fetch services</code>.</p>
+<h2 id="look-while-you-change-it">Look while you change it</h2>
+<pre><code class="language-sh">churchkit design show bulletin             # made-up services and the church's own past ones; says what is wrong
+churchkit make bulletin --example          # a made-up service: a full liturgy, with something of everything
+churchkit make bulletin --example short    # a made-up service: a short, plain one
+churchkit make bulletin service/2027-01-03-morning-worship    # a real one
+churchkit check                            # what is wrong, and where
+</code></pre>
+<p><code>show</code> tries your bulletin on a plain service, a full one and a tricky one, and on services you’ve already
+had. It saves a picture of every page in <code>work/design/bulletin/</code> and tells you about any problems it finds:
+a line that isn’t printed, text too close to the edge for a printer, text that’s too small or too
+faint, or a responsive reading split between two pages. Look at every picture after each change.
+If you don’t have some information yet, the example makes it up so you can see that part.</p>
+<h2 id="approving-a-design">Approving a design</h2>
+<p>If you use one of ChurchKit’s designs with your own colors and fonts, you don’t have to approve the design. If you’ve
+changed it (anything in <code>design/bulletin.toml</code> or <code>design/bulletin/</code>), someone has to approve it before it’s used:</p>
+<pre><code class="language-sh">churchkit design approve bulletin --by "the pastor"
+</code></pre>
+<p>Until then, ChurchKit prints its own plain design instead, and
+<code>churchkit next</code> tells you. The same thing happens if you change the design later, or if one week’s text doesn’t fit it. You’re
+always told which design you got (<a href="/church-kit/design-language/#when-a-week-does-not-fit">Your church’s look</a>). If the
+computer is just too busy, the step stops, and you run it again.</p>
+<h2 id="approving-a-bulletin">Approving a bulletin</h2>
+<p>An approval only covers the bulletin that person saw. If anything on it changes afterward, like a line of the
+service, a lyric, an event, an announcement or the design, <code>churchkit go</code> makes a new one and asks for approval again.</p>
+<p>The same goes for the slides, and for anything <a href="/church-kit/custom/#done-again-when-something-changes">a tool you’ve built</a>
+makes from the service, if its task says what it <code>shows</code>. If your flow sends the bulletin somewhere, like the office’s folder, it sends the new
+one after it’s approved.</p>
+<p>After the day of the service, ChurchKit doesn’t make it again by itself. It tells you so, and shows the command to do it
+anyway. Updating ChurchKit never changes a bulletin that’s been approved.</p>
+<h2 id="1-a-design">1. A design</h2>
+<pre><code class="language-toml"># design/bulletin.toml
+like = "classic"
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Design</th>
+<th>Look</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>classic</code></td>
+<td>Type like a book’s, headings in spaced capitals between two thin lines, and a row of dots from each item to its details. All in black.</td>
+</tr>
+<tr>
+<td><code>modern</code></td>
+<td>Clean, left-aligned type, with item names in their own column and headings in your church’s color.</td>
+</tr>
+</tbody>
+</table>
+<p>Everything else in that file is laid over the design it is <code>like</code>. A
+<a href="/church-kit/design-language/#the-first-talk">starting point</a> (<code>churchkit design starts</code>) brings a bulletin that goes with its
+card and slides, some with a shape of their own: a magazine with a picture on its cover, a half sheet with a
+panel down the side, a sheet folded in three.</p>
+<h2 id="2-changes-over-the-design">2. Changes over the design</h2>
+<p>Say only what is different. The rest stays the design’s.</p>
+<pre><code class="language-toml"># design/bulletin.toml
+like = "modern"
+
+[colors]
+accent = "#2f5d50"
+
+[fonts]
+display = "EB Garamond"
+
+[style]
+heading_case = "normal"
+margin = "0.6in"
+
+[looks]
+section = { size = 1.3, bold = false }
+</code></pre>
+<p><strong><code>[colors]</code></strong> has the names every item of the church’s look has. A color is <code>"#2f5d50"</code>, or <code>"church"</code> for the
+one of that name in <code>design/design.toml</code>. Paper is not a screen: a design says which of the church’s colors
+it prints, so that a church with a dark website does not get a black page.</p>
+<table>
+<thead>
+<tr>
+<th>Color</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>bg</code></td>
+<td>The page. Anything but white is printed to the edges.</td>
+</tr>
+<tr>
+<td><code>text</code>, <code>muted</code></td>
+<td>The words, and the quieter ones.</td>
+</tr>
+<tr>
+<td><code>accent</code></td>
+<td>The church’s color, for headings and names.</td>
+</tr>
+<tr>
+<td><code>accent-soft</code></td>
+<td>The tint of a box.</td>
+</tr>
+<tr>
+<td><code>line</code>, <code>faint</code></td>
+<td>The lines, and the ones to write on.</td>
+</tr>
+<tr>
+<td><code>band</code>, <code>band-text</code></td>
+<td>A side panel, or the panel on a cover’s picture, and the words on it.</td>
+</tr>
+</tbody>
+</table>
+<p><strong><code>[fonts]</code></strong> has <code>body</code> and <code>display</code> (headings). EB Garamond, Figtree, Bebas Neue and Anton come with the kit. For
+another, bring its files in (<code>.ttf</code> or <code>.otf</code>: plain, bold, italic) with <code>churchkit design take FILE</code>, which puts
+them in <code>design/fonts/</code>, and write its name, or a file’s name. <code>bold</code> is for a font whose bold letters are a font apart. A letter the
+chosen font lacks is taken from another font there. One that no font has stops the bulletin, and the
+kit says which.</p>
+<p><strong><code>[style]</code></strong> is the shape.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>size</code></td>
+<td>The type, in points: one size, or a list to choose from. The largest that takes no more paper is used.</td>
+</tr>
+<tr>
+<td><code>margin</code></td>
+<td>The white space round the page: <code>"0.6in"</code>, <code>"15mm"</code>, or points.</td>
+</tr>
+<tr>
+<td><code>leading</code></td>
+<td>From one line to the next: <code>1.2</code>.</td>
+</tr>
+<tr>
+<td><code>columns</code>, <code>column_gap</code>, <code>column_line</code></td>
+<td>How many columns a page has, the space between them, and whether a line stands there.</td>
+</tr>
+<tr>
+<td><code>heading_case</code>, <code>wordmark_case</code></td>
+<td><code>upper</code> or <code>normal</code>, for headings and for the church’s name.</td>
+</tr>
+<tr>
+<td><code>heading_rule</code>, <code>section_rule</code></td>
+<td>The line at a heading: <code>none</code>, <code>above</code>, <code>under</code>, <code>both</code>, <code>sides</code> or <code>bar</code>.</td>
+</tr>
+<tr>
+<td><code>rule</code></td>
+<td>How thick lines are, in points.</td>
+</tr>
+<tr>
+<td><code>ornament</code></td>
+<td>Under the service’s name: <code>diamond</code>, <code>bar</code>, <code>line</code> or <code>none</code>.</td>
+</tr>
+<tr>
+<td><code>item</code>, <code>item_column</code></td>
+<td><code>line</code> puts an item’s name and what it is on one line. <code>column</code> gives names a column, with this share of the width.</td>
+</tr>
+<tr>
+<td><code>dots</code></td>
+<td>A row of dots to what an item is.</td>
+</tr>
+<tr>
+<td><code>page_number</code></td>
+<td><code>middle</code>, <code>outside</code> or <code>none</code>.</td>
+</tr>
+<tr>
+<td><code>cover_frame</code>, <code>cover_down</code></td>
+<td>Round a cover that is a page: <code>none</code>, <code>single</code>, <code>double</code> or <code>band</code>; and how far down its words begin, 0 to 1.</td>
+</tr>
+<tr>
+<td><code>side</code>, <code>side_width</code></td>
+<td>Which side a panel is on, and its share of the page.</td>
+</tr>
+<tr>
+<td><code>radius</code></td>
+<td>How round boxes are.</td>
+</tr>
+<tr>
+<td><code>logo_height</code></td>
+<td>The logo’s height, in lines of type.</td>
+</tr>
+</tbody>
+</table>
+<p><strong><code>[looks]</code></strong> is how one sort of words is printed. Each look may have <code>font</code> (<code>body</code> or <code>display</code>),
+<code>bold</code>, <code>italic</code>, <code>size</code> (times the type), <code>color</code> (a name from <code>[colors]</code>), <code>upper</code>, <code>track</code> (space between letters),
+<code>align</code> (<code>left</code>, <code>center</code>, <code>right</code>), <code>before</code> (white space above, in lines) and <code>rise</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Looks</th>
+<th>Which words</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>wordmark</code>, <code>name</code>, <code>date</code>, <code>theme</code></td>
+<td>The head of a page: the church, the service, its day, its theme.</td>
+</tr>
+<tr>
+<td><code>cover-wordmark</code>, <code>cover-name</code>, <code>cover-date</code></td>
+<td>The same on a cover that is a page.</td>
+</tr>
+<tr>
+<td><code>heading</code>, <code>section</code>, <code>subheading</code></td>
+<td>A block’s heading; one in the order of service; a small one.</td>
+</tr>
+<tr>
+<td><code>item</code>, <code>label</code>, <code>detail</code>, <code>beside</code>, <code>note</code></td>
+<td>A line of the order: the whole of it, its name, what it is, what is said of that, and “(stand)”.</td>
+</tr>
+<tr>
+<td><code>direction</code></td>
+<td>“All bow.”</td>
+</tr>
+<tr>
+<td><code>reading</code>, <code>leader</code>, <code>people</code>, <code>who</code>, <code>verse</code></td>
+<td>A passage, what a leader says, what everyone says, whose words they are, a verse’s number.</td>
+</tr>
+<tr>
+<td><code>part</code>, <code>sung</code>, <code>again</code></td>
+<td>“Verse 1”, its words, and “(Chorus)” when it comes back.</td>
+</tr>
+<tr>
+<td><code>standing</code>, <code>soft</code></td>
+<td>The church’s own words, and <code>*italic*</code> in them.</td>
+</tr>
+<tr>
+<td><code>small</code>, <code>number</code>, <code>text</code></td>
+<td>Small print, the page’s number, and the rest.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-blocks">3. Blocks</h2>
+<p>A bulletin is made of blocks, printed in the order you list them:</p>
+<pre><code class="language-toml">[[blocks]]
+block = "cover"
+size = "page"
+picture = "harbor.jpg"
+picture_place = "across"
+
+[[blocks]]
+block = "order"
+page = "new"
+
+[[blocks]]
+block = "text"
+title = "Give"
+text = "By the box at the door, or here:"
+qr = "https://example.org/give"
+page = "side"
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>What it prints</th>
+<th>Its own settings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>cover</code></td>
+<td>The logo, the church, the service, its day, place and theme.</td>
+<td><code>size</code>: the <code>head</code> of a page, or a <code>page</code> of its own; <code>logo</code>; <code>text</code>; <code>qr</code>; <code>picture</code>, and <code>picture_place</code>: <code>under</code> the words, <code>across</code> the whole page, or its <code>top</code> half</td>
+</tr>
+<tr>
+<td><code>text</code></td>
+<td>The church’s own words, as many of these as it wants: <code>**bold**</code>, <code>*italic*</code>, <code>- </code> for a list, <code># </code> for a small heading.</td>
+<td><code>text</code>, or <code>file</code>; <code>picture</code>, <code>picture_width</code>; <code>qr</code>, an address drawn as a code to scan, and <code>qr_words</code> beside it</td>
+</tr>
+<tr>
+<td><code>order</code></td>
+<td>The order of service.</td>
+<td><code>songs</code>, <code>readings</code>; <code>before</code>, <code>after</code>: the headings over what is outside the service; <code>outside</code></td>
+</tr>
+<tr>
+<td><code>serving</code></td>
+<td>Who serves that day.</td>
+<td></td>
+</tr>
+<tr>
+<td><code>notes</code></td>
+<td>Lines to write on. They fill the page, and any page of a folded bulletin that would be empty.</td>
+<td><code>sermon</code>, <code>lines</code></td>
+</tr>
+<tr>
+<td><code>piece</code></td>
+<td>One piece of the church’s data.</td>
+<td>See below</td>
+</tr>
+<tr>
+<td><code>records</code></td>
+<td>A list from the church’s data.</td>
+<td>See below</td>
+</tr>
+</tbody>
+</table>
+<p>Files (<code>file</code>, <code>picture</code>) are in <code>resources/make-bulletin/</code>; a picture of the church’s look in <code>design/art/</code> is found by its name as well. Every block also takes:</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>title</code></td>
+<td>A heading over it.</td>
+</tr>
+<tr>
+<td><code>page</code></td>
+<td><code>new</code> begins a page. <code>back</code> is the last page of all. <code>side</code> is a panel down the side of the page it would be on; pages after that one keep the room, so begin a <code>new</code> page when the panel’s is full.</td>
+</tr>
+<tr>
+<td><code>columns</code></td>
+<td>How many columns its page has. Another number than the block before it begins a page.</td>
+</tr>
+<tr>
+<td><code>across</code></td>
+<td>On a page with columns, it stands over all of them, at the top.</td>
+</tr>
+<tr>
+<td><code>box</code></td>
+<td>A tinted box round it.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="this-weeks-announcements">This week’s announcements</h3>
+<p>Keep your weekly announcements in a file instead of in the settings:</p>
+<pre><code class="language-toml">[[blocks]]
+block = "text"
+title = "Announcements"
+file = "news.txt"
+</code></pre>
+<p>Put the text in <code>resources/make-bulletin/news.txt</code>. When you change it, ChurchKit makes a new bulletin and asks for approval. If your church has
+<a href="/church-kit/people/#a-change-takes-a-word">an admin</a>, changes in <code>config/</code> need the admin’s approval every time. Changes in this file don’t.</p>
+<h3 id="any-piece-of-the-data-with-no-code">Any piece of the data, with no code</h3>
+<p>The same two lines as on the website show one piece:</p>
+<pre><code class="language-toml">[[blocks]]
+title = "Talk it over"
+piece = "custom-questions"
+of = "sermon"
+</code></pre>
+<p><code>piece</code> is any piece of the service, the kit’s or <a href="/church-kit/custom/#a-piece-of-sermon-data">the church’s own</a>; with
+<code>of = "sermon"</code>, of the sermon preached at it. Text, a list, a link and a list of links look as they do on the
+website. For a table, <code>label</code> and <code>detail</code> say what stands where: <code>label = "{role}"</code>, <code>detail = "{names}"</code>. In a week without the piece,
+the block is not there.</p>
+<p>A list of <a href="/church-kit/data-types/">records of any type</a> the church keeps, its events say:</p>
+<pre><code class="language-toml">[[blocks]]
+title = "This week"
+type = "custom-event"
+label = "{title}"
+detail = "{date}, {custom-where}"
+days = 7
+many = 5
+</code></pre>
+<p><code>words</code> is printed under each. <code>by</code> is the piece they are put in order by, the date unless it says another. <code>days</code> counts from the day of the service; <code>-7</code> is the week
+before. Dates and times are written out.</p>
+<p>The notes for those who serve, on a service or on a line, are never given to a block. Of a sermon, a block shows only what
+the website would: never a copy of the recording that the church keeps to itself, and nothing of a sermon a person has hidden.</p>
+<h2 id="4-paper-folds-and-pages">4. Paper, folds and pages</h2>
+<pre><code class="language-toml">layout = "folded"
+paper = "legal"
+</code></pre>
+<table>
+<thead>
+<tr>
+<th><code>layout</code></th>
+<th>What comes out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>flat</code></td>
+<td>Full pages.</td>
+</tr>
+<tr>
+<td><code>folded</code></td>
+<td>A booklet, with two pages on each side of the paper.</td>
+</tr>
+<tr>
+<td><code>threefold</code></td>
+<td>One sheet folded in thirds, with three panels on each side. The first block is the front, and <code>page = "back"</code> is the back. If the text needs more than six panels, ChurchKit tells you what to do.</td>
+</tr>
+<tr>
+<td><code>half</code></td>
+<td>The same small page twice on each sheet, to cut in two.</td>
+</tr>
+</tbody>
+</table>
+<p>Except for <code>flat</code>, print on both sides and flip on the short edge. <code>paper</code> is <code>letter</code>, <code>legal</code>, <code>tabloid</code>,
+<code>half-letter</code>, <code>a3</code>, <code>a4</code>, <code>a5</code>, or two sides: <code>"8.5in x 14in"</code>. Most office printers can’t print on the outer
+quarter inch of the page.</p>
+<h3 id="when-pages-come-out-empty">When pages come out empty</h3>
+<p>A folded sheet has four pages, and a booklet has a multiple of four. A short service may not fill them. ChurchKit
+tells you which pages are empty, or have nothing but lines for notes (<code>churchkit design show bulletin</code>
+shows this for the samples and for your own services). It isn’t an error, but you probably don’t want to hand out a bulletin with blank
+pages. Fix it when you design the bulletin. Look at your shortest week, and try these in order:</p>
+<ol>
+<li><strong>Use a smaller sheet.</strong> <code>layout = "half"</code> is one small page, front and back, two to a sheet. Most services fit on it if you don’t print the
+lyrics. <code>layout = "flat"</code> is one full page. Ask first whether your church cares about the fold.</li>
+<li><strong>Print more of the service.</strong> Add the full readings (<code>readings = "words"</code>), a creed or a
+prayer, the lyrics or first lines (<code>songs</code>), or who’s serving (<code>serving</code>).</li>
+<li><strong>Add something from the week.</strong> Use a <code>text</code> block for announcements, a list of upcoming
+events, or questions about the sermon. Each one only shows up in weeks that have it.</li>
+<li><strong>Leave one page for notes.</strong> The <code>notes</code> block fills its page with lines, along with any page that would otherwise
+be empty. One page of lines is helpful. Two mean the sheet is too big. <code>lines = 12</code> sets a
+fixed number of lines.</li>
+<li><strong>Add a page about your church:</strong> what you believe, when you meet, how to give. Use a <code>text</code> block with
+<code>page = "back"</code>. It stays the same every week, and visitors read it.</li>
+</ol>
+<p>Other settings change how the service is printed: <code>songs</code>, <code>hymnal</code>, <code>readings</code>, <code>leaders</code>, <code>posture</code>, <code>postures</code>,
+and <code>ccli_licence</code>. <code>churchkit tool make-bulletin</code> explains each one. The logo comes from <code>design/design.toml</code>.</p>
+<p>You can print songs four ways (<code>songs</code>): the <code>title</code>; the title with its <code>number</code> in the hymnal and its tune;
+the hymnal number and the <code>first-line</code>, if people use a hymnal (name it in <code>hymnal</code>; the song’s lyrics have to be in your library); or the full <code>words</code>.</p>
+<h2 id="5-a-stylesheet">5. A stylesheet</h2>
+<p>Use a stylesheet for anything the settings can’t do. It’s <code>design/bulletin/style.typ</code>, written in <a href="https://typst.app/docs">Typst</a>, and it works like a
+website’s stylesheet. Every look is a label:</p>
+<pre><code class="language-typst">#show &#x3C;section>: set text(fill: colors.accent, tracking: 0.05em)
+#show &#x3C;label>: it => underline(it)
+</code></pre>
+<h2 id="6-a-template-in-place-of-the-kits">6. A template in place of the kit’s</h2>
+<p>A file in <code>design/bulletin/</code> with the same name as one in <code>tools/make-bulletin/templates/</code> is used in its place:
+<code>cover.typ</code>, <code>order.typ</code>, <code>text.typ</code>, <code>serving.typ</code>, <code>notes.typ</code>, <code>piece.typ</code>, <code>records.typ</code>, and <code>page.typ</code>, which
+draws the frame and the page’s number. Copy the kit’s, and change the copy. A file that others import begins with <code>_</code>.</p>
+<p>Keep its first line, <code>// order.typ, version 1</code>. When an update changes the kit’s template, <code>churchkit check</code>
+says so, with what changed. The church’s stays in use.</p>
+<h2 id="7-a-block-of-the-churchs-own">7. A block of the church’s own</h2>
+<p><strong>A block</strong> is <code>custom/blocks/news.typ</code>, listed as <code>block = "custom-news"</code>:</p>
+<pre><code class="language-typst">#import "/kit.typ": *
+
+#let draw(service, settings, church) = {
+  headline(settings.title)
+  for event in records("custom-event") {
+    item(event.title, detail: event.date)
+  }
+}
+</code></pre>
+<p>Beside it, <code>custom/blocks/news.toml</code> says what it is, the settings it has, and which records it reads:</p>
+<pre><code class="language-toml">title = "News"
+about = "What is coming up."
+reads = ["custom-event"]
+
+[settings.photo]
+about = "A picture for it."
+default = ""
+is = "file"
+</code></pre>
+<p><code>is = "file"</code> is a file in <code>resources/make-bulletin/</code>, and <code>is = "qr"</code> an address drawn as a code: the block gets
+a picture to print with <code>picture(settings.photo)</code>.</p>
+<p><code>service</code> has <code>name</code>, <code>day</code>, <code>date</code>, <code>times</code>, <code>place</code>, <code>season</code>, <code>theme</code>, <code>serving</code>, <code>sermons</code> (its lines
+that are a sermon), <code>small</code> (the small print) and <code>lines</code>. Each line has <code>label</code>, <code>kind</code>, <code>detail</code>, <code>beside</code>, <code>note</code>, <code>direction</code>, <code>title</code>,
+<code>passage</code>, <code>led_by</code>, <code>when</code>, <code>together</code>, and these to print: <code>words</code> and <code>after</code> (each with <code>who</code>, <code>all</code>, <code>text</code>, <code>verse</code>,
+<code>direction</code>), <code>parts</code> (each with <code>name</code>, <code>lines</code>, <code>again</code>) and <code>credits</code>. Every key is there, empty when nothing
+is known.</p>
+<p><code>kit.typ</code> gives:</p>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>What it prints</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>headline(words)</code>, <code>section(words, detail:)</code></td>
+<td>A heading, and one in the order.</td>
+</tr>
+<tr>
+<td><code>item(name, detail:, note:, beside:, whole:, sticky:, ..under)</code></td>
+<td>A line of the order, with what comes under it. <code>whole</code> keeps it on one page. <code>sticky</code> keeps it with what follows.</td>
+</tr>
+<tr>
+<td><code>spoken(words)</code>, <code>sung(parts)</code></td>
+<td>What is said, and a song. Give them to <code>item</code>, or join them: <code>spoken(line.words).join()</code>.</td>
+</tr>
+<tr>
+<td><code>direction(words)</code>, <code>small(words)</code>, <code>ornament()</code></td>
+<td>A direction, small print, the design’s ornament.</td>
+</tr>
+<tr>
+<td><code>say(look, words)</code>, <code>run(look, words)</code></td>
+<td>A line of its own in any look, and words inside a line.</td>
+</tr>
+<tr>
+<td><code>prose(words)</code>, <code>prose-or-line(words)</code></td>
+<td>The church’s own words, with <code>**bold**</code> and lists.</td>
+</tr>
+<tr>
+<td><code>picture(path, width:, height:, align:)</code>, <code>scan(path, words:, width:)</code></td>
+<td>A picture, and a code to scan.</td>
+</tr>
+<tr>
+<td><code>shown(part)</code></td>
+<td>What a block without code shows.</td>
+</tr>
+<tr>
+<td><code>writing-lines(count:)</code></td>
+<td>Lines to write on.</td>
+</tr>
+<tr>
+<td><code>together(body)</code>, <code>on-band(body)</code>, <code>page-wide(body, height:)</code></td>
+<td>Kept on one page; in the color for a band; over the whole page, past its margins.</td>
+</tr>
+<tr>
+<td><code>records(type)</code></td>
+<td>The records the block <code>reads</code>.</td>
+</tr>
+<tr>
+<td><code>colors</code>, <code>style</code>, <code>size</code>, <code>church</code>, <code>page-width</code>, <code>page-height</code>, <code>page-margin</code></td>
+<td>The colors by name, the style, the size of the type, the church, the page.</td>
+</tr>
+</tbody>
+</table>
+<p>These names stay from one version of the kit to the next.</p>
+<p>A design of the church’s own is the folder <code>design/</code> itself: <code>bulletin.toml</code>, with the templates and the
+stylesheet in <code>bulletin/</code>. To give it to another church, give them those.</p>
+<h2 id="one-bulletin-made-new-for-one-service">One bulletin made new, for one service</h2>
+<p>A church can have a bulletin made new by its agent for a service that is unlike the others (Christmas Eve, a
+wedding): <code>churchkit design week bulletin SERVICE</code> puts a copy of the church’s design in that service’s
+working folder to change, and it goes through the same checks. You approve it for that service. To have every week’s bulletin made this way, use <code>churchkit design way bulletin weekly</code>
+(<a href="/church-kit/design-language/#which-way-for-each-item">Your church’s look</a>).</p>
+<h2 id="traps">Traps</h2>
+<ul>
+<li><strong>A QR code nobody tested.</strong> Scan the printed page with a phone.</li>
+<li><strong>A page printed on the long edge</strong> comes out upside down on one side. Choose the short edge.</li>
+<li><strong>Songs in copyright.</strong> <code>songs = "words"</code> needs a license.</li>
+</ul></article><nav class="pager" aria-label="More guides"><a href="/church-kit/clips-in-detail/"><small>Previous</small>Clips in detail</a><a class="next" href="/church-kit/orders-of-service/"><small>Next</small>Orders of service</a></nav><p class="source">This page is <a href="https://github.com/solafide-dev/church-kit/blob/main/docs/bulletin.md">docs/bulletin.md</a> in the project's repository.</p></div></main></div><script type="module" src="/_astro/Docs.astro_astro_type_script_index_0_lang.CLN_qB21.js"></script><script>
+    // Every heading can be linked to: choosing a heading, or the # beside it, puts its
+    // anchor in the address (/what-we-confess/#ai-and-the-work-of-the-church), ready to
+    // copy. A heading with no id of its own takes the id of the chapter, article or
+    // question it heads (the creeds and confessions).
+    (() => {
+      for (const h of document.querySelectorAll('main.doc :is(h1, h2, h3, h4)')) {
+        const id = h.id || h.closest('.part[id], .item[id]')?.id;
+        if (!id || h.querySelector('a.hx')) continue;
+        const a = document.createElement('a');
+        a.className = 'hx';
+        a.href = '#' + encodeURIComponent(id);
+        a.textContent = '#';
+        a.setAttribute('aria-label', 'Link to this section: ' + h.textContent.trim());
+        h.classList.add('linked');
+        h.append(' ', a);
+        h.addEventListener('click', (event) => {
+          if (event.target.closest('a') || getSelection()?.toString()) return;
+          location.hash = a.hash;
+        });
+      }
+    })();
+  </script><script type="module">
+    const form = document.querySelector('[data-search]');
+    const input = form.querySelector('input');
+    const out = document.querySelector('[data-results]');
+    const page = document.querySelector('[data-page]');
+    let pagefind;
+    let latest = 0;
+
+    const show = (nodes) => {
+      out.replaceChildren(...nodes);
+      out.hidden = false;
+      page.hidden = true;
+    };
+    const el = (tag, cls, text) => {
+      const node = document.createElement(tag);
+      if (cls) node.className = cls;
+      if (text) node.textContent = text;
+      return node;
+    };
+    const close = () => {
+      out.hidden = true;
+      page.hidden = false;
+    };
+
+    async function search() {
+      const words = input.value.trim();
+      const mine = ++latest;
+      if (!words) return close();
+      try {
+        pagefind ??= await import('/pagefind/pagefind.js');
+      } catch {
+        return show([el('p', 'none', 'Search works on the published site. It is not built in this preview.')]);
+      }
+      const found = await pagefind.search(words);
+      const top = await Promise.all(found.results.slice(0, 12).map((r) => r.data()));
+      if (mine !== latest) return; // a later search has started
+      const heading = el('h1', 'title', 'Search');
+      const count = el('p', 'count', top.length
+        ? `${found.results.length} ${found.results.length === 1 ? 'page mentions' : 'pages mention'} "${words}".${found.results.length > top.length ? ` The first ${top.length} are shown.` : ''}`
+        : `Nothing on this site mentions "${words}".`);
+      const list = el('ol', 'hits');
+      for (const hit of top) {
+        const item = el('li');
+        const link = el('a');
+        link.href = hit.url;
+        link.append(el('small', '', hit.meta.project ?? ''), el('b', '', hit.meta.title ?? hit.url));
+        const excerpt = el('p');
+        excerpt.innerHTML = hit.excerpt; // Pagefind escapes the page's text and adds only <mark>
+        link.append(excerpt);
+        item.append(link);
+        list.append(item);
+      }
+      const back = el('button', 'back', 'Back to the page');
+      back.type = 'button';
+      back.addEventListener('click', () => { input.value = ''; close(); });
+      show([heading, count, list, back]);
+    }
+
+    let timer;
+    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 180); });
+    form.addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(timer); search(); });
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') { input.value = ''; close(); }
+    });
+    // "/" puts the cursor in the search box, as on most documentation sites.
+    document.addEventListener('keydown', (event) => {
+      if (event.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) {
+        event.preventDefault();
+        document.querySelector('.side .menu').open = true;
+        input.focus();
+      }
+    });
+  </script></body></html>

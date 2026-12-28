@@ -1,0 +1,466 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The command line · ExAuditu · Sola Fide</title><meta name="description" content="A free program that listens to live audio, transcribes it locally, and triggers actions from what is spoken, such as Bible passages named during a sermon and phrases of your own."><meta name="theme-color" content="#070707"><meta name="color-scheme" content="dark"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://beta.solafide.dev/exauditu/command-line/"><meta property="og:title" content="The command line · ExAuditu · Sola Fide"><meta property="og:description" content="A free program that listens to live audio, transcribes it locally, and triggers actions from what is spoken, such as Bible passages named during a sermon and phrases of your own."><meta property="og:url" content="https://beta.solafide.dev/exauditu/command-line/"><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Mark.C5EacCSS.css"><link rel="stylesheet" href="/_astro/600.3ONRQ5RP.css"><link rel="stylesheet" href="/_astro/Docs.l00b3Ah-.css"></head><body><p class="beta">Draft. The real site is <a href="https://solafide.dev">solafide.dev</a>.</p><header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" aria-hidden="true"><path class="edge" stroke-width="2" d="M50 4 96 50 50 96 4 50Z"></path><path class="edge" stroke-width="0.8" d="M50 14 86 50 50 86 14 50Z"></path><g stroke-width="2.6"><path class="dim" d="M41.3 67 20.6 55"></path><path class="dim" d="M45 63.3 32 40.8"></path><path class="lit" d="M50 62V24"></path><path class="dim" d="M55 63.3 68 40.8"></path><path class="dim" d="M58.7 67 79.4 55"></path></g></svg><span>Sola Fide</span></a><a class="repo" href="https://github.com/solafide-dev/exauditu">GitHub</a></header><div class="shell"><nav class="side" aria-label="Everything on this site"><details class="menu" open><summary>Menu</summary><form class="search" role="search" data-search><input type="search" name="q" placeholder="Search this site" aria-label="Search this site" autocomplete="off" spellcheck="false"></form><a class="home" href="/documentation/">Documentation</a><details class="proj"><summary>What We Confess</summary><a class="over" href="/what-we-confess/">What We Confess</a><a class="over" href="/creeds-and-confessions/">Creeds and confessions</a><details class="grp"><summary>The creeds</summary><ol><li><a href="/creeds-and-confessions/apostles-creed/">The Apostles&#39; Creed</a></li><li><a href="/creeds-and-confessions/nicene-creed/">The Nicene Creed</a></li><li><a href="/creeds-and-confessions/chalcedonian-definition/">The Definition of Chalcedon</a></li><li><a href="/creeds-and-confessions/athanasian-creed/">The Athanasian Creed</a></li></ol></details><details class="grp"><summary>The Westminster Standards</summary><ol><li><a href="/creeds-and-confessions/westminster-confession/">The Westminster Confession</a></li><li><a href="/creeds-and-confessions/westminster-shorter-catechism/">The Shorter Catechism</a></li><li><a href="/creeds-and-confessions/westminster-larger-catechism/">The Larger Catechism</a></li></ol></details><details class="grp"><summary>The Second London Baptist Confession</summary><ol><li><a href="/creeds-and-confessions/london-baptist-1689/">The London Baptist Confession of 1689</a></li></ol></details><details class="grp"><summary>The Three Forms of Unity</summary><ol><li><a href="/creeds-and-confessions/belgic-confession/">The Belgic Confession</a></li><li><a href="/creeds-and-confessions/heidelberg-catechism/">The Heidelberg Catechism</a></li><li><a href="/creeds-and-confessions/canons-of-dort/">The Canons of Dort</a></li></ol></details></details><details class="proj"><summary>ChurchKit</summary><a class="over" href="/church-kit/">Overview</a><details class="grp"><summary>Start here</summary><ol><li><a href="/church-kit/ideas/">What you could do with it</a></li><li><a href="/church-kit/start/">Start here</a></li><li><a href="/church-kit/ai-agents/">Working with an AI agent</a></li><li><a href="/church-kit/for-the-agent/">For the agent: the details</a></li><li><a href="/church-kit/under-the-hood/">Under the hood</a></li><li><a href="/church-kit/by-yourself/">Set up by yourself</a></li></ol></details><details class="grp"><summary>Sermons every week</summary><ol><li><a href="/church-kit/automate-the-week/">Automate the whole week</a></li><li><a href="/church-kit/early-in-the-week/">Early in the week</a></li><li><a href="/church-kit/from-drive/">The week from a Drive folder</a></li><li><a href="/church-kit/from-a-live-stream/">A sermon video from your live stream</a></li><li><a href="/church-kit/podcast-to-video/">Add video to your podcast</a></li><li><a href="/church-kit/publishing/">Posting your sermons</a></li></ol></details><details class="grp"><summary>Sermons you already have</summary><ol><li><a href="/church-kit/website-from-posts/">A website from what you already post</a></li><li><a href="/church-kit/old-recordings/">Put years of old recordings online</a></li><li><a href="/church-kit/fill-the-gaps/">Fill the gaps</a></li><li><a href="/church-kit/fixing-things/">Fixing things</a></li></ol></details><details class="grp"><summary>Clips</summary><ol><li><a href="/church-kit/clips/">Clips</a></li><li><a href="/church-kit/clips-look/">How a clip looks</a></li><li><a href="/church-kit/clips-in-detail/">Clips in detail</a></li></ol></details><details class="grp"><summary>Sunday services</summary><ol><li><a href="/church-kit/bulletin/">Make a bulletin</a></li><li><a href="/church-kit/orders-of-service/">Orders of service</a></li><li><a href="/church-kit/songs/">Songs</a></li></ol></details><details class="grp"><summary>Branding</summary><ol><li><a href="/church-kit/design-language/">Your church&#39;s look</a></li></ol></details><details class="grp"><summary>People and approvals</summary><ol><li><a href="/church-kit/people/">People</a></li></ol></details><details class="grp"><summary>Everything else you do</summary><ol><li><a href="/church-kit/data-types/">Keeping track of anything else</a></li><li><a href="/church-kit/your-own-flow/">Your own flow</a></li><li><a href="/church-kit/looking-after-flows/">Looking after your flows</a></li><li><a href="/church-kit/custom/">Build your own</a></li><li><a href="/church-kit/reports/">Report a problem, share what you built</a></li></ol></details><details class="grp"><summary>Keep it running</summary><ol><li><a href="/church-kit/on-a-schedule/">Running it on a schedule</a></li><li><a href="/church-kit/saving/">Saving the church&#39;s work</a></li><li><a href="/church-kit/updating/">Updating</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/church-kit/how-it-works/">How it fits together</a></li><li><a href="/church-kit/flows/">Flows</a></li><li><a href="/church-kit/settings/">Settings</a></li><li><a href="/church-kit/providers-and-ways-in/">Providers and ways in</a></li><li><a href="/church-kit/checks/">Checks</a></li><li><a href="/church-kit/data-format/">The data format</a></li><li><a href="/church-kit/tools/">The tools</a></li><li><a href="/church-kit/tasks/">Pieces and tasks</a></li></ol></details><details class="grp"><summary>Services you can connect</summary><ol><li><a href="/church-kit/providers/">The providers</a></li><li><a href="/church-kit/providers/github/">GitHub</a></li><li><a href="/church-kit/providers/github-pages/">GitHub Pages</a></li><li><a href="/church-kit/providers/church-website/">The church&#39;s own website</a></li><li><a href="/church-kit/providers/youtube/">YouTube</a></li><li><a href="/church-kit/providers/spotify/">Spotify</a></li><li><a href="/church-kit/providers/facebook/">Facebook</a></li><li><a href="/church-kit/providers/podcast/">A podcast&#39;s feed</a></li><li><a href="/church-kit/providers/drive/">Google Drive</a></li><li><a href="/church-kit/providers/folder/">A folder</a></li><li><a href="/church-kit/providers/churchtrac/">ChurchTrac</a></li><li><a href="/church-kit/providers/email/">Email</a></li><li><a href="/church-kit/providers/muse-network/">Muse Network</a></li><li><a href="/church-kit/providers/chat/">The agent&#39;s own chat</a></li><li><a href="/church-kit/providers/agent/">The church&#39;s agent</a></li><li><a href="/church-kit/providers/gemini/">Google Gemini</a></li></ol></details><details class="grp"><summary>Under the hood</summary><ol><li><a href="/church-kit/under-the-hood/a-steps-states/">A step&#39;s states and order</a></li><li><a href="/church-kit/under-the-hood/agent-jobs/">A job for the agent, and how its answer is checked</a></li><li><a href="/church-kit/under-the-hood/asking-several-ways/">Asking several ways</a></li><li><a href="/church-kit/under-the-hood/checks/">The checks</a></li><li><a href="/church-kit/under-the-hood/clips/">Clips</a></li><li><a href="/church-kit/under-the-hood/contracts/">Pieces, tasks and tools as contracts</a></li><li><a href="/church-kit/under-the-hood/cutting/">Cutting a sermon from a service</a></li><li><a href="/church-kit/under-the-hood/days/">A day for a post</a></li><li><a href="/church-kit/under-the-hood/designs/">Cards and designs</a></li><li><a href="/church-kit/under-the-hood/done-again/">What is done again when something changes</a></li><li><a href="/church-kit/under-the-hood/every-command/">What every command does</a></li><li><a href="/church-kit/under-the-hood/faults-and-reports/">Faults and reports</a></li><li><a href="/church-kit/under-the-hood/for-the-church-as-a-whole/">Work for the church as a whole</a></li><li><a href="/church-kit/under-the-hood/history-and-sources/">History and who gave what</a></li><li><a href="/church-kit/under-the-hood/how-an-agent-comes-to-the-kit/">How an agent comes to the kit</a></li><li><a href="/church-kit/under-the-hood/how-work-moves/">How work moves</a></li><li><a href="/church-kit/under-the-hood/keys-and-sign-ins/">Keys and sign-ins</a></li><li><a href="/church-kit/under-the-hood/looking-after-flows/">Looking after flows</a></li><li><a href="/church-kit/under-the-hood/make-and-send/">Make and send</a></li><li><a href="/church-kit/under-the-hood/no-answer/">No answer</a></li><li><a href="/church-kit/under-the-hood/own-types-and-tools/">A church&#39;s own types, tools and checks</a></li><li><a href="/church-kit/under-the-hood/owner-and-admins/">The owner and the admins</a></li><li><a href="/church-kit/under-the-hood/people-titles-and-roles/">People, titles and roles</a></li><li><a href="/church-kit/under-the-hood/posting/">Posting, and never twice</a></li><li><a href="/church-kit/under-the-hood/private-and-public/">What is private and what is public</a></li><li><a href="/church-kit/under-the-hood/providers/">Providers, ways in, and falling back</a></li><li><a href="/church-kit/under-the-hood/records-and-files/">Records and files</a></li><li><a href="/church-kit/under-the-hood/reminders-and-schedules/">Reminders and schedules</a></li><li><a href="/church-kit/under-the-hood/saving/">Saving, and GitHub&#39;s own runs</a></li><li><a href="/church-kit/under-the-hood/songs-and-services/">Songs, services and what is made of them</a></li><li><a href="/church-kit/under-the-hood/sound-and-video/">Sound and video</a></li><li><a href="/church-kit/under-the-hood/taking-in-a-version/">Taking in a version</a></li><li><a href="/church-kit/under-the-hood/the-flow-file/">The flow file</a></li><li><a href="/church-kit/under-the-hood/the-life-of-a-question/">The life of a question</a></li><li><a href="/church-kit/under-the-hood/transcribing/">Transcribing</a></li><li><a href="/church-kit/under-the-hood/two-at-once-and-dying/">Two at once, and one that dies</a></li><li><a href="/church-kit/under-the-hood/website/">The sermon website, from the data to online</a></li><li><a href="/church-kit/under-the-hood/what-a-report-leaves-out/">What a report leaves out</a></li><li><a href="/church-kit/under-the-hood/what-an-agent-writes-down/">What an agent writes down</a></li><li><a href="/church-kit/under-the-hood/what-an-update-replaces/">What an update replaces</a></li><li><a href="/church-kit/under-the-hood/what-the-agent-checks-itself/">What the agent checks itself</a></li><li><a href="/church-kit/under-the-hood/what-was-agreed-to/">What was agreed to, and a change that waits</a></li><li><a href="/church-kit/under-the-hood/who-may-ask-for-what/">Who may ask for what</a></li></ol></details><details class="grp"><summary>Under the hood: commands</summary><ol><li><a href="/church-kit/under-the-hood/commands/agree/">churchkit agree</a></li><li><a href="/church-kit/under-the-hood/commands/answer/">churchkit answer</a></li><li><a href="/church-kit/under-the-hood/commands/ask/">churchkit ask</a></li><li><a href="/church-kit/under-the-hood/commands/asked/">churchkit asked</a></li><li><a href="/church-kit/under-the-hood/commands/build/">churchkit build</a></li><li><a href="/church-kit/under-the-hood/commands/check/">churchkit check</a></li><li><a href="/church-kit/under-the-hood/commands/checks/">churchkit checks</a></li><li><a href="/church-kit/under-the-hood/commands/clips/">churchkit clips</a></li><li><a href="/church-kit/under-the-hood/commands/design/">churchkit design</a></li><li><a href="/church-kit/under-the-hood/commands/do/">churchkit do</a></li><li><a href="/church-kit/under-the-hood/commands/edges/">churchkit edges</a></li><li><a href="/church-kit/under-the-hood/commands/fetch/">churchkit fetch</a></li><li><a href="/church-kit/under-the-hood/commands/find/">churchkit find</a></li><li><a href="/church-kit/under-the-hood/commands/flows/">churchkit flows</a></li><li><a href="/church-kit/under-the-hood/commands/go/">churchkit go</a></li><li><a href="/church-kit/under-the-hood/commands/join/">churchkit join</a></li><li><a href="/church-kit/under-the-hood/commands/leave/">churchkit leave</a></li><li><a href="/church-kit/under-the-hood/commands/make/">churchkit make</a></li><li><a href="/church-kit/under-the-hood/commands/map/">churchkit map</a></li><li><a href="/church-kit/under-the-hood/commands/may/">churchkit may</a></li><li><a href="/church-kit/under-the-hood/commands/migrate/">churchkit migrate</a></li><li><a href="/church-kit/under-the-hood/commands/next/">churchkit next</a></li><li><a href="/church-kit/under-the-hood/commands/note/">churchkit note</a></li><li><a href="/church-kit/under-the-hood/commands/pass/">churchkit pass</a></li><li><a href="/church-kit/under-the-hood/commands/people/">churchkit people</a></li><li><a href="/church-kit/under-the-hood/commands/pieces/">churchkit pieces</a></li><li><a href="/church-kit/under-the-hood/commands/place/">churchkit place</a></li><li><a href="/church-kit/under-the-hood/commands/plan/">churchkit plan</a></li><li><a href="/church-kit/under-the-hood/commands/provider/">churchkit provider</a></li><li><a href="/church-kit/under-the-hood/commands/providers/">churchkit providers</a></li><li><a href="/church-kit/under-the-hood/commands/pull/">churchkit pull</a></li><li><a href="/church-kit/under-the-hood/commands/reference/">churchkit reference</a></li><li><a href="/church-kit/under-the-hood/commands/remind/">churchkit remind</a></li><li><a href="/church-kit/under-the-hood/commands/report/">churchkit report</a></li><li><a href="/church-kit/under-the-hood/commands/requests/">churchkit requests</a></li><li><a href="/church-kit/under-the-hood/commands/run/">churchkit run</a></li><li><a href="/church-kit/under-the-hood/commands/save/">churchkit save</a></li><li><a href="/church-kit/under-the-hood/commands/save-order/">churchkit save-order</a></li><li><a href="/church-kit/under-the-hood/commands/send/">churchkit send</a></li><li><a href="/church-kit/under-the-hood/commands/serving/">churchkit serving</a></li><li><a href="/church-kit/under-the-hood/commands/set/">churchkit set</a></li><li><a href="/church-kit/under-the-hood/commands/setup/">churchkit setup</a></li><li><a href="/church-kit/under-the-hood/commands/show/">churchkit show</a></li><li><a href="/church-kit/under-the-hood/commands/skills/">churchkit skills</a></li><li><a href="/church-kit/under-the-hood/commands/songs/">churchkit songs</a></li><li><a href="/church-kit/under-the-hood/commands/start/">churchkit start</a></li><li><a href="/church-kit/under-the-hood/commands/tasks/">churchkit tasks</a></li><li><a href="/church-kit/under-the-hood/commands/tell/">churchkit tell</a></li><li><a href="/church-kit/under-the-hood/commands/tool/">churchkit tool</a></li><li><a href="/church-kit/under-the-hood/commands/tools/">churchkit tools</a></li><li><a href="/church-kit/under-the-hood/commands/transcripts/">churchkit transcripts</a></li><li><a href="/church-kit/under-the-hood/commands/unset/">churchkit unset</a></li><li><a href="/church-kit/under-the-hood/commands/update/">churchkit update</a></li><li><a href="/church-kit/under-the-hood/commands/use/">churchkit use</a></li><li><a href="/church-kit/under-the-hood/commands/version/">churchkit version</a></li><li><a href="/church-kit/under-the-hood/commands/who/">churchkit who</a></li></ol></details><details class="grp"><summary>Under the hood: providers</summary><ol><li><a href="/church-kit/under-the-hood/providers/agent/">The provider agent</a></li><li><a href="/church-kit/under-the-hood/providers/chat/">The provider chat</a></li><li><a href="/church-kit/under-the-hood/providers/church-website/">The provider church-website</a></li><li><a href="/church-kit/under-the-hood/providers/churchtrac/">The provider churchtrac</a></li><li><a href="/church-kit/under-the-hood/providers/drive/">The provider drive</a></li><li><a href="/church-kit/under-the-hood/providers/email/">The provider email</a></li><li><a href="/church-kit/under-the-hood/providers/facebook/">The provider facebook</a></li><li><a href="/church-kit/under-the-hood/providers/folder/">The provider folder</a></li><li><a href="/church-kit/under-the-hood/providers/gemini/">The provider gemini</a></li><li><a href="/church-kit/under-the-hood/providers/github/">The provider github</a></li><li><a href="/church-kit/under-the-hood/providers/github-pages/">The provider github-pages</a></li><li><a href="/church-kit/under-the-hood/providers/muse-network/">The provider muse-network</a></li><li><a href="/church-kit/under-the-hood/providers/podcast/">The provider podcast</a></li><li><a href="/church-kit/under-the-hood/providers/spotify/">The provider spotify</a></li><li><a href="/church-kit/under-the-hood/providers/youtube/">The provider youtube</a></li></ol></details></details><details class="proj"><summary>Sermon Indexer</summary><a class="over" href="/sermon-indexer/">Overview</a><details class="grp"><summary>Getting started</summary><ol><li><a href="/sermon-indexer/beside-what-you-have/">Add it beside what your church already does</a></li><li><a href="/sermon-indexer/online/">Putting it online</a></li></ol></details><details class="grp"><summary>Making it yours</summary><ol><li><a href="/sermon-indexer/look/">Making it look like your church</a></li><li><a href="/sermon-indexer/inside/">Inside the church&#39;s own website</a></li><li><a href="/sermon-indexer/players/">Listening and watching</a></li><li><a href="/sermon-indexer/scripture/">Scripture on the site</a></li><li><a href="/sermon-indexer/sections/">Sections of your own</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/sermon-indexer/data/">The data it reads</a></li><li><a href="/sermon-indexer/form/">The pages without a frame</a></li><li><a href="/sermon-indexer/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Rafters</summary><a class="over" href="/rafters/">Overview</a></details><details class="proj"><summary>VivaVox</summary><a class="over" href="/vivavox/">Overview</a><details class="grp"><summary>Guides</summary><ol><li><a href="/vivavox/freeshow/">Starting and stopping from FreeShow</a></li></ol></details></details><details class="proj" open><summary>ExAuditu</summary><a class="over" href="/exauditu/">Overview</a><details class="grp" open><summary>The guides</summary><ol><li><a href="/exauditu/getting-started/">Getting started</a></li><li><a href="/exauditu/audio-sources/">Audio sources</a></li><li><a href="/exauditu/speech-engines/">Speech engines</a></li><li><a href="/exauditu/bible-plugin/">The Bible plugin</a></li><li><a href="/exauditu/phrases-plugin/">The Phrases plugin</a></li><li><a href="/exauditu/actions/">Actions</a></li><li><a href="/exauditu/settings-file/">The settings file</a></li><li><a href="/exauditu/command-line/" aria-current="page">The command line</a></li><li><a href="/exauditu/writing-a-plugin/">Writing a plugin</a></li><li><a href="/exauditu/troubleshooting/">When something goes wrong</a></li></ol></details><details class="grp"><summary>More</summary><ol><li><a href="/exauditu/readme/">ExAuditu&#39;s guides</a></li><li><a href="/exauditu/reference/plugins/">Plugins and their details</a></li><li><a href="/exauditu/reference/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Study</summary><a class="over" href="/about-study/">Overview</a><details class="grp"><summary>Using it</summary><ol><li><a href="/about-study/using/">Using Study</a></li></ol></details><details class="grp"><summary>The data</summary><ol><li><a href="/about-study/sources/">Sources and licenses</a></li><li><a href="/about-study/data/">The data files</a></li></ol></details><details class="grp"><summary>Working on it</summary><ol><li><a href="/about-study/building/">Building Study</a></li></ol></details></details><details class="proj"><summary>Lectern</summary><a class="over" href="/lectern/">Overview</a></details><details class="proj"><summary>Scriptorium</summary><a class="over" href="/scriptorium/">Overview</a></details></details><script>
+        if (matchMedia('(max-width: 52rem)').matches) document.currentScript.previousElementSibling.open = false;
+      </script></nav><main class="doc"><section class="results" data-results hidden aria-live="polite"></section><div data-page><article class="prose" data-pagefind-body data-pagefind-meta="project:ExAuditu"><h1 id="the-command-line">The command line</h1>
+<p>Everything the window does while listening, the program <code>exauditu</code> does in a terminal. Use it on a computer with no screen, in a script of your own, or to give another program every word as it is spoken. It uses the same <a href="/exauditu/settings-file/">settings file</a> as the window, so what you set up in one works in the other.</p>
+<p>The installer puts it on the computer along with the window. Open a new terminal (on Windows, PowerShell) and type <code>exauditu</code>.</p>
+<ul>
+<li><strong>On a Mac</strong> it is inside the app: <code>/Applications/ExAuditu.app/Contents/MacOS/exauditu</code>.</li>
+<li><strong>With an AppImage</strong>, put the command after its name: <code>./ExAuditu_amd64.AppImage devices</code>.</li>
+</ul>
+<p><code>exauditu --help</code> lists the commands, and <code>exauditu listen --help</code> explains one.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#listen"><code>exauditu listen</code></a></td>
+<td>Listens, shows the words and what is noticed, and fires your actions</td>
+</tr>
+<tr>
+<td><a href="#without-a-window"><code>exauditu --headless</code></a></td>
+<td>Runs with no window, by the settings file alone</td>
+</tr>
+<tr>
+<td><a href="#devices"><code>exauditu devices</code></a></td>
+<td>Lists the sound inputs</td>
+</tr>
+<tr>
+<td><a href="#check"><code>exauditu check</code></a></td>
+<td>Says which speech engine suits this computer</td>
+</tr>
+<tr>
+<td><a href="#models"><code>exauditu models</code></a></td>
+<td>Lists the speech models, or downloads them</td>
+</tr>
+<tr>
+<td><a href="#plugins"><code>exauditu plugins</code></a></td>
+<td>Lists the plugins, their details and your actions</td>
+</tr>
+<tr>
+<td><a href="#plugin-test"><code>exauditu plugin test</code></a></td>
+<td>Shows what a plugin notices in a transcript</td>
+</tr>
+<tr>
+<td><a href="#action-test"><code>exauditu action test</code></a></td>
+<td>Fires one action, once</td>
+</tr>
+<tr>
+<td><a href="#settings"><code>exauditu settings</code></a></td>
+<td>Makes the settings file, and says where it is</td>
+</tr>
+</tbody>
+</table>
+<h2 id="listen">Listen</h2>
+<pre><code class="language-bash">exauditu listen
+</code></pre>
+<p>It listens to what the settings file says, or else to the computer’s usual input. You see something like this:</p>
+<pre><code class="language-text">[0:12:04] Turn with me to the gospel of John chapter three verse sixteen for God
+    >> #7 John 3:16 (0.92, may change)
+       Tell the slides computer: fired for #7 John 3:16, 200 OK
+    >> #7 John 3:16 (1.00)
+[0:12:09] so loved the world.
+</code></pre>
+<p>A line with <code>>></code> is something a plugin noticed: its number, what it is, and how sure the plugin is. When it grows surer, or hears more, there is another line with the same number, until it is settled. Between them is each action, and how it went. Press Ctrl+C to stop. ExAuditu then waits for actions that are still running; press it again to leave at once.</p>
+<p>An action that waits for a click cannot be fired here, since there is nothing to click. It is logged as lapsed.</p>
+<p>A log is kept, as in the window.</p>
+<h3 id="another-input">Another input</h3>
+<pre><code class="language-bash">exauditu listen --device "Line In"
+exauditu listen --device "USB Mixer" --channel 3
+</code></pre>
+<p>Part of the name is enough. <code>--channel</code> listens to one channel only, counted from 1.</p>
+<h3 id="a-recording">A recording</h3>
+<pre><code class="language-bash">exauditu listen --file sermon.mp3
+exauditu listen --file sermon.mp3 --real-time
+</code></pre>
+<p>It goes as fast as the computer can. With <code>--real-time</code> it takes as long as the recording, as in the window. <strong>Your actions are fired for real</strong>, so for a recording you may want to turn them off first, or use <a href="#plugin-test"><code>plugin test</code></a>.</p>
+<h3 id="a-stream">A stream</h3>
+<pre><code class="language-bash">exauditu listen --stream https://example.org/live.m3u8
+</code></pre>
+<h3 id="sound-from-another-program">Sound from another program</h3>
+<pre><code class="language-bash">ffmpeg -loglevel error -i service.mkv -f s16le -ac 1 -ar 16000 - | exauditu listen --stdin
+</code></pre>
+<p><code>--stdin</code> takes plain samples with no header: 16-bit little-endian, one channel, 16,000 a second. For others, say so with <code>--rate</code>, <code>--channels</code> and <code>--format f32le</code>.</p>
+<h3 id="every-option">Every option</h3>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>--device NAME</code></td>
+<td>The sound input, or part of its name</td>
+</tr>
+<tr>
+<td><code>--file PATH</code></td>
+<td>A recording instead</td>
+</tr>
+<tr>
+<td><code>--stream ADDRESS</code></td>
+<td>A stream instead</td>
+</tr>
+<tr>
+<td><code>--stdin</code></td>
+<td>Samples on standard input instead</td>
+</tr>
+<tr>
+<td><code>--rate HZ</code>, <code>--channels N</code>, <code>--format s16le</code> or <code>f32le</code></td>
+<td>How those samples are written</td>
+</tr>
+<tr>
+<td><code>--real-time</code></td>
+<td>Hear a recording at the pace it was spoken</td>
+</tr>
+<tr>
+<td><code>--channel N</code></td>
+<td>One channel only, counted from 1</td>
+</tr>
+<tr>
+<td><code>--engine NAME</code></td>
+<td><code>auto</code>, <code>nemotron</code>, <code>zipformer</code> or <code>whisper</code></td>
+</tr>
+<tr>
+<td><code>--threads N</code></td>
+<td>Processor threads for the engine</td>
+</tr>
+<tr>
+<td><code>--json</code></td>
+<td>Write <a href="#json-for-other-programs">JSON</a> instead</td>
+</tr>
+</tbody>
+</table>
+<p>What you type goes before the settings file, for this time only.</p>
+<h2 id="without-a-window">Without a window</h2>
+<pre><code class="language-bash">exauditu --headless
+</code></pre>
+<p>It listens to what the settings file says, as the window does when you press Start. Use it for a computer that starts listening by itself.</p>
+<h2 id="devices">Devices</h2>
+<pre><code class="language-bash">exauditu devices
+</code></pre>
+<p>Lists the sound inputs, with how many channels each has. <code>--json</code> writes a list for a program.</p>
+<h2 id="check">Check</h2>
+<pre><code class="language-bash">exauditu check
+exauditu check --again
+</code></pre>
+<p>Tries this computer once and says which engine it chose, and why. <code>--again</code> tries it again, after something in the computer has changed. <code>--threads N</code> tries it with that many processor threads, and <code>--json</code> writes the answer for a program. <a href="/exauditu/speech-engines/">Speech engines</a> explains the choice.</p>
+<h2 id="models">Models</h2>
+<pre><code class="language-bash">exauditu models
+exauditu models fetch
+exauditu models fetch zipformer
+</code></pre>
+<p><code>models</code>, or <code>models list</code>, shows each speech model, its licence, and whether it is on this computer. <code>models fetch</code> downloads the two that ExAuditu chooses between, or the one you name.</p>
+<h2 id="plugins">Plugins</h2>
+<pre><code class="language-bash">exauditu plugins
+</code></pre>
+<p>Shows each plugin, the details it gives to actions, the actions you have set up, and any mistake in them. <code>--json</code> writes the same for a program.</p>
+<h2 id="plugin-test">Plugin test</h2>
+<pre><code class="language-bash">exauditu plugin test bible sermon.txt
+</code></pre>
+<p>Shows what a plugin notices in a transcript, and fires nothing. The words are given to it one at a time, so you also see it grow surer, as it does with live speech. Use it to try a new trigger on last Sunday’s words. The transcript can be:</p>
+<ul>
+<li>a text file, where a line may begin with its time: <code>[0:12:04]</code>;</li>
+<li>what <code>exauditu listen --json</code> wrote;</li>
+<li>a <a href="https://github.com/solafide-dev/church-kit">ChurchKit</a> transcript.</li>
+</ul>
+<p><code>--json</code> writes one report to a line, with <code>id</code>, <code>revision</code> and <code>settled</code> as <a href="#lines-about-what-was-noticed">below</a>.</p>
+<h2 id="action-test">Action test</h2>
+<pre><code class="language-bash">exauditu action test bible "Tell the slides computer"
+</code></pre>
+<p>Fires the action once, for real, with the plugin’s example, and shows the answer. <code>--json</code> writes it for a program. If the action failed, the command ends with exit code 1.</p>
+<h2 id="settings">Settings</h2>
+<pre><code class="language-bash">exauditu settings
+</code></pre>
+<p>Prints where the <a href="/exauditu/settings-file/">settings file</a> is. If there is none, it makes one that explains itself.</p>
+<h2 id="if-something-fails">If something fails</h2>
+<p>Messages for a person go to standard error. A command that worked ends with exit code 0, and one that failed with 1.</p>
+<p>To keep the settings, logs and models in a folder of your own, set the environment variable <code>EXAUDITU_HOME</code> to it.</p>
+<h2 id="json-for-other-programs">JSON, for other programs</h2>
+<p>With <code>--json</code>, <code>listen</code> writes one JSON object to a line on standard output, as things happen.</p>
+<pre><code class="language-bash">exauditu listen --json
+</code></pre>
+<p><code>type</code> says what each line is. There are two kinds of line: about listening, and about what was noticed. New types and fields may be added; pass over those you do not know.</p>
+<h3 id="lines-about-listening">Lines about listening</h3>
+<p>Each of these has <code>elapsed</code>, seconds since listening began by the clock, and <code>heard</code>, seconds of sound that the engine has worked through. With live sound, <code>elapsed</code> less <code>heard</code> is how far behind it is. Other times (<code>start</code>, <code>end</code>) are seconds of sound from the beginning, counting any that was left out.</p>
+<table>
+<thead>
+<tr>
+<th><code>type</code></th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>started</code></td>
+<td>Listening has begun. <code>engine</code>, <code>threads</code>, <code>reason</code> (one line on why that engine) and <code>source</code>.</td>
+</tr>
+<tr>
+<td><code>partial</code></td>
+<td>The phrase being spoken, all of it so far</td>
+</tr>
+<tr>
+<td><code>final</code></td>
+<td>The same phrase when it is over. It will not change.</td>
+</tr>
+<tr>
+<td><code>notice</code></td>
+<td>Something a person should know</td>
+</tr>
+<tr>
+<td><code>stopped</code></td>
+<td>Listening is over, and so are the actions. This is the last line.</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-json">{"elapsed":6.131,"heard":5.6,"type":"partial","phrase":3,"start":3.2,"end":5.44,"text":"turn to John three","settled":3,"words":[{"text":"turn","start":3.2,"end":3.44},{"text":"to","start":3.52,"end":3.6},{"text":"John","start":4.4,"end":4.64},{"text":"three","start":5.2,"end":5.44}]}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>phrase</code></td>
+<td>Its number. Each <code>partial</code> replaces the one before with the same number, and so does the <code>final</code>.</td>
+</tr>
+<tr>
+<td><code>text</code></td>
+<td>The words as they were heard: “one Samuel twenty eight” stays that way</td>
+</tr>
+<tr>
+<td><code>settled</code></td>
+<td>How many words, from the first, will not change</td>
+</tr>
+<tr>
+<td><code>words</code></td>
+<td>Each word with its times</td>
+</tr>
+</tbody>
+</table>
+<p>A <code>notice</code> has <code>text</code>, for a person, and <code>code</code>:</p>
+<table>
+<thead>
+<tr>
+<th><code>code</code></th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>behind</code></td>
+<td>The engine cannot keep up</td>
+</tr>
+<tr>
+<td><code>engine_changed</code></td>
+<td>A lighter engine has taken over</td>
+</tr>
+<tr>
+<td><code>sound_dropped</code></td>
+<td>Some sound was left out to catch up</td>
+</tr>
+<tr>
+<td><code>device_lost</code>, <code>device_back</code></td>
+<td>The sound input was unplugged, or is back</td>
+</tr>
+<tr>
+<td><code>stream_lost</code>, <code>stream_back</code></td>
+<td>The same for a stream</td>
+</tr>
+<tr>
+<td><code>source_failed</code></td>
+<td>The sound stopped and will not come back</td>
+</tr>
+</tbody>
+</table>
+<h3 id="lines-about-what-was-noticed">Lines about what was noticed</h3>
+<p>Each of these has <code>at</code>, the time by the clock on the wall. They are the same lines that are kept in the log.</p>
+<table>
+<thead>
+<tr>
+<th><code>type</code></th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>detection</code></td>
+<td>A plugin noticed something, or has more to say of it</td>
+</tr>
+<tr>
+<td><code>waiting</code></td>
+<td>It waits for a click, for an action set to ask. Written again, with the same <code>id</code>, when the detection changes.</td>
+</tr>
+<tr>
+<td><code>waiting_ended</code></td>
+<td>It no longer waits. <code>how</code> is <code>fired</code>, <code>dismissed</code>, <code>lapsed</code>, or <code>withdrawn</code> when it was nothing after all.</td>
+</tr>
+<tr>
+<td><code>action</code></td>
+<td>An action ran</td>
+</tr>
+<tr>
+<td><code>problem</code></td>
+<td>A mistake in the settings, or a plugin that failed. It may come before <code>started</code>.</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-json">{"at":"2026-12-24T10:41:02.920-06:00","type":"detection","id":7,"revision":4,"update":"confidence","settled":true,"plugin":"bible","kind":"reference","summary":"John 11:35","confidence":0.97,"heard":"John eleven thirty five","start":812.4,"end":815.0,"fields":{"reference":"John 11:35","osis":"John.11.35","book":"John","book_number":43,"chapter":11,"verse":35,"end_chapter":11,"end_verse":35,"kind":"explicit","text":"Jesus wept.","heard":"John eleven thirty five","confidence":0.97},"alternatives":[],"actions":[{"action":"Tell the slides computer","does":"fired"}],"no_action":false}
+{"at":"2026-12-24T10:41:01.204-06:00","type":"action","detection":7,"revision":2,"update":"new","plugin":"bible","action":"Tell the slides computer","kind":"api","summary":"John 11:35","ok":true,"result":"200 OK","reply":"","ms":84,"test":false}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>id</code></td>
+<td>The number of the detection, the same in every report of it. An <code>action</code> or <code>waiting</code> line names it as <code>detection</code>.</td>
+</tr>
+<tr>
+<td><code>revision</code></td>
+<td>Counts the reports of a detection, from 1. Each takes the place of the one before.</td>
+</tr>
+<tr>
+<td><code>settled</code></td>
+<td>True for the last report. Until then it may still change.</td>
+</tr>
+<tr>
+<td><code>update</code></td>
+<td>What the report changes. <code>new</code>: the first. <code>confidence</code>: how sure the plugin is, or the words it heard. <code>correction</code>: what was found, such as John 3:16 where it was John 3. <code>withdrawn</code>: it was nothing after all. For an <code>action</code>, <code>new</code> or <code>correction</code>.</td>
+</tr>
+<tr>
+<td><code>summary</code></td>
+<td>The detection in a few words</td>
+</tr>
+<tr>
+<td><code>heard</code></td>
+<td>Here, the words that caused it</td>
+</tr>
+<tr>
+<td><code>fields</code></td>
+<td>The details of the plugin. They are listed in <a href="/exauditu/reference/plugins/">Plugins and their details</a>.</td>
+</tr>
+<tr>
+<td><code>alternatives</code></td>
+<td>What else it may have been, the likeliest first, each with a <code>summary</code> and <code>fields</code></td>
+</tr>
+<tr>
+<td><code>actions</code></td>
+<td>What each action does about it: <code>does</code> is <code>fire</code>; <code>correct</code>, to fire again with what has changed; <code>wait</code>; <code>fired</code>, when it did so for an earlier report; or <code>nothing</code>. <code>why</code> says why nothing, or why no correction.</td>
+</tr>
+<tr>
+<td><code>no_action</code></td>
+<td>True when nothing has fired and nothing waits</td>
+</tr>
+<tr>
+<td><code>ok</code>, <code>result</code>, <code>reply</code>, <code>ms</code></td>
+<td>For an <code>action</code>: whether it worked, one line on how, what came back, and how many milliseconds it took</td>
+</tr>
+</tbody>
+</table>
+<p>A detection is reported as soon as something is heard, and again as it grows surer: “John eleven”, John 11 at 0.43; then “thirty five”, John 11:35 at 0.89. The report with <code>"settled":true</code> is the last. It comes when the next words cannot belong to it, or after a pause: 2 seconds when a verse was named, and 2.5 when only a chapter was, because the verse may still come. For a program that wants each detection once and for good, take only the lines that are settled, and leave out those that are <code>withdrawn</code>.</p></article><nav class="pager" aria-label="More guides"><a href="/exauditu/settings-file/"><small>Previous</small>The settings file</a><a class="next" href="/exauditu/writing-a-plugin/"><small>Next</small>Writing a plugin</a></nav><p class="source">This page is <a href="https://github.com/solafide-dev/exauditu/blob/main/docs/command-line.md">docs/command-line.md</a> in the project's repository.</p></div></main></div><script type="module" src="/_astro/Docs.astro_astro_type_script_index_0_lang.CLN_qB21.js"></script><script>
+    // Every heading can be linked to: choosing a heading, or the # beside it, puts its
+    // anchor in the address (/what-we-confess/#ai-and-the-work-of-the-church), ready to
+    // copy. A heading with no id of its own takes the id of the chapter, article or
+    // question it heads (the creeds and confessions).
+    (() => {
+      for (const h of document.querySelectorAll('main.doc :is(h1, h2, h3, h4)')) {
+        const id = h.id || h.closest('.part[id], .item[id]')?.id;
+        if (!id || h.querySelector('a.hx')) continue;
+        const a = document.createElement('a');
+        a.className = 'hx';
+        a.href = '#' + encodeURIComponent(id);
+        a.textContent = '#';
+        a.setAttribute('aria-label', 'Link to this section: ' + h.textContent.trim());
+        h.classList.add('linked');
+        h.append(' ', a);
+        h.addEventListener('click', (event) => {
+          if (event.target.closest('a') || getSelection()?.toString()) return;
+          location.hash = a.hash;
+        });
+      }
+    })();
+  </script><script type="module">
+    const form = document.querySelector('[data-search]');
+    const input = form.querySelector('input');
+    const out = document.querySelector('[data-results]');
+    const page = document.querySelector('[data-page]');
+    let pagefind;
+    let latest = 0;
+
+    const show = (nodes) => {
+      out.replaceChildren(...nodes);
+      out.hidden = false;
+      page.hidden = true;
+    };
+    const el = (tag, cls, text) => {
+      const node = document.createElement(tag);
+      if (cls) node.className = cls;
+      if (text) node.textContent = text;
+      return node;
+    };
+    const close = () => {
+      out.hidden = true;
+      page.hidden = false;
+    };
+
+    async function search() {
+      const words = input.value.trim();
+      const mine = ++latest;
+      if (!words) return close();
+      try {
+        pagefind ??= await import('/pagefind/pagefind.js');
+      } catch {
+        return show([el('p', 'none', 'Search works on the published site. It is not built in this preview.')]);
+      }
+      const found = await pagefind.search(words);
+      const top = await Promise.all(found.results.slice(0, 12).map((r) => r.data()));
+      if (mine !== latest) return; // a later search has started
+      const heading = el('h1', 'title', 'Search');
+      const count = el('p', 'count', top.length
+        ? `${found.results.length} ${found.results.length === 1 ? 'page mentions' : 'pages mention'} "${words}".${found.results.length > top.length ? ` The first ${top.length} are shown.` : ''}`
+        : `Nothing on this site mentions "${words}".`);
+      const list = el('ol', 'hits');
+      for (const hit of top) {
+        const item = el('li');
+        const link = el('a');
+        link.href = hit.url;
+        link.append(el('small', '', hit.meta.project ?? ''), el('b', '', hit.meta.title ?? hit.url));
+        const excerpt = el('p');
+        excerpt.innerHTML = hit.excerpt; // Pagefind escapes the page's text and adds only <mark>
+        link.append(excerpt);
+        item.append(link);
+        list.append(item);
+      }
+      const back = el('button', 'back', 'Back to the page');
+      back.type = 'button';
+      back.addEventListener('click', () => { input.value = ''; close(); });
+      show([heading, count, list, back]);
+    }
+
+    let timer;
+    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 180); });
+    form.addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(timer); search(); });
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') { input.value = ''; close(); }
+    });
+    // "/" puts the cursor in the search box, as on most documentation sites.
+    document.addEventListener('keydown', (event) => {
+      if (event.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) {
+        event.preventDefault();
+        document.querySelector('.side .menu').open = true;
+        input.focus();
+      }
+    });
+  </script></body></html>

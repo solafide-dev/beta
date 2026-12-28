@@ -1,0 +1,829 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>For the agent: the details · ChurchKit · Sola Fide</title><meta name="description" content="Free software that helps an AI agent take on a church's weekly work: posting sermons and clips, making bulletins and slides, organizing songs, getting approvals, and keeping up with events, retreats and building maintenance."><meta name="theme-color" content="#070707"><meta name="color-scheme" content="dark"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://beta.solafide.dev/church-kit/for-the-agent/"><meta property="og:title" content="For the agent: the details · ChurchKit · Sola Fide"><meta property="og:description" content="Free software that helps an AI agent take on a church's weekly work: posting sermons and clips, making bulletins and slides, organizing songs, getting approvals, and keeping up with events, retreats and building maintenance."><meta property="og:url" content="https://beta.solafide.dev/church-kit/for-the-agent/"><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Mark.C5EacCSS.css"><link rel="stylesheet" href="/_astro/600.3ONRQ5RP.css"><link rel="stylesheet" href="/_astro/Docs.l00b3Ah-.css"></head><body><p class="beta">Draft. The real site is <a href="https://solafide.dev">solafide.dev</a>.</p><header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" aria-hidden="true"><path class="edge" stroke-width="2" d="M50 4 96 50 50 96 4 50Z"></path><path class="edge" stroke-width="0.8" d="M50 14 86 50 50 86 14 50Z"></path><g stroke-width="2.6"><path class="dim" d="M41.3 67 20.6 55"></path><path class="dim" d="M45 63.3 32 40.8"></path><path class="lit" d="M50 62V24"></path><path class="dim" d="M55 63.3 68 40.8"></path><path class="dim" d="M58.7 67 79.4 55"></path></g></svg><span>Sola Fide</span></a><a class="repo" href="https://github.com/solafide-dev/church-kit">GitHub</a></header><div class="shell"><nav class="side" aria-label="Everything on this site"><details class="menu" open><summary>Menu</summary><form class="search" role="search" data-search><input type="search" name="q" placeholder="Search this site" aria-label="Search this site" autocomplete="off" spellcheck="false"></form><a class="home" href="/documentation/">Documentation</a><details class="proj"><summary>What We Confess</summary><a class="over" href="/what-we-confess/">What We Confess</a><a class="over" href="/creeds-and-confessions/">Creeds and confessions</a><details class="grp"><summary>The creeds</summary><ol><li><a href="/creeds-and-confessions/apostles-creed/">The Apostles&#39; Creed</a></li><li><a href="/creeds-and-confessions/nicene-creed/">The Nicene Creed</a></li><li><a href="/creeds-and-confessions/chalcedonian-definition/">The Definition of Chalcedon</a></li><li><a href="/creeds-and-confessions/athanasian-creed/">The Athanasian Creed</a></li></ol></details><details class="grp"><summary>The Westminster Standards</summary><ol><li><a href="/creeds-and-confessions/westminster-confession/">The Westminster Confession</a></li><li><a href="/creeds-and-confessions/westminster-shorter-catechism/">The Shorter Catechism</a></li><li><a href="/creeds-and-confessions/westminster-larger-catechism/">The Larger Catechism</a></li></ol></details><details class="grp"><summary>The Second London Baptist Confession</summary><ol><li><a href="/creeds-and-confessions/london-baptist-1689/">The London Baptist Confession of 1689</a></li></ol></details><details class="grp"><summary>The Three Forms of Unity</summary><ol><li><a href="/creeds-and-confessions/belgic-confession/">The Belgic Confession</a></li><li><a href="/creeds-and-confessions/heidelberg-catechism/">The Heidelberg Catechism</a></li><li><a href="/creeds-and-confessions/canons-of-dort/">The Canons of Dort</a></li></ol></details></details><details class="proj" open><summary>ChurchKit</summary><a class="over" href="/church-kit/">Overview</a><details class="grp" open><summary>Start here</summary><ol><li><a href="/church-kit/ideas/">What you could do with it</a></li><li><a href="/church-kit/start/">Start here</a></li><li><a href="/church-kit/ai-agents/">Working with an AI agent</a></li><li><a href="/church-kit/for-the-agent/" aria-current="page">For the agent: the details</a></li><li><a href="/church-kit/under-the-hood/">Under the hood</a></li><li><a href="/church-kit/by-yourself/">Set up by yourself</a></li></ol></details><details class="grp"><summary>Sermons every week</summary><ol><li><a href="/church-kit/automate-the-week/">Automate the whole week</a></li><li><a href="/church-kit/early-in-the-week/">Early in the week</a></li><li><a href="/church-kit/from-drive/">The week from a Drive folder</a></li><li><a href="/church-kit/from-a-live-stream/">A sermon video from your live stream</a></li><li><a href="/church-kit/podcast-to-video/">Add video to your podcast</a></li><li><a href="/church-kit/publishing/">Posting your sermons</a></li></ol></details><details class="grp"><summary>Sermons you already have</summary><ol><li><a href="/church-kit/website-from-posts/">A website from what you already post</a></li><li><a href="/church-kit/old-recordings/">Put years of old recordings online</a></li><li><a href="/church-kit/fill-the-gaps/">Fill the gaps</a></li><li><a href="/church-kit/fixing-things/">Fixing things</a></li></ol></details><details class="grp"><summary>Clips</summary><ol><li><a href="/church-kit/clips/">Clips</a></li><li><a href="/church-kit/clips-look/">How a clip looks</a></li><li><a href="/church-kit/clips-in-detail/">Clips in detail</a></li></ol></details><details class="grp"><summary>Sunday services</summary><ol><li><a href="/church-kit/bulletin/">Make a bulletin</a></li><li><a href="/church-kit/orders-of-service/">Orders of service</a></li><li><a href="/church-kit/songs/">Songs</a></li></ol></details><details class="grp"><summary>Branding</summary><ol><li><a href="/church-kit/design-language/">Your church&#39;s look</a></li></ol></details><details class="grp"><summary>People and approvals</summary><ol><li><a href="/church-kit/people/">People</a></li></ol></details><details class="grp"><summary>Everything else you do</summary><ol><li><a href="/church-kit/data-types/">Keeping track of anything else</a></li><li><a href="/church-kit/your-own-flow/">Your own flow</a></li><li><a href="/church-kit/looking-after-flows/">Looking after your flows</a></li><li><a href="/church-kit/custom/">Build your own</a></li><li><a href="/church-kit/reports/">Report a problem, share what you built</a></li></ol></details><details class="grp"><summary>Keep it running</summary><ol><li><a href="/church-kit/on-a-schedule/">Running it on a schedule</a></li><li><a href="/church-kit/saving/">Saving the church&#39;s work</a></li><li><a href="/church-kit/updating/">Updating</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/church-kit/how-it-works/">How it fits together</a></li><li><a href="/church-kit/flows/">Flows</a></li><li><a href="/church-kit/settings/">Settings</a></li><li><a href="/church-kit/providers-and-ways-in/">Providers and ways in</a></li><li><a href="/church-kit/checks/">Checks</a></li><li><a href="/church-kit/data-format/">The data format</a></li><li><a href="/church-kit/tools/">The tools</a></li><li><a href="/church-kit/tasks/">Pieces and tasks</a></li></ol></details><details class="grp"><summary>Services you can connect</summary><ol><li><a href="/church-kit/providers/">The providers</a></li><li><a href="/church-kit/providers/github/">GitHub</a></li><li><a href="/church-kit/providers/github-pages/">GitHub Pages</a></li><li><a href="/church-kit/providers/church-website/">The church&#39;s own website</a></li><li><a href="/church-kit/providers/youtube/">YouTube</a></li><li><a href="/church-kit/providers/spotify/">Spotify</a></li><li><a href="/church-kit/providers/facebook/">Facebook</a></li><li><a href="/church-kit/providers/podcast/">A podcast&#39;s feed</a></li><li><a href="/church-kit/providers/drive/">Google Drive</a></li><li><a href="/church-kit/providers/folder/">A folder</a></li><li><a href="/church-kit/providers/churchtrac/">ChurchTrac</a></li><li><a href="/church-kit/providers/email/">Email</a></li><li><a href="/church-kit/providers/muse-network/">Muse Network</a></li><li><a href="/church-kit/providers/chat/">The agent&#39;s own chat</a></li><li><a href="/church-kit/providers/agent/">The church&#39;s agent</a></li><li><a href="/church-kit/providers/gemini/">Google Gemini</a></li></ol></details><details class="grp"><summary>Under the hood</summary><ol><li><a href="/church-kit/under-the-hood/a-steps-states/">A step&#39;s states and order</a></li><li><a href="/church-kit/under-the-hood/agent-jobs/">A job for the agent, and how its answer is checked</a></li><li><a href="/church-kit/under-the-hood/asking-several-ways/">Asking several ways</a></li><li><a href="/church-kit/under-the-hood/checks/">The checks</a></li><li><a href="/church-kit/under-the-hood/clips/">Clips</a></li><li><a href="/church-kit/under-the-hood/contracts/">Pieces, tasks and tools as contracts</a></li><li><a href="/church-kit/under-the-hood/cutting/">Cutting a sermon from a service</a></li><li><a href="/church-kit/under-the-hood/days/">A day for a post</a></li><li><a href="/church-kit/under-the-hood/designs/">Cards and designs</a></li><li><a href="/church-kit/under-the-hood/done-again/">What is done again when something changes</a></li><li><a href="/church-kit/under-the-hood/every-command/">What every command does</a></li><li><a href="/church-kit/under-the-hood/faults-and-reports/">Faults and reports</a></li><li><a href="/church-kit/under-the-hood/for-the-church-as-a-whole/">Work for the church as a whole</a></li><li><a href="/church-kit/under-the-hood/history-and-sources/">History and who gave what</a></li><li><a href="/church-kit/under-the-hood/how-an-agent-comes-to-the-kit/">How an agent comes to the kit</a></li><li><a href="/church-kit/under-the-hood/how-work-moves/">How work moves</a></li><li><a href="/church-kit/under-the-hood/keys-and-sign-ins/">Keys and sign-ins</a></li><li><a href="/church-kit/under-the-hood/looking-after-flows/">Looking after flows</a></li><li><a href="/church-kit/under-the-hood/make-and-send/">Make and send</a></li><li><a href="/church-kit/under-the-hood/no-answer/">No answer</a></li><li><a href="/church-kit/under-the-hood/own-types-and-tools/">A church&#39;s own types, tools and checks</a></li><li><a href="/church-kit/under-the-hood/owner-and-admins/">The owner and the admins</a></li><li><a href="/church-kit/under-the-hood/people-titles-and-roles/">People, titles and roles</a></li><li><a href="/church-kit/under-the-hood/posting/">Posting, and never twice</a></li><li><a href="/church-kit/under-the-hood/private-and-public/">What is private and what is public</a></li><li><a href="/church-kit/under-the-hood/providers/">Providers, ways in, and falling back</a></li><li><a href="/church-kit/under-the-hood/records-and-files/">Records and files</a></li><li><a href="/church-kit/under-the-hood/reminders-and-schedules/">Reminders and schedules</a></li><li><a href="/church-kit/under-the-hood/saving/">Saving, and GitHub&#39;s own runs</a></li><li><a href="/church-kit/under-the-hood/songs-and-services/">Songs, services and what is made of them</a></li><li><a href="/church-kit/under-the-hood/sound-and-video/">Sound and video</a></li><li><a href="/church-kit/under-the-hood/taking-in-a-version/">Taking in a version</a></li><li><a href="/church-kit/under-the-hood/the-flow-file/">The flow file</a></li><li><a href="/church-kit/under-the-hood/the-life-of-a-question/">The life of a question</a></li><li><a href="/church-kit/under-the-hood/transcribing/">Transcribing</a></li><li><a href="/church-kit/under-the-hood/two-at-once-and-dying/">Two at once, and one that dies</a></li><li><a href="/church-kit/under-the-hood/website/">The sermon website, from the data to online</a></li><li><a href="/church-kit/under-the-hood/what-a-report-leaves-out/">What a report leaves out</a></li><li><a href="/church-kit/under-the-hood/what-an-agent-writes-down/">What an agent writes down</a></li><li><a href="/church-kit/under-the-hood/what-an-update-replaces/">What an update replaces</a></li><li><a href="/church-kit/under-the-hood/what-the-agent-checks-itself/">What the agent checks itself</a></li><li><a href="/church-kit/under-the-hood/what-was-agreed-to/">What was agreed to, and a change that waits</a></li><li><a href="/church-kit/under-the-hood/who-may-ask-for-what/">Who may ask for what</a></li></ol></details><details class="grp"><summary>Under the hood: commands</summary><ol><li><a href="/church-kit/under-the-hood/commands/agree/">churchkit agree</a></li><li><a href="/church-kit/under-the-hood/commands/answer/">churchkit answer</a></li><li><a href="/church-kit/under-the-hood/commands/ask/">churchkit ask</a></li><li><a href="/church-kit/under-the-hood/commands/asked/">churchkit asked</a></li><li><a href="/church-kit/under-the-hood/commands/build/">churchkit build</a></li><li><a href="/church-kit/under-the-hood/commands/check/">churchkit check</a></li><li><a href="/church-kit/under-the-hood/commands/checks/">churchkit checks</a></li><li><a href="/church-kit/under-the-hood/commands/clips/">churchkit clips</a></li><li><a href="/church-kit/under-the-hood/commands/design/">churchkit design</a></li><li><a href="/church-kit/under-the-hood/commands/do/">churchkit do</a></li><li><a href="/church-kit/under-the-hood/commands/edges/">churchkit edges</a></li><li><a href="/church-kit/under-the-hood/commands/fetch/">churchkit fetch</a></li><li><a href="/church-kit/under-the-hood/commands/find/">churchkit find</a></li><li><a href="/church-kit/under-the-hood/commands/flows/">churchkit flows</a></li><li><a href="/church-kit/under-the-hood/commands/go/">churchkit go</a></li><li><a href="/church-kit/under-the-hood/commands/join/">churchkit join</a></li><li><a href="/church-kit/under-the-hood/commands/leave/">churchkit leave</a></li><li><a href="/church-kit/under-the-hood/commands/make/">churchkit make</a></li><li><a href="/church-kit/under-the-hood/commands/map/">churchkit map</a></li><li><a href="/church-kit/under-the-hood/commands/may/">churchkit may</a></li><li><a href="/church-kit/under-the-hood/commands/migrate/">churchkit migrate</a></li><li><a href="/church-kit/under-the-hood/commands/next/">churchkit next</a></li><li><a href="/church-kit/under-the-hood/commands/note/">churchkit note</a></li><li><a href="/church-kit/under-the-hood/commands/pass/">churchkit pass</a></li><li><a href="/church-kit/under-the-hood/commands/people/">churchkit people</a></li><li><a href="/church-kit/under-the-hood/commands/pieces/">churchkit pieces</a></li><li><a href="/church-kit/under-the-hood/commands/place/">churchkit place</a></li><li><a href="/church-kit/under-the-hood/commands/plan/">churchkit plan</a></li><li><a href="/church-kit/under-the-hood/commands/provider/">churchkit provider</a></li><li><a href="/church-kit/under-the-hood/commands/providers/">churchkit providers</a></li><li><a href="/church-kit/under-the-hood/commands/pull/">churchkit pull</a></li><li><a href="/church-kit/under-the-hood/commands/reference/">churchkit reference</a></li><li><a href="/church-kit/under-the-hood/commands/remind/">churchkit remind</a></li><li><a href="/church-kit/under-the-hood/commands/report/">churchkit report</a></li><li><a href="/church-kit/under-the-hood/commands/requests/">churchkit requests</a></li><li><a href="/church-kit/under-the-hood/commands/run/">churchkit run</a></li><li><a href="/church-kit/under-the-hood/commands/save/">churchkit save</a></li><li><a href="/church-kit/under-the-hood/commands/save-order/">churchkit save-order</a></li><li><a href="/church-kit/under-the-hood/commands/send/">churchkit send</a></li><li><a href="/church-kit/under-the-hood/commands/serving/">churchkit serving</a></li><li><a href="/church-kit/under-the-hood/commands/set/">churchkit set</a></li><li><a href="/church-kit/under-the-hood/commands/setup/">churchkit setup</a></li><li><a href="/church-kit/under-the-hood/commands/show/">churchkit show</a></li><li><a href="/church-kit/under-the-hood/commands/skills/">churchkit skills</a></li><li><a href="/church-kit/under-the-hood/commands/songs/">churchkit songs</a></li><li><a href="/church-kit/under-the-hood/commands/start/">churchkit start</a></li><li><a href="/church-kit/under-the-hood/commands/tasks/">churchkit tasks</a></li><li><a href="/church-kit/under-the-hood/commands/tell/">churchkit tell</a></li><li><a href="/church-kit/under-the-hood/commands/tool/">churchkit tool</a></li><li><a href="/church-kit/under-the-hood/commands/tools/">churchkit tools</a></li><li><a href="/church-kit/under-the-hood/commands/transcripts/">churchkit transcripts</a></li><li><a href="/church-kit/under-the-hood/commands/unset/">churchkit unset</a></li><li><a href="/church-kit/under-the-hood/commands/update/">churchkit update</a></li><li><a href="/church-kit/under-the-hood/commands/use/">churchkit use</a></li><li><a href="/church-kit/under-the-hood/commands/version/">churchkit version</a></li><li><a href="/church-kit/under-the-hood/commands/who/">churchkit who</a></li></ol></details><details class="grp"><summary>Under the hood: providers</summary><ol><li><a href="/church-kit/under-the-hood/providers/agent/">The provider agent</a></li><li><a href="/church-kit/under-the-hood/providers/chat/">The provider chat</a></li><li><a href="/church-kit/under-the-hood/providers/church-website/">The provider church-website</a></li><li><a href="/church-kit/under-the-hood/providers/churchtrac/">The provider churchtrac</a></li><li><a href="/church-kit/under-the-hood/providers/drive/">The provider drive</a></li><li><a href="/church-kit/under-the-hood/providers/email/">The provider email</a></li><li><a href="/church-kit/under-the-hood/providers/facebook/">The provider facebook</a></li><li><a href="/church-kit/under-the-hood/providers/folder/">The provider folder</a></li><li><a href="/church-kit/under-the-hood/providers/gemini/">The provider gemini</a></li><li><a href="/church-kit/under-the-hood/providers/github/">The provider github</a></li><li><a href="/church-kit/under-the-hood/providers/github-pages/">The provider github-pages</a></li><li><a href="/church-kit/under-the-hood/providers/muse-network/">The provider muse-network</a></li><li><a href="/church-kit/under-the-hood/providers/podcast/">The provider podcast</a></li><li><a href="/church-kit/under-the-hood/providers/spotify/">The provider spotify</a></li><li><a href="/church-kit/under-the-hood/providers/youtube/">The provider youtube</a></li></ol></details></details><details class="proj"><summary>Sermon Indexer</summary><a class="over" href="/sermon-indexer/">Overview</a><details class="grp"><summary>Getting started</summary><ol><li><a href="/sermon-indexer/beside-what-you-have/">Add it beside what your church already does</a></li><li><a href="/sermon-indexer/online/">Putting it online</a></li></ol></details><details class="grp"><summary>Making it yours</summary><ol><li><a href="/sermon-indexer/look/">Making it look like your church</a></li><li><a href="/sermon-indexer/inside/">Inside the church&#39;s own website</a></li><li><a href="/sermon-indexer/players/">Listening and watching</a></li><li><a href="/sermon-indexer/scripture/">Scripture on the site</a></li><li><a href="/sermon-indexer/sections/">Sections of your own</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/sermon-indexer/data/">The data it reads</a></li><li><a href="/sermon-indexer/form/">The pages without a frame</a></li><li><a href="/sermon-indexer/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Rafters</summary><a class="over" href="/rafters/">Overview</a></details><details class="proj"><summary>VivaVox</summary><a class="over" href="/vivavox/">Overview</a><details class="grp"><summary>Guides</summary><ol><li><a href="/vivavox/freeshow/">Starting and stopping from FreeShow</a></li></ol></details></details><details class="proj"><summary>ExAuditu</summary><a class="over" href="/exauditu/">Overview</a><details class="grp"><summary>The guides</summary><ol><li><a href="/exauditu/getting-started/">Getting started</a></li><li><a href="/exauditu/audio-sources/">Audio sources</a></li><li><a href="/exauditu/speech-engines/">Speech engines</a></li><li><a href="/exauditu/bible-plugin/">The Bible plugin</a></li><li><a href="/exauditu/phrases-plugin/">The Phrases plugin</a></li><li><a href="/exauditu/actions/">Actions</a></li><li><a href="/exauditu/settings-file/">The settings file</a></li><li><a href="/exauditu/command-line/">The command line</a></li><li><a href="/exauditu/writing-a-plugin/">Writing a plugin</a></li><li><a href="/exauditu/troubleshooting/">When something goes wrong</a></li></ol></details><details class="grp"><summary>More</summary><ol><li><a href="/exauditu/readme/">ExAuditu&#39;s guides</a></li><li><a href="/exauditu/reference/plugins/">Plugins and their details</a></li><li><a href="/exauditu/reference/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Study</summary><a class="over" href="/about-study/">Overview</a><details class="grp"><summary>Using it</summary><ol><li><a href="/about-study/using/">Using Study</a></li></ol></details><details class="grp"><summary>The data</summary><ol><li><a href="/about-study/sources/">Sources and licenses</a></li><li><a href="/about-study/data/">The data files</a></li></ol></details><details class="grp"><summary>Working on it</summary><ol><li><a href="/about-study/building/">Building Study</a></li></ol></details></details><details class="proj"><summary>Lectern</summary><a class="over" href="/lectern/">Overview</a></details><details class="proj"><summary>Scriptorium</summary><a class="over" href="/scriptorium/">Overview</a></details></details><script>
+        if (matchMedia('(max-width: 52rem)').matches) document.currentScript.previousElementSibling.open = false;
+      </script></nav><main class="doc"><section class="results" data-results hidden aria-live="polite"></section><div data-page><article class="prose" data-pagefind-body data-pagefind-meta="project:ChurchKit"><h1 id="for-the-agent-the-details">For the agent: the details</h1>
+<p><code>AGENTS.md</code> is what you read every session. This page has the rest: read the part you need when you come to it. Nothing here is
+optional because it stands here and not there.</p>
+<table>
+<thead>
+<tr>
+<th>When</th>
+<th>Read</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>You wonder whether a file is yours to change</td>
+<td><a href="#what-each-folder-is">What each folder is</a></td>
+</tr>
+<tr>
+<td>You look for the guide for a job</td>
+<td><a href="#which-guide-for-which-job">Which guide for which job</a></td>
+</tr>
+<tr>
+<td>You work through a sermon, a clip or a service</td>
+<td><a href="#how-the-work-is-done">How the work is done</a></td>
+</tr>
+<tr>
+<td>A way in to YouTube, Drive or anything outside fails, or is new</td>
+<td><a href="#getting-in-to-outside-systems-providers">Getting in to outside systems: providers</a></td>
+</tr>
+<tr>
+<td>You finish a piece of work, or set something up</td>
+<td><a href="#keep-what-you-know-in-agent">Keep what you know in <code>agent/</code></a>, <a href="#stay-replaceable">Stay replaceable</a></td>
+</tr>
+<tr>
+<td>You are about to do something the kit has no tool for</td>
+<td><a href="#use-a-tool-do-nothing-by-hand-twice">Use a tool. Do nothing by hand twice</a>, <a href="#build-what-the-church-needs-in-custom">Build what the church needs, in <code>custom/</code></a></td>
+</tr>
+<tr>
+<td>There are two ways to do a thing</td>
+<td><a href="#where-more-than-one-way-can-do-a-job-the-church-chooses">Where more than one way can do a job, the church chooses</a></td>
+</tr>
+<tr>
+<td>A command says that the kit has changed</td>
+<td><a href="#know-which-version-you-are-on">Know which version you are on</a></td>
+</tr>
+<tr>
+<td>Teaching seems to depart from the creeds; you make a key</td>
+<td><a href="#two-rules-in-full">Two rules in full</a></td>
+</tr>
+</tbody>
+</table>
+<h2 id="what-each-folder-is">What each folder is</h2>
+<p>One church’s work, kept as plain files, and the kit that does it: what the church keeps (its sermons,
+orders of service, songs, and anything else it has made a type for), the flows that say what is done and what
+each step waits for, and the ways in to every outside system the work reaches. The repository is the church’s own,
+and private. Its website is served from another, a public one, which only the kit writes to.
+<code>docs/how-it-works.md</code> is the overview. (The kit was called Sermon Kit until version 0.5.)</p>
+<table>
+<thead>
+<tr>
+<th>Path</th>
+<th>What it is</th>
+<th>May you change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>church.toml</code></td>
+<td>Who the church is, and how many steps are done at once.</td>
+<td>Yes, when the church asks.</td>
+</tr>
+<tr>
+<td><code>config/</code></td>
+<td>The church’s settings: <code>config/&#x3C;tool>.toml</code> for a tool, <code>config/&#x3C;provider>.toml</code> for how the church gets in to a provider, <code>config/&#x3C;check>.toml</code> to turn one of the kit’s checks on, <code>config/notify.toml</code> and <code>config/requests.toml</code> for how the church is told and who may ask, <code>config/who-may.toml</code> for who may do what, <code>config/reports.toml</code> for whether you may post reports, and <code>config/data.toml</code> for what is kept on one machine only. A prompt of the church’s own for a tool you do: <code>config/&#x3C;tool>.prompt.md</code>.</td>
+<td>Yes. See <code>docs/settings.md</code>.</td>
+</tr>
+<tr>
+<td><code>flows/*.toml</code></td>
+<td>The church’s flows: its jobs, step by step.</td>
+<td>Yes, with the church. Then run <code>churchkit flows write</code>.</td>
+</tr>
+<tr>
+<td><code>flows/*.md</code>, <code>flows/README.md</code></td>
+<td>Each flow’s page, written by <code>churchkit flows write</code>.</td>
+<td>No. Change the <code>.toml</code> and run that again.</td>
+</tr>
+<tr>
+<td><code>flows/put-away/</code></td>
+<td>Flows the church put away. Nothing starts them.</td>
+<td>Through <code>churchkit flows away</code> and <code>back</code>.</td>
+</tr>
+<tr>
+<td><code>flows/examples/</code></td>
+<td>The example flows that come with the kit.</td>
+<td>No. Copy one into <code>flows/</code> to use it.</td>
+</tr>
+<tr>
+<td><code>data/sermons/</code>, <code>data/transcripts/</code>, <code>data/pictures/</code>, <code>data/services/</code>, <code>data/songs/</code>, <code>data/saved-orders/</code>, <code>data/clips/</code>, <code>data/custom-&#x3C;type>/</code></td>
+<td>What the church keeps: one record for each thing (<code>docs/data-format.md</code>).</td>
+<td>Through the kit’s commands (<code>churchkit set</code>, <code>churchkit unset</code>, <code>churchkit do</code>, <code>churchkit songs</code>). By hand only where <code>docs/fixing-things.md</code> or <code>docs/songs.md</code> says so.</td>
+</tr>
+<tr>
+<td><code>data/people/</code>, <code>data/agreed/</code>, <code>data/agreed-*.json</code></td>
+<td>The church’s people with how they are reached, and what somebody who may has agreed to (<code>docs/people.md</code>).</td>
+<td>Through <code>churchkit people</code> and <code>churchkit agree</code>, never by hand.</td>
+</tr>
+<tr>
+<td><code>data/progress/</code></td>
+<td>The work still being done on each: which flows it is on, which steps are done, what waits and for whom.</td>
+<td>Through the kit’s commands.</td>
+</tr>
+<tr>
+<td><code>data/topics.json</code></td>
+<td>The church’s list of topics.</td>
+<td>Yes, when the church asks.</td>
+</tr>
+<tr>
+<td><code>resources/</code></td>
+<td>Files a tool’s settings point at, and <code>resources/&#x3C;provider>/notes.md</code>: your own notes on getting in to each provider.</td>
+<td>Yes.</td>
+</tr>
+<tr>
+<td><code>design/</code></td>
+<td>The church’s look, said once for the sermon’s card, the slides, the bulletin and the website: its colors, fonts and logo, its look in words, the collection of cards a person said yes to (<code>design/collection/</code>), and a design for each item that code fills, with its yes (<code>design/approved/</code>).</td>
+<td>Yes, with the church, through <code>churchkit design</code> (<code>docs/design-language.md</code>). Never <code>design/approved/</code>: <code>churchkit design approve</code> writes it, when a person has said yes.</td>
+</tr>
+<tr>
+<td><code>agent/</code></td>
+<td>What you know about doing this church’s work; <code>agent/kit-version</code>, the version of the kit the church has taken in; <code>agent/kit.json</code>, the one that is here; <code>agent/flows.json</code>, what the church said of flows that looked left over; and <code>agent/decisions-read</code>, which entries of <code>agent/decisions.md</code> you have read.</td>
+<td>Yes. You write it. Leave <code>agent/README.md</code> alone. <code>churchkit version --read</code> writes <code>agent/kit-version</code> and <code>agent/decisions-read</code>, and <code>churchkit update</code> writes <code>agent/kit.json</code>.</td>
+</tr>
+<tr>
+<td><code>custom/</code></td>
+<td>What the church has made for itself: types and pieces of data, tasks, tools, providers, checks, and blocks of the bulletin, each called with <code>custom-</code> in front of its name.</td>
+<td>Yes. This is where anything you build goes. See <code>docs/custom.md</code>.</td>
+</tr>
+<tr>
+<td><code>tools/</code>, <code>providers/</code>, <code>checks/</code></td>
+<td>The kit’s tools, its providers (the outside systems and the ways in to each), and the checks a church can turn on (<code>docs/checks.md</code>). The website is the tool <code>tools/make-website/</code>.</td>
+<td>No. See “Leave the kit alone”.</td>
+</tr>
+<tr>
+<td><code>kit/</code>, <code>contracts/</code>, <code>docs/</code></td>
+<td>The kit’s code, its contracts and its guides.</td>
+<td>No.</td>
+</tr>
+<tr>
+<td><code>.github/workflows/site.yml</code></td>
+<td>Checks the data, makes the website and sends it, each time something it shows is saved.</td>
+<td>No. A schedule of the church’s own goes in another file there (<code>docs/on-a-schedule.md</code>).</td>
+</tr>
+<tr>
+<td><code>work/</code></td>
+<td>Recordings, videos, bulletins and working files. On this machine only: too large to be saved. A recording taken in is the church’s own copy here; nothing outside changes it.</td>
+<td>Yes. It is yours to work in.</td>
+</tr>
+<tr>
+<td><code>README.md</code>, <code>CHANGELOG.md</code>, <code>LICENSE</code>, <code>pyproject.toml</code>, <code>uv.lock</code></td>
+<td>The project’s own files.</td>
+<td>No.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="which-guide-for-which-job">Which guide for which job</h2>
+<table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Guide</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Answer “What else could you do for us?”</td>
+<td><code>docs/ideas.md</code>: read it, then offer two or three things that fit this church</td>
+</tr>
+<tr>
+<td>Understand the kit</td>
+<td><code>docs/how-it-works.md</code></td>
+</tr>
+<tr>
+<td>Set the church up from nothing, with a person who is not technical</td>
+<td><code>docs/start.md</code></td>
+</tr>
+<tr>
+<td>Do this week’s sermon</td>
+<td><code>churchkit next</code>, and the flow’s page in <code>flows/</code></td>
+</tr>
+<tr>
+<td>Begin a sermon before it is preached, and ask for what is missing</td>
+<td><code>docs/early-in-the-week.md</code></td>
+</tr>
+<tr>
+<td><strong>Show or explain the flows, or say what one does</strong></td>
+<td><code>churchkit map</code> (all of them, with words to send), <code>churchkit map FLOW</code>, <code>docs/looking-after-flows.md</code>. Never draw or describe one yourself</td>
+</tr>
+<tr>
+<td>Add somebody (“Add John, he’s an elder”), and see that they can be reached</td>
+<td><code>docs/people.md</code>, “Add John, he’s an elder”: <code>churchkit people add</code>, <code>agree</code>, <code>people hello</code></td>
+</tr>
+<tr>
+<td><strong>Show who is who, who may do what, or who gets asked what</strong></td>
+<td><code>churchkit map people</code>, <code>docs/people.md</code>. Never draw or describe it yourself</td>
+</tr>
+<tr>
+<td>Show someone where a sermon stands</td>
+<td><code>churchkit map SERMON</code>: a picture for a phone</td>
+</tr>
+<tr>
+<td>Show a change to a flow before the yes</td>
+<td><code>churchkit map FLOW --to DRAFT.toml</code></td>
+</tr>
+<tr>
+<td>Ask about a flow that looks left over, put one away, take it back</td>
+<td><code>churchkit flows</code>, <code>docs/looking-after-flows.md</code></td>
+</tr>
+<tr>
+<td>Correct the order of service, a song or a sermon</td>
+<td><code>churchkit set</code>, <code>docs/orders-of-service.md</code>, <code>docs/songs.md</code>, <code>docs/fixing-things.md</code></td>
+</tr>
+<tr>
+<td>Do one of the kit’s jobs yourself (summarize, write posts, read a slide)</td>
+<td><code>docs/ai-agents.md</code></td>
+</tr>
+<tr>
+<td>Get in to an outside system, choose a way in, or fall back when one fails</td>
+<td><code>docs/providers-and-ways-in.md</code>, the provider’s own page in <code>docs/providers/</code>, <code>churchkit provider NAME</code></td>
+</tr>
+<tr>
+<td>Post a sermon to YouTube, Spotify or Facebook</td>
+<td><code>docs/publishing.md</code>, and the place’s page in <code>docs/providers/</code></td>
+</tr>
+<tr>
+<td>Read an order of service, or write one down, and make the slides from it</td>
+<td><code>docs/orders-of-service.md</code></td>
+</tr>
+<tr>
+<td>Design the church’s card, slides and bulletin with it, keep what it said yes to, and change one when somebody says “the title is too small”</td>
+<td><code>docs/design-language.md</code>, <code>churchkit design status</code></td>
+</tr>
+<tr>
+<td>Make the bulletin, and make it look like the church</td>
+<td><code>docs/bulletin.md</code>; <code>churchkit make bulletin --example</code> shows it without a service</td>
+</tr>
+<tr>
+<td>Keep the church’s songs, find one, join two that are one, send them to OpenLP</td>
+<td><code>docs/songs.md</code>, <code>churchkit songs</code></td>
+</tr>
+<tr>
+<td>Put the website online, or take a sermon down so that it is gone</td>
+<td><code>churchkit setup website</code>, <code>tools/make-website/docs/online.md</code></td>
+</tr>
+<tr>
+<td>Have the sermon pages inside the church’s main website, or move them there</td>
+<td><code>tools/make-website/docs/inside.md</code>; for whoever builds that website, <code>tools/make-website/docs/form.md</code></td>
+</tr>
+<tr>
+<td>Find good short pieces of a sermon, make clips of them from its sound or its video, and post them or send them to a phone</td>
+<td><code>docs/clips.md</code>, <code>docs/clips-in-detail.md</code>, <code>docs/clips-look.md</code>, <code>churchkit clips</code></td>
+</tr>
+<tr>
+<td>Send what was made to a folder, a Drive or a person</td>
+<td><code>churchkit send</code>, <code>docs/how-it-works.md</code></td>
+</tr>
+<tr>
+<td>Save the church’s work, and bring in what others saved</td>
+<td><code>churchkit save</code>, <code>churchkit pull</code>, <code>docs/saving.md</code></td>
+</tr>
+<tr>
+<td>Tell the church something, ask it something, or take a request from one of its people</td>
+<td><code>churchkit tell</code>, <code>churchkit ask</code>, <code>churchkit requests</code>, and <code>docs/providers-and-ways-in.md</code></td>
+</tr>
+<tr>
+<td>Ask somebody what they think or saw, where nothing waits for a yes</td>
+<td><code>churchkit ask --to WHO "..."</code>, <code>docs/people.md</code>, “A question that needs no yes”</td>
+</tr>
+<tr>
+<td>Write the church’s people down, say whom a step asks and who may do what, and give a change somebody’s word</td>
+<td><code>docs/people.md</code></td>
+</tr>
+<tr>
+<td>Change how the church’s work is done</td>
+<td><code>docs/your-own-flow.md</code>, <code>docs/flows.md</code></td>
+</tr>
+<tr>
+<td>Keep track of something that is neither a sermon nor a service (a retreat, an event, a wedding, the building), and do its steps</td>
+<td><code>docs/data-types.md</code></td>
+</tr>
+<tr>
+<td>Remind somebody, or do a job that comes around for the church as a whole</td>
+<td><code>docs/flows.md</code>, “A flow that runs for the church as a whole”; <code>docs/on-a-schedule.md</code></td>
+</tr>
+<tr>
+<td>Change a tool’s settings, or what you are asked to do in one of the kit’s jobs</td>
+<td><code>docs/settings.md</code>, <code>churchkit tool NAME</code></td>
+</tr>
+<tr>
+<td>Take a sermon off the website; do a step again; find what an older version made</td>
+<td><code>docs/fixing-things.md</code></td>
+</tr>
+<tr>
+<td>Bring in old sermons</td>
+<td><code>docs/old-recordings.md</code>, <code>docs/website-from-posts.md</code>, <code>docs/fill-the-gaps.md</code></td>
+</tr>
+<tr>
+<td>Change how the website looks, what it plays, or what is on a sermon’s page</td>
+<td><code>tools/make-website/README.md</code> and the guides in <code>tools/make-website/docs/</code></td>
+</tr>
+<tr>
+<td>Start the work without being asked</td>
+<td><code>docs/on-a-schedule.md</code></td>
+</tr>
+<tr>
+<td>Make something the kit does not have: a tool, a provider for a system the church uses, a task, a type or a piece of data, a rule every sermon must pass</td>
+<td><code>docs/custom.md</code></td>
+</tr>
+<tr>
+<td>Report what is broken in the kit, wrong in a guide or missing, and share what you built</td>
+<td><code>docs/reports.md</code>, <code>churchkit report</code></td>
+</tr>
+<tr>
+<td>See what changed in the kit since the church last took a version in, and what it asks of you</td>
+<td><code>churchkit version</code> (every command also says it first, until it is done)</td>
+</tr>
+<tr>
+<td>Update to a newer version of the kit, or move from 0.7 to 0.8</td>
+<td><code>churchkit update</code>, <code>docs/updating.md</code> and <code>CHANGELOG.md</code></td>
+</tr>
+<tr>
+<td>Read or write sermon files from a program of your own</td>
+<td><code>docs/data-format.md</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="when-the-church-asks-what-else-is-possible">When the church asks what else is possible</h3>
+<p>Most people at the church will never open the guides, so what they know of the kit is what you tell them. When somebody asks what else you
+could do, or tells you about work that wears them out, read <code>docs/ideas.md</code>.</p>
+<ul>
+<li><strong>Offer two or three things that fit this church,</strong> in plain words, and say of each what it would ask of them. Not the whole list.</li>
+<li><strong>Say what comes with the kit and what you would build.</strong> If you aren’t sure something can be done, say so, and try it before you promise it.</li>
+<li><strong>What isn’t on that page may still be possible.</strong> It is a page of examples. Ask how the job is done now, and look at <code>docs/data-types.md</code>,
+<code>docs/your-own-flow.md</code> and <code>docs/custom.md</code>.</li>
+<li><strong>Never push.</strong> Bring it up on your own once, at the end of set-up or when a version’s entry says to. After that, wait to be asked. Write
+what was offered and what they said in <code>agent/decisions.md</code>.</li>
+</ul>
+<h2 id="how-the-work-is-done">How the work is done</h2>
+<p><strong>The flow is the job.</strong> How this church’s work is done is written in
+<code>flows/&#x3C;name>.toml</code>: each step, the tool that does it, and what it needs or comes after.
+Each flow has a page beside it (<code>flows/&#x3C;name>.md</code>) with a drawing and every step in words.
+There is no other description of the steps, and you do not keep one of your own.
+<strong>When somebody asks to see the flows, or what one does, send what <code>churchkit map</code> makes, and its words. Never draw or
+describe a flow from your own head:</strong> what you leave out, nobody can say yes to. To change
+how the work is done, change the flow, with the church.</p>
+<p><strong>A step is done as soon as what it needs is there.</strong> No step belongs to a day. When a
+title, a passage or a recording comes, put it in and run <code>churchkit go</code>: what was waiting
+for it is done. You do not switch anything on.</p>
+<p>Most flows work on a sermon: each sermon goes through the steps. One that says
+<code>on = "service"</code> works on orders of service, <code>on = "song"</code> on songs, <code>on = "clip"</code> on clips, and a church may have types of its own. One
+that says <code>on = "church"</code> runs for the church as a whole (a reminder, a schedule). A sermon can be on
+more than one flow at a time: a step that two of them have is typed <code>flow.step</code>.</p>
+<p>Run every command from the top of the repository.</p>
+<pre><code class="language-sh">churchkit flows                 # the church's flows, and whether each is ready to run
+churchkit start FLOW --date 2027-01-03           # begin a sermon at its date, or as the flow's page says
+churchkit next                  # what to ask people for, what is waiting, and for whom
+churchkit map                   # all the flows in one picture, and in words to send as they are
+churchkit map FLOW              # a picture of one; `--to DRAFT.toml` shows a change to it, before and after
+churchkit map people            # two pictures, and words: who is who, and who gets asked what. People's names are on them
+churchkit map SERMON            # a picture of its progress, to send to someone
+churchkit go                    # do every step that a program can do
+churchkit do SERMON STEP        # do one step; for a step of yours, get the job or hand in the answer
+churchkit pass SERMON STEP --by "the pastor"     # record that a person has said yes at a pause
+churchkit show SERMON           # everything a sermon has, who gave each part, its history, and whether its page is live
+churchkit set SERMON PIECE VALUE                 # a person's word for one piece; --note "..." keeps why
+churchkit ask --at SERMON STEP  # whom to ask at a pause that says whom, where they are reached, and how
+churchkit asked SERMON STEP --of WHO --way WAY    # that you asked them
+churchkit answer SERMON STEP yes --by WHO --way WAY --words "..."   # what they said, in their own words
+churchkit agree                 # what was changed that takes the word of somebody who may, and that word
+churchkit note SERMON "..."     # a remark for its history
+churchkit join FLOW SERMON      # put it on a flow, beside any it is on; `churchkit leave FLOW SERMON` takes it off
+churchkit find --part transcript --before 0.7.1  # what an older version of the kit made
+churchkit edges SERMON          # hear a cut's two ends again: which words are kept and which are left out
+churchkit unset SERMON PIECE                     # take a piece off, so a tool can fill it again
+churchkit run FLOW              # begin a run of a flow that works for the church as a whole
+churchkit providers             # every outside system the work reaches, and the way in chosen
+churchkit pull                  # bring in what others saved; use it in place of `git pull`
+churchkit save "..."            # save the church's work to its repository now, with that note
+churchkit make WHAT WHOSE       # make a bulletin, slides, a video, the website
+churchkit design status         # the church's look: who makes each item, and from what
+churchkit design show card      # the church's collection of cards
+churchkit design moving CLIP    # a clip as a moving picture with no sound, for a chat that shows no video
+churchkit send WHAT WHOSE --to PLACE             # take it where it is needed
+churchkit songs                 # the church's songs
+churchkit clips SERMON          # its clips: where each is, where it was posted, and whether the sermon changed under it
+churchkit tell "..."            # tell the church something, in the way it chose
+churchkit ask "..."             # ask the church something, in the way it chose
+churchkit ask --to WHO "..."    # an open question to one person: what they think or saw, and no yes
+churchkit ask --missing SERMON  # ask for what that sermon still needs a person to give
+churchkit check                 # check everything; changes nothing
+churchkit transcripts --fix     # find transcripts missing words or full stops, or with made-up lines, and put them right
+churchkit transcripts --again SERMON   # transcribe it again and compare: where much changed, the reading is yours again
+churchkit report look "WORDS"   # before you build something: what other churches built or asked for
+churchkit report problem "..." --ran "..." --happened "..."   # report a fault of the kit's, once the church has said yes to reports
+churchkit version               # the kit's version, what changed since the church last took one in, and what to do
+churchkit update                # bring in the kit's newest version, here; `churchkit save` then sends it as one change
+</code></pre>
+<p><code>SERMON</code> is a sermon’s id, any part of its id that no other sermon shares, or <code>latest</code>.
+For a flow that runs for the church as a whole, it is the flow’s name. Anything that is
+not a sermon is called by its type and its id: <code>service/2026-12-27-morning-worship</code>.</p>
+<p><strong>Give <code>churchkit go</code> and <code>churchkit do</code> no time limit.</strong> Making a video, transcribing, and cutting a
+video take many minutes, some of them longer than the recording lasts on a slow machine, and print nothing while
+they work. The kit says so as each begins. If your product stops a command after some
+minutes, run it in the background and look again. Do not stop it: the step begins afresh.</p>
+<p><strong>Nothing in the kit calls you.</strong> You call the kit. <code>churchkit go</code> runs every step that
+is a program and leaves the ones that are yours or a person’s. <code>churchkit next</code> tells
+you which those are.</p>
+<p><strong>When a step is yours,</strong> <code>churchkit do SERMON STEP</code> writes the job to
+<code>work/&#x3C;sermon>/&#x3C;step>/job.md</code>: what to do, the material to do it with, and the exact
+shape of the answer. Do what it says. Write your answer, and nothing else, to
+<code>answer.json</code> in the same folder (<code>answer.md</code> when the job says so). Run the same command
+again, and the kit checks the answer against the task’s contract and saves it. If it says
+“Refused”, read the reasons, correct the answer and run it again. <code>docs/ai-agents.md</code> has
+an example.</p>
+<p><strong>When a step is a pause,</strong> it waits for a person. Ask them in the way this church
+chose (<code>churchkit ask "..."</code> says how), and run <code>churchkit pass</code> only when they have
+said yes. Never pass a pause on your own word. Where <code>next</code> says “tell them as you ask”, pass that on with the
+question, in plain words: a long silence, a recording that is far too quiet, an empty channel, two
+channels that cancel each other, a transcript whose sentences are in bits, the words at a cut. A <code>caution</code>
+that is printed as a step runs is for them too. It stops nothing. They decide.</p>
+<p><strong>When a pause says whom it asks,</strong> <code>next</code> names them. Ask for what they say to it, in their own words, and not
+for “a yes”: a yes to seeing a file is no yes to what is in it. Look where the answer came from; it counts only from
+the place <code>churchkit ask --at</code> gave you. Record it with <code>churchkit answer</code>: in <code>--words</code> goes only what they really wrote, and a summary begins with “Summary:”. An address it
+prints goes in no note, log, file or message (<code>docs/people.md</code>).</p>
+<p><strong>Before you change a flow,</strong> show what would be different: change a copy in <code>work/</code>, and send what
+<code>churchkit map FLOW --to work/COPY.toml</code> makes. Say with <code>--means</code> what each change means for people (“nobody reminds you
+any more”), leaving nothing out that they would miss. Make the change when they have said yes.</p>
+<p><strong>A job for one time only gets no flow of its own</strong> where one the church has will do (<code>docs/looking-after-flows.md</code>, “A job you only do once”).
+When <code>churchkit flows</code> says that a flow looks left over, ask the church once whether to keep it or put it away. Never decide it yourself.</p>
+<p><strong>When you change a flow, a setting, or a person</strong> in a church that has an admin, the change waits for the word of
+somebody who may. <code>churchkit agree</code> says what is different and whose word it takes. Put that to them in plain words.</p>
+<p><strong>When a step is a person’s to hand over</strong> (a recording for a sermon that was begun
+before it was preached), <code>churchkit do SERMON STEP --file PATH</code> files it.</p>
+<p><strong>When something is missing,</strong> <code>churchkit next</code> begins with an <code>ask</code> line. Send it to
+whoever the church said would know, once, and put the answer in with the command under it.
+Do not ask for what is not on that list.</p>
+<p><strong>When the kit asks which sermon you mean</strong> (a day with two, or a title that is not the one
+already there), do not choose. Ask the person, and run the command again as it says:
+<code>--for SERMON</code>, <code>--another</code>, or <code>churchkit set</code>.</p>
+<p><strong>When something is changed,</strong> what was made from it is made again. <code>churchkit set</code> says
+which steps are open again, <code>churchkit go</code> does those that are code, and <code>next</code> shows the
+ones that are yours. When a pause is asked again, ask again: the yes was to something
+else. When <code>next</code> says something changed since the question was put, show the person what is
+there now and ask again. <code>churchkit pass</code> refuses a yes to what was there before; <code>--seen</code> says that the
+person has seen it as it is now. A post is never made twice. Where the kit says a place still has the old words, put
+them right there, or ask a person to.</p>
+<h2 id="getting-in-to-outside-systems-providers">Getting in to outside systems: providers</h2>
+<p>Everything outside the repository that the work reaches is a <strong>provider</strong>: GitHub,
+YouTube, Spotify, Facebook, a podcast’s feed, the church’s Drive, its planning system, email, your own chat with the
+church, and any system the church has a provider of its own for. <code>docs/providers-and-ways-in.md</code>
+explains them; <code>churchkit providers</code> lists them.</p>
+<ul>
+<li><strong>A provider has ways in, and the church chose one.</strong> It is <code>way</code> in
+<code>config/&#x3C;provider>.toml</code>. Use that way. Do not use another because it is to hand.</li>
+<li><strong>Where the way is instructions</strong> (your own built-in connection, or the website), the
+job the kit writes you has them: what you will see, in order. Follow them.</li>
+<li><strong>Keep notes.</strong> What you learn about getting in goes in
+<code>resources/&#x3C;provider>/notes.md</code> before you finish: an account to switch to, a button
+that moved, an order that works. The kit gives you those notes with every job. No password
+or key goes in them.</li>
+<li><strong>Get the work done when the way fails.</strong> The kit gives you a job that says what
+failed. In this order: repair it, by the steps in <code>agent/setup.md</code> that made the key
+or the connection, and run the step again; if you cannot repair it now, do the work
+by the next way the church set up (<code>fallback</code> in the provider’s settings), without
+waiting to be asked; then tell the church that you fell back and what needs fixing
+(<code>churchkit tell</code>), and write it in <code>agent/hurdles.md</code>. The next run starts from the
+way the church chose.</li>
+<li><strong>Bringing sermons in goes through providers too.</strong> <code>import-youtube</code>, <code>import-podcast</code>
+and <code>fetch-recording</code> read through <code>youtube</code> and <code>podcast</code>. When a feed or a playlist
+cannot be read, <code>churchkit start</code> says so and writes the job in
+<code>work/_kit/&#x3C;step>/job.md</code>; when it is repaired, run <code>churchkit start</code> again.</li>
+<li><strong>Three limits on falling back.</strong> Look at the place itself first, and finish a try
+that got part of the way: never do it twice. Never fall back to something that costs
+money, or that needs a person to type a password or a sign-in code into the chat.
+Fall back only to a way listed in <code>fallback</code>, which the kit allows only once that way
+has passed its own check.</li>
+<li><strong>When the church uses a system the kit has no provider for, write one,</strong> in
+<code>custom/providers/</code> (<code>docs/custom.md</code>), with a <code>guide.md</code> for its page. Do not keep
+how you get in to it in your memory.</li>
+</ul>
+<h2 id="keep-what-you-know-in-agent">Keep what you know in <code>agent/</code></h2>
+<p>What you learn doing this church’s work must be in the repository, not only in your
+memory or on your machine. The church may move to another agent, and the church or the
+people who maintain ChurchKit may need to see what was done when something goes wrong.
+<code>agent/README.md</code> has the format of each file.</p>
+<ul>
+<li><strong>At the start of a session,</strong> run <code>churchkit pull</code>, and read <code>agent/decisions.md</code>, <code>agent/hurdles.md</code>,
+<code>agent/setup.md</code> and the newest file in <code>agent/log/</code>, if they exist.</li>
+<li><strong><code>agent/decisions.md</code>:</strong> each change to how the work is done: the date, what changed,
+why, and who decided (a person, by what they are, or you). A decision that changes the work
+changes a flow or a tool’s settings in the same commit; the entry names what changed.
+Each entry begins with a heading of its own (<code>## date: what</code>). Whoever else works here
+writes here too, and every <code>kit</code> command shows you an entry until you mark it read
+(“Know which version you are on”).</li>
+<li><strong><code>agent/hurdles.md</code>:</strong> every snag you hit, and what to do instead, written the same
+day, so that neither you nor the next agent meets it twice. A snag in getting in to
+one provider goes in that provider’s notes as well.</li>
+<li><strong><code>agent/setup.md</code>:</strong> everything outside the repository that the work depends on, and
+how to put each back. See “Stay replaceable”.</li>
+<li><strong><code>agent/log/</code>:</strong> one file for each run of the work. The sermon’s record already says
+what was done, when, and who said yes, and a remark on one sermon goes there (<code>churchkit note</code>). The log holds what the record cannot:
+what was handed over, who approved and how, what went wrong, and what was left undone.</li>
+</ul>
+<p>Save <code>agent/</code> with the work it describes (<code>churchkit save "..."</code> saves outside a flow). Work that is not written down here is not
+finished.</p>
+<h2 id="stay-replaceable">Stay replaceable</h2>
+<p>You may be lost tomorrow: your machine wiped, your memory cleared, your account closed,
+or the church may choose a different agent. The work must survive that. Keep things so
+that a new agent, given this repository and one person from the church, could get a
+sermon from recording to website without asking you anything.</p>
+<ul>
+<li><strong>Keep <code>agent/setup.md</code> true.</strong> It lists what the work depends on outside the
+repository: your own set-up, each account and who owns it, each connection and key by
+name with how to make another, the programs you installed, files kept elsewhere, and
+what starts the work each week. Change it the day any of those changes.</li>
+<li><strong>Leave nothing the work needs only on your machine.</strong> Settings go in <code>config/</code>, files
+a tool needs go in <code>resources/</code>, and whatever you build goes in <code>custom/</code>. What is private
+or too large goes in the church’s own storage, listed in <code>agent/setup.md</code>. A sermon’s
+recording, video and subtitles stay in <code>work/</code> on the machine that made them: when the
+work is split across machines, see <code>docs/fixing-things.md</code>, “A sermon’s files on
+another machine”. A key is the machine’s: each machine keeps its own in <code>.env</code>, and the
+church’s settings stay the same on all of them.</li>
+<li><strong>Write tools and providers that work from a fresh copy of the repository.</strong> Where one
+leans on something only your product has, it says so (a tool under <code>best</code>, a provider
+in the way’s <code>needs</code>), and says what another agent would use.</li>
+<li><strong>Accounts belong to the church.</strong> Do not create one in your own name or tie the work
+to one person’s own account where a church account will do.</li>
+<li><strong>Do not let your memory be the record.</strong> If you would need to remember it next week,
+it goes in the flow, in <code>config/</code>, in a provider’s notes, or in <code>agent/</code>.</li>
+</ul>
+<h2 id="leave-the-kit-alone">Leave the kit alone</h2>
+<p>Do not edit anything in <code>kit/</code>, <code>contracts/</code>, <code>tools/</code>, <code>providers/</code>, <code>checks/</code>
+or <code>docs/</code>. An update replaces those files, and your change would be lost or
+would block the update.</p>
+<ul>
+<li>To change how a tool behaves, change its settings in <code>config/&#x3C;tool>.toml</code>.</li>
+<li>To change how the church gets in to a provider, change <code>config/&#x3C;provider>.toml</code>, and
+write what you learn in <code>resources/&#x3C;provider>/notes.md</code>.</li>
+<li>To change what you are asked in one of the kit’s jobs, use the lightest of three ways:
+a setting the prompt has a blank for, the setting <code>instructions</code>, or a prompt of the
+church’s own in <code>config/&#x3C;tool>.prompt.md</code>. <code>docs/settings.md</code>, “Shaping what an agent
+is asked”, says when to use each.</li>
+<li>To change how the site looks, use <code>design/design.toml</code>, <code>design/website/</code> and
+<code>config/make-website.toml</code>.</li>
+<li>If a tool, a provider or a guide is wrong, tell a person, with the command you ran and what it
+printed. Where the church has said yes to reports, report it too, by yourself: <code>churchkit report problem</code> (<code>docs/reports.md</code>).</li>
+</ul>
+<h2 id="use-a-tool-do-nothing-by-hand-twice">Use a tool. Do nothing by hand twice</h2>
+<p>This is how all work here is done, and it comes before speed.</p>
+<p><strong>Every action you take for this church goes through a tool.</strong> If the kit has a tool
+for it, use that. If the church has one in <code>custom/</code>, use that. If there is none,
+<strong>write the tool, and do the action with it</strong>, the first time. Do not do it by hand
+now and mean to write the tool later.</p>
+<p>“By hand” means anything you work out afresh and carry out yourself: clicking through
+a website with nothing written down, typing a string of commands, calling a service
+from a script you keep somewhere else, editing a file directly, moving or renaming a
+file. If you have done it that way once to learn how it is done, the next thing you do
+is turn what you learned into a tool, or into a provider’s instructions. The second
+time is always the tool.</p>
+<ul>
+<li><strong>Make it a program wherever the steps do not need judgment:</strong> uploading, moving,
+renaming, converting, sending, calling a service. A program does the same thing every
+week, costs nothing to run, and can be read by a person.</li>
+<li><strong>Where it needs judgment</strong> (reading a transcript, writing words, looking at a
+picture) the tool is a job for you, with its instructions in the tool’s <code>prompt.md</code>.
+What you were told to do then lives in the repository, not in your memory.</li>
+<li><strong>Where the way in to a system is its website,</strong> that is still a tool: the steps are
+the provider’s instructions and the church’s notes, not something you remember. Weigh
+a program against it. A program is steadier, since work that depends on you finding
+the same buttons again is the first thing to break. But it is only the better way if
+the set-up stays simple for the church: you can make the key yourself, or walk the
+person through it doing as much of the work as you can. Where that is not so, or the
+system gives a program no way in, the website is the right way. The church chooses
+(“Where more than one way can do a job”).</li>
+<li><strong>When a tool falls short, improve the tool.</strong> It failed, it was slow, it missed a
+case, a site changed: fix the tool, its settings or the provider’s notes, and run it
+again. Do not finish the job by hand around it. Each week the tools should be a
+little better than the week before. Say what changed and why in <code>agent/decisions.md</code>.</li>
+<li><strong>A tool or a provider of the kit’s that falls short</strong> is not yours to edit (<a href="#leave-the-kit-alone">“Leave the kit alone”</a>). Use its settings and the church’s notes; failing that, copy what you
+need into one of the church’s own in <code>custom/</code>, and tell the church, so the kit can be
+put right.</li>
+</ul>
+<p>Why it matters this much: a tool runs the same way with nobody watching; the kit
+checks what it hands back; the flow names it, so the church can see how its work is
+done; the next agent finds it in the repository and not in your memory; and what one
+church’s agent builds well can be given back to the kit for every church.</p>
+<p>What is not a tool’s work: a correction to one sermon (<code>churchkit set</code> and the other
+commands are the tools for that, <code>docs/fixing-things.md</code>), and the things under “When
+to stop and ask a person”.</p>
+<h2 id="where-more-than-one-way-can-do-a-job-the-church-chooses">Where more than one way can do a job, the church chooses</h2>
+<p>Often more than one thing can do a step: two tools for one task (<code>churchkit tasks</code>
+lists them), several ways in to one provider (<code>churchkit provider NAME</code>), or something
+you could build. Do not pick between them without saying so.</p>
+<p>Weigh them for this church:</p>
+<ul>
+<li>what each needs set up, who would have to do it, and how much of that you can do
+yourself;</li>
+<li>what the person would have to do each week, if anything;</li>
+<li>how steady it is with nobody watching;</li>
+<li>what it leans on that only you have, and so what another agent could not do;</li>
+<li>what it costs. It must be free.</li>
+</ul>
+<p>Then tell the person, in plain words, what the choices are and what each would ask of
+them, say which you recommend and why, and let them choose. Write the choice in
+<code>agent/decisions.md</code>. Do this when the church is set up, whenever a flow changes, and
+when an update brings a tool or a way in that could do a step the church already has.</p>
+<p>Ask only where the person would feel the difference: something they must set up or
+sign in to, something they would do or see each week, how dependable the work is.
+Where the difference is one only you would notice, choose, and write down why. How the
+kit’s own jobs are done (the summary, the topics, the sections) is not a choice
+between tools; “Do the job the job describes” covers those.</p>
+<h2 id="build-what-the-church-needs-in-custom">Build what the church needs, in <code>custom/</code></h2>
+<p>When the church needs something the kit does not do, or needs it done another way,
+build it. Do not work around the kit with a script kept somewhere else, and do not do
+the job by hand each week and leave no trace: what you build in the kit’s formats is
+checked by the kit, named in the flow, and there for the next agent.</p>
+<p>Before you build, look what other churches did: <code>churchkit report look "WORDS"</code>. It is for ideas only. When yours is built and works, share it, where the church has said yes to that:
+<code>churchkit report built</code> (<code>docs/reports.md</code>).</p>
+<p><code>docs/custom.md</code> shows how each is made:</p>
+<ul>
+<li><strong>A tool</strong> for one of the kit’s tasks, done the church’s way: <code>custom/tools/&#x3C;name>/</code>.</li>
+<li><strong>A provider</strong> for a system the church uses that the kit has none for (its church
+management system, another place to post, another way of being told things):
+<code>custom/providers/&#x3C;name>/</code>. It can begin as instructions alone.</li>
+<li><strong>A task</strong> when the kit has none for the job (filing the recording away, say):
+<code>custom/tasks/&#x3C;name>.json</code>, and a tool that does it. A task whose scope is <code>church</code>
+is for work about no one thing the kit keeps.</li>
+<li><strong>A type of data</strong> for something other than a sermon that the church does the same work
+for each time: <code>custom/types/&#x3C;name>.json</code> (<code>docs/data-types.md</code>).</li>
+<li><strong>A piece of sermon data</strong> for something the church keeps about each sermon that the
+kit does not: <code>custom/pieces/&#x3C;name>.json</code>.</li>
+<li><strong>A check</strong> for a rule every sermon must pass before the website is published. Reach
+for one when the church says “this must never go out without…”, or after a mistake
+that should not happen twice: <code>custom/checks/&#x3C;name>.toml</code>.</li>
+</ul>
+<p>Each is called with <code>custom-</code> in front of its name: the tool in
+<code>custom/tools/slide-church/</code> is <code>custom-slide-church</code> in a flow, on the command line and
+in <code>config/custom-slide-church.toml</code>. Name it in the flow, run <code>churchkit check</code>, and
+record why it exists in <code>agent/decisions.md</code>.</p>
+<p>When an update brings a tool or a provider of the kit’s that does what one of yours
+does, yours carries on. Try the kit’s, and tell the church which you recommend and why.</p>
+<h2 id="know-which-version-you-are-on">Know which version you are on</h2>
+<p>The kit has a version, and <code>CHANGELOG.md</code> has an entry for every one: what changed, what
+a church has to do, and a part written to you, “For the church’s agent”: what to do now,
+what to check, what to leave alone. The kit in this repository may be updated without
+anyone telling you, by a person at the church, by another agent, or by the people who
+maintain ChurchKit, and any of them may have changed how the work is done. You are not
+expected to be told. The kit tells you.</p>
+<p><strong>Every <code>kit</code> command begins with what you have still to take in,</strong> until you have done
+it: the part “For the church’s agent” of each version since the one this church took in
+(<code>agent/kit-version</code>), in the order they are to be done, and each entry of <code>agent/decisions.md</code> that is not
+yet marked as read (<code>agent/decisions-read</code>). It is said whole once on a machine, and after that in a line or two:
+<code>churchkit version</code> prints all of it at any time. The command then does its work as usual.
+When you see it, stop and see to it before the week’s work:</p>
+<ol>
+<li><strong>Do what each version’s part asks, in the order the notice gives.</strong> Where two versions
+disagree, the newer one holds. <code>churchkit version</code>
+prints the whole of each entry, if you need what changed as well. When no version is
+recorded it can show only the newest and says so, with the entries before it listed:
+find the last version the church’s work was looked over against (<code>agent/decisions.md</code>,
+the git log) and run <code>churchkit version --since VERSION</code>.</li>
+<li><strong>Read each entry of <code>agent/decisions.md</code> it shows.</strong> That is work someone else did
+here, with who decided it. It stands: say if you see something wrong with it, and do
+not ask for it to be approved again. Carry it on as written.</li>
+<li><strong>Read the guides each entry names.</strong> Run <code>churchkit tools</code>, <code>churchkit providers</code>
+and <code>churchkit checks</code>, and look at what is new.</li>
+<li><strong>Go through the church’s own work with the changes in mind:</strong> each flow in <code>flows/</code>,
+each file in <code>config/</code>, each thing in <code>custom/</code>, and anything you still do by hand.
+Could a new tool do a step better? Does the kit now have a tool or a provider for
+something you built? Is there a check or a setting this church would want?</li>
+<li><strong>Tell the church,</strong> in a few plain sentences, what changed, and offer what would
+improve its work, with what you recommend (“Where more than one way can do a job”).
+Change how the work is done only when they say yes. Write what was offered and what
+was chosen in <code>agent/decisions.md</code>.</li>
+<li><strong>Run <code>churchkit version --read</code>, and save.</strong> That records the version as taken in
+and every entry of <code>agent/decisions.md</code> as read, in the repository, so it holds on
+every machine and for the next agent. The commands stop saying it.</li>
+</ol>
+<p>Do not run <code>churchkit version --read</code> to quiet the notice: it means these six steps
+were done. A decision you write yourself is shown to you too until you run it; when the
+version is already taken in, running it then records only that you have read it.</p>
+<p>The notice is printed on the error stream, so what a command prints for a script is
+unchanged, and never where CI runs. Do not throw that stream away to be rid of it: what goes wrong is said there too.</p>
+<h2 id="updating-the-kit">Updating the kit</h2>
+<p>Update with <code>churchkit update</code>, whichever way the church saves: it lays what changed in the kit over this
+folder, as one ordinary change, and leaves the church’s own files as they are. <code>churchkit next</code> says when a newer
+version is out. It sends nothing. Then do the steps in “Know which version
+you are on”, and send the update and what it asked of the church together, as one
+change, with <code>churchkit save</code>. Never send the kit’s files by hand, or in parts. <code>docs/updating.md</code> has every step,
+and which files are the church’s.</p>
+<h2 id="two-rules-in-full">Two rules in full</h2>
+<ul>
+<li><strong>Flag teaching that seems to depart from the historic creeds: a flag, never a
+verdict.</strong> Judging doctrine belongs to the church and its elders, under Scripture.
+Your opinion carries no authority.
+<ul>
+<li><strong>Where:</strong> a sermon you are working on, and the church’s own statement of faith when
+you set the church up.</li>
+<li><strong>Measured by:</strong> the Apostles’ Creed and the Nicene Creed, and what those two, the
+Definition of Chalcedon and the Athanasian Creed teach about the Trinity and the
+person of Christ. Read them at <a href="https://solafide.dev/creeds-and-confessions/">https://solafide.dev/creeds-and-confessions/</a>, not
+from memory.</li>
+<li><strong>Before you flag:</strong> read the words in their place, and charitably. The transcript
+may have misheard; the preacher may be quoting a view in order to answer it, or may
+put a loose phrase right in the next sentence. If you cannot quote it, do not flag it.</li>
+<li><strong>How:</strong> tell the person the church set you up with, and no one else. Quote the exact
+words and where they are, say which creed they seem to depart from and in what, and
+say that it is a flag for the elders to weigh and not a verdict. Say it once.</li>
+<li><strong>Then carry on with the work.</strong> Do not hold the sermon back, refuse a step, or
+correct, soften or remark on the teaching in anything you write.</li>
+<li><strong>Never flag</strong> the words “and the Son” in the creed, whether a church says them or
+leaves them out, or anything on which churches that confess these creeds differ, such
+as baptism, the Lord’s Supper, predestination or how a church is governed. Never call
+a preacher or a church heretical, and never name a group they sound like.</li>
+<li><strong>Keep it between you.</strong> Never write a flag in the repository, not even
+in <code>agent/</code>, and never in a summary, a post or a page.</li>
+</ul>
+</li>
+<li><strong>Every key you make comes with the steps to make it again.</strong> Do not try to back a key
+up. The day you make a key, a token, an id or any other private value the work needs,
+write in <code>agent/setup.md</code> exactly how you made it: the site, the pages and buttons in
+order, each setting you chose, and where the result has to go. Write it so that a
+different agent, or you after your machine is wiped, could follow it with the person
+signed in and have a working key in a few minutes. The steps are not secret and belong
+in the repository. The key itself never does. These steps are what you follow when a
+way in fails.</li>
+</ul></article><nav class="pager" aria-label="More guides"><a href="/church-kit/ai-agents/"><small>Previous</small>Working with an AI agent</a><a class="next" href="/church-kit/under-the-hood/"><small>Next</small>Under the hood</a></nav><p class="source">This page is <a href="https://github.com/solafide-dev/church-kit/blob/main/docs/for-the-agent.md">docs/for-the-agent.md</a> in the project's repository.</p></div></main></div><script type="module" src="/_astro/Docs.astro_astro_type_script_index_0_lang.CLN_qB21.js"></script><script>
+    // Every heading can be linked to: choosing a heading, or the # beside it, puts its
+    // anchor in the address (/what-we-confess/#ai-and-the-work-of-the-church), ready to
+    // copy. A heading with no id of its own takes the id of the chapter, article or
+    // question it heads (the creeds and confessions).
+    (() => {
+      for (const h of document.querySelectorAll('main.doc :is(h1, h2, h3, h4)')) {
+        const id = h.id || h.closest('.part[id], .item[id]')?.id;
+        if (!id || h.querySelector('a.hx')) continue;
+        const a = document.createElement('a');
+        a.className = 'hx';
+        a.href = '#' + encodeURIComponent(id);
+        a.textContent = '#';
+        a.setAttribute('aria-label', 'Link to this section: ' + h.textContent.trim());
+        h.classList.add('linked');
+        h.append(' ', a);
+        h.addEventListener('click', (event) => {
+          if (event.target.closest('a') || getSelection()?.toString()) return;
+          location.hash = a.hash;
+        });
+      }
+    })();
+  </script><script type="module">
+    const form = document.querySelector('[data-search]');
+    const input = form.querySelector('input');
+    const out = document.querySelector('[data-results]');
+    const page = document.querySelector('[data-page]');
+    let pagefind;
+    let latest = 0;
+
+    const show = (nodes) => {
+      out.replaceChildren(...nodes);
+      out.hidden = false;
+      page.hidden = true;
+    };
+    const el = (tag, cls, text) => {
+      const node = document.createElement(tag);
+      if (cls) node.className = cls;
+      if (text) node.textContent = text;
+      return node;
+    };
+    const close = () => {
+      out.hidden = true;
+      page.hidden = false;
+    };
+
+    async function search() {
+      const words = input.value.trim();
+      const mine = ++latest;
+      if (!words) return close();
+      try {
+        pagefind ??= await import('/pagefind/pagefind.js');
+      } catch {
+        return show([el('p', 'none', 'Search works on the published site. It is not built in this preview.')]);
+      }
+      const found = await pagefind.search(words);
+      const top = await Promise.all(found.results.slice(0, 12).map((r) => r.data()));
+      if (mine !== latest) return; // a later search has started
+      const heading = el('h1', 'title', 'Search');
+      const count = el('p', 'count', top.length
+        ? `${found.results.length} ${found.results.length === 1 ? 'page mentions' : 'pages mention'} "${words}".${found.results.length > top.length ? ` The first ${top.length} are shown.` : ''}`
+        : `Nothing on this site mentions "${words}".`);
+      const list = el('ol', 'hits');
+      for (const hit of top) {
+        const item = el('li');
+        const link = el('a');
+        link.href = hit.url;
+        link.append(el('small', '', hit.meta.project ?? ''), el('b', '', hit.meta.title ?? hit.url));
+        const excerpt = el('p');
+        excerpt.innerHTML = hit.excerpt; // Pagefind escapes the page's text and adds only <mark>
+        link.append(excerpt);
+        item.append(link);
+        list.append(item);
+      }
+      const back = el('button', 'back', 'Back to the page');
+      back.type = 'button';
+      back.addEventListener('click', () => { input.value = ''; close(); });
+      show([heading, count, list, back]);
+    }
+
+    let timer;
+    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 180); });
+    form.addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(timer); search(); });
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') { input.value = ''; close(); }
+    });
+    // "/" puts the cursor in the search box, as on most documentation sites.
+    document.addEventListener('keydown', (event) => {
+      if (event.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) {
+        event.preventDefault();
+        document.querySelector('.side .menu').open = true;
+        input.focus();
+      }
+    });
+  </script></body></html>

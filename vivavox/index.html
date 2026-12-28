@@ -1,0 +1,584 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VivaVox · Sola Fide</title><meta name="description" content="A free, small audio recorder for Windows, macOS and Linux with an HTTP API, so a person or another program, such as FreeShow, can start and stop recordings."><meta name="theme-color" content="#070707"><meta name="color-scheme" content="dark"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://beta.solafide.dev/vivavox/"><meta property="og:title" content="VivaVox · Sola Fide"><meta property="og:description" content="A free, small audio recorder for Windows, macOS and Linux with an HTTP API, so a person or another program, such as FreeShow, can start and stop recordings."><meta property="og:url" content="https://beta.solafide.dev/vivavox/"><meta property="og:type" content="website"><link rel="stylesheet" href="/_astro/Mark.C5EacCSS.css"><link rel="stylesheet" href="/_astro/600.3ONRQ5RP.css"><link rel="stylesheet" href="/_astro/Docs.l00b3Ah-.css"></head><body><p class="beta">Draft. The real site is <a href="https://solafide.dev">solafide.dev</a>.</p><header class="top"><a class="brand" href="/"><svg class="mark" viewBox="0 0 100 100" fill="none" stroke-linecap="round" aria-hidden="true"><path class="edge" stroke-width="2" d="M50 4 96 50 50 96 4 50Z"></path><path class="edge" stroke-width="0.8" d="M50 14 86 50 50 86 14 50Z"></path><g stroke-width="2.6"><path class="dim" d="M41.3 67 20.6 55"></path><path class="dim" d="M45 63.3 32 40.8"></path><path class="lit" d="M50 62V24"></path><path class="dim" d="M55 63.3 68 40.8"></path><path class="dim" d="M58.7 67 79.4 55"></path></g></svg><span>Sola Fide</span></a><a class="repo" href="https://github.com/solafide-dev/vivavox">GitHub</a></header><div class="shell"><nav class="side" aria-label="Everything on this site"><details class="menu" open><summary>Menu</summary><form class="search" role="search" data-search><input type="search" name="q" placeholder="Search this site" aria-label="Search this site" autocomplete="off" spellcheck="false"></form><a class="home" href="/documentation/">Documentation</a><details class="proj"><summary>What We Confess</summary><a class="over" href="/what-we-confess/">What We Confess</a><a class="over" href="/creeds-and-confessions/">Creeds and confessions</a><details class="grp"><summary>The creeds</summary><ol><li><a href="/creeds-and-confessions/apostles-creed/">The Apostles&#39; Creed</a></li><li><a href="/creeds-and-confessions/nicene-creed/">The Nicene Creed</a></li><li><a href="/creeds-and-confessions/chalcedonian-definition/">The Definition of Chalcedon</a></li><li><a href="/creeds-and-confessions/athanasian-creed/">The Athanasian Creed</a></li></ol></details><details class="grp"><summary>The Westminster Standards</summary><ol><li><a href="/creeds-and-confessions/westminster-confession/">The Westminster Confession</a></li><li><a href="/creeds-and-confessions/westminster-shorter-catechism/">The Shorter Catechism</a></li><li><a href="/creeds-and-confessions/westminster-larger-catechism/">The Larger Catechism</a></li></ol></details><details class="grp"><summary>The Second London Baptist Confession</summary><ol><li><a href="/creeds-and-confessions/london-baptist-1689/">The London Baptist Confession of 1689</a></li></ol></details><details class="grp"><summary>The Three Forms of Unity</summary><ol><li><a href="/creeds-and-confessions/belgic-confession/">The Belgic Confession</a></li><li><a href="/creeds-and-confessions/heidelberg-catechism/">The Heidelberg Catechism</a></li><li><a href="/creeds-and-confessions/canons-of-dort/">The Canons of Dort</a></li></ol></details></details><details class="proj"><summary>ChurchKit</summary><a class="over" href="/church-kit/">Overview</a><details class="grp"><summary>Start here</summary><ol><li><a href="/church-kit/ideas/">What you could do with it</a></li><li><a href="/church-kit/start/">Start here</a></li><li><a href="/church-kit/ai-agents/">Working with an AI agent</a></li><li><a href="/church-kit/for-the-agent/">For the agent: the details</a></li><li><a href="/church-kit/under-the-hood/">Under the hood</a></li><li><a href="/church-kit/by-yourself/">Set up by yourself</a></li></ol></details><details class="grp"><summary>Sermons every week</summary><ol><li><a href="/church-kit/automate-the-week/">Automate the whole week</a></li><li><a href="/church-kit/early-in-the-week/">Early in the week</a></li><li><a href="/church-kit/from-drive/">The week from a Drive folder</a></li><li><a href="/church-kit/from-a-live-stream/">A sermon video from your live stream</a></li><li><a href="/church-kit/podcast-to-video/">Add video to your podcast</a></li><li><a href="/church-kit/publishing/">Posting your sermons</a></li></ol></details><details class="grp"><summary>Sermons you already have</summary><ol><li><a href="/church-kit/website-from-posts/">A website from what you already post</a></li><li><a href="/church-kit/old-recordings/">Put years of old recordings online</a></li><li><a href="/church-kit/fill-the-gaps/">Fill the gaps</a></li><li><a href="/church-kit/fixing-things/">Fixing things</a></li></ol></details><details class="grp"><summary>Clips</summary><ol><li><a href="/church-kit/clips/">Clips</a></li><li><a href="/church-kit/clips-look/">How a clip looks</a></li><li><a href="/church-kit/clips-in-detail/">Clips in detail</a></li></ol></details><details class="grp"><summary>Sunday services</summary><ol><li><a href="/church-kit/bulletin/">Make a bulletin</a></li><li><a href="/church-kit/orders-of-service/">Orders of service</a></li><li><a href="/church-kit/songs/">Songs</a></li></ol></details><details class="grp"><summary>Branding</summary><ol><li><a href="/church-kit/design-language/">Your church&#39;s look</a></li></ol></details><details class="grp"><summary>People and approvals</summary><ol><li><a href="/church-kit/people/">People</a></li></ol></details><details class="grp"><summary>Everything else you do</summary><ol><li><a href="/church-kit/data-types/">Keeping track of anything else</a></li><li><a href="/church-kit/your-own-flow/">Your own flow</a></li><li><a href="/church-kit/looking-after-flows/">Looking after your flows</a></li><li><a href="/church-kit/custom/">Build your own</a></li><li><a href="/church-kit/reports/">Report a problem, share what you built</a></li></ol></details><details class="grp"><summary>Keep it running</summary><ol><li><a href="/church-kit/on-a-schedule/">Running it on a schedule</a></li><li><a href="/church-kit/saving/">Saving the church&#39;s work</a></li><li><a href="/church-kit/updating/">Updating</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/church-kit/how-it-works/">How it fits together</a></li><li><a href="/church-kit/flows/">Flows</a></li><li><a href="/church-kit/settings/">Settings</a></li><li><a href="/church-kit/providers-and-ways-in/">Providers and ways in</a></li><li><a href="/church-kit/checks/">Checks</a></li><li><a href="/church-kit/data-format/">The data format</a></li><li><a href="/church-kit/tools/">The tools</a></li><li><a href="/church-kit/tasks/">Pieces and tasks</a></li></ol></details><details class="grp"><summary>Services you can connect</summary><ol><li><a href="/church-kit/providers/">The providers</a></li><li><a href="/church-kit/providers/github/">GitHub</a></li><li><a href="/church-kit/providers/github-pages/">GitHub Pages</a></li><li><a href="/church-kit/providers/church-website/">The church&#39;s own website</a></li><li><a href="/church-kit/providers/youtube/">YouTube</a></li><li><a href="/church-kit/providers/spotify/">Spotify</a></li><li><a href="/church-kit/providers/facebook/">Facebook</a></li><li><a href="/church-kit/providers/podcast/">A podcast&#39;s feed</a></li><li><a href="/church-kit/providers/drive/">Google Drive</a></li><li><a href="/church-kit/providers/folder/">A folder</a></li><li><a href="/church-kit/providers/churchtrac/">ChurchTrac</a></li><li><a href="/church-kit/providers/email/">Email</a></li><li><a href="/church-kit/providers/muse-network/">Muse Network</a></li><li><a href="/church-kit/providers/chat/">The agent&#39;s own chat</a></li><li><a href="/church-kit/providers/agent/">The church&#39;s agent</a></li><li><a href="/church-kit/providers/gemini/">Google Gemini</a></li></ol></details><details class="grp"><summary>Under the hood</summary><ol><li><a href="/church-kit/under-the-hood/a-steps-states/">A step&#39;s states and order</a></li><li><a href="/church-kit/under-the-hood/agent-jobs/">A job for the agent, and how its answer is checked</a></li><li><a href="/church-kit/under-the-hood/asking-several-ways/">Asking several ways</a></li><li><a href="/church-kit/under-the-hood/checks/">The checks</a></li><li><a href="/church-kit/under-the-hood/clips/">Clips</a></li><li><a href="/church-kit/under-the-hood/contracts/">Pieces, tasks and tools as contracts</a></li><li><a href="/church-kit/under-the-hood/cutting/">Cutting a sermon from a service</a></li><li><a href="/church-kit/under-the-hood/days/">A day for a post</a></li><li><a href="/church-kit/under-the-hood/designs/">Cards and designs</a></li><li><a href="/church-kit/under-the-hood/done-again/">What is done again when something changes</a></li><li><a href="/church-kit/under-the-hood/every-command/">What every command does</a></li><li><a href="/church-kit/under-the-hood/faults-and-reports/">Faults and reports</a></li><li><a href="/church-kit/under-the-hood/for-the-church-as-a-whole/">Work for the church as a whole</a></li><li><a href="/church-kit/under-the-hood/history-and-sources/">History and who gave what</a></li><li><a href="/church-kit/under-the-hood/how-an-agent-comes-to-the-kit/">How an agent comes to the kit</a></li><li><a href="/church-kit/under-the-hood/how-work-moves/">How work moves</a></li><li><a href="/church-kit/under-the-hood/keys-and-sign-ins/">Keys and sign-ins</a></li><li><a href="/church-kit/under-the-hood/looking-after-flows/">Looking after flows</a></li><li><a href="/church-kit/under-the-hood/make-and-send/">Make and send</a></li><li><a href="/church-kit/under-the-hood/no-answer/">No answer</a></li><li><a href="/church-kit/under-the-hood/own-types-and-tools/">A church&#39;s own types, tools and checks</a></li><li><a href="/church-kit/under-the-hood/owner-and-admins/">The owner and the admins</a></li><li><a href="/church-kit/under-the-hood/people-titles-and-roles/">People, titles and roles</a></li><li><a href="/church-kit/under-the-hood/posting/">Posting, and never twice</a></li><li><a href="/church-kit/under-the-hood/private-and-public/">What is private and what is public</a></li><li><a href="/church-kit/under-the-hood/providers/">Providers, ways in, and falling back</a></li><li><a href="/church-kit/under-the-hood/records-and-files/">Records and files</a></li><li><a href="/church-kit/under-the-hood/reminders-and-schedules/">Reminders and schedules</a></li><li><a href="/church-kit/under-the-hood/saving/">Saving, and GitHub&#39;s own runs</a></li><li><a href="/church-kit/under-the-hood/songs-and-services/">Songs, services and what is made of them</a></li><li><a href="/church-kit/under-the-hood/sound-and-video/">Sound and video</a></li><li><a href="/church-kit/under-the-hood/taking-in-a-version/">Taking in a version</a></li><li><a href="/church-kit/under-the-hood/the-flow-file/">The flow file</a></li><li><a href="/church-kit/under-the-hood/the-life-of-a-question/">The life of a question</a></li><li><a href="/church-kit/under-the-hood/transcribing/">Transcribing</a></li><li><a href="/church-kit/under-the-hood/two-at-once-and-dying/">Two at once, and one that dies</a></li><li><a href="/church-kit/under-the-hood/website/">The sermon website, from the data to online</a></li><li><a href="/church-kit/under-the-hood/what-a-report-leaves-out/">What a report leaves out</a></li><li><a href="/church-kit/under-the-hood/what-an-agent-writes-down/">What an agent writes down</a></li><li><a href="/church-kit/under-the-hood/what-an-update-replaces/">What an update replaces</a></li><li><a href="/church-kit/under-the-hood/what-the-agent-checks-itself/">What the agent checks itself</a></li><li><a href="/church-kit/under-the-hood/what-was-agreed-to/">What was agreed to, and a change that waits</a></li><li><a href="/church-kit/under-the-hood/who-may-ask-for-what/">Who may ask for what</a></li></ol></details><details class="grp"><summary>Under the hood: commands</summary><ol><li><a href="/church-kit/under-the-hood/commands/agree/">churchkit agree</a></li><li><a href="/church-kit/under-the-hood/commands/answer/">churchkit answer</a></li><li><a href="/church-kit/under-the-hood/commands/ask/">churchkit ask</a></li><li><a href="/church-kit/under-the-hood/commands/asked/">churchkit asked</a></li><li><a href="/church-kit/under-the-hood/commands/build/">churchkit build</a></li><li><a href="/church-kit/under-the-hood/commands/check/">churchkit check</a></li><li><a href="/church-kit/under-the-hood/commands/checks/">churchkit checks</a></li><li><a href="/church-kit/under-the-hood/commands/clips/">churchkit clips</a></li><li><a href="/church-kit/under-the-hood/commands/design/">churchkit design</a></li><li><a href="/church-kit/under-the-hood/commands/do/">churchkit do</a></li><li><a href="/church-kit/under-the-hood/commands/edges/">churchkit edges</a></li><li><a href="/church-kit/under-the-hood/commands/fetch/">churchkit fetch</a></li><li><a href="/church-kit/under-the-hood/commands/find/">churchkit find</a></li><li><a href="/church-kit/under-the-hood/commands/flows/">churchkit flows</a></li><li><a href="/church-kit/under-the-hood/commands/go/">churchkit go</a></li><li><a href="/church-kit/under-the-hood/commands/join/">churchkit join</a></li><li><a href="/church-kit/under-the-hood/commands/leave/">churchkit leave</a></li><li><a href="/church-kit/under-the-hood/commands/make/">churchkit make</a></li><li><a href="/church-kit/under-the-hood/commands/map/">churchkit map</a></li><li><a href="/church-kit/under-the-hood/commands/may/">churchkit may</a></li><li><a href="/church-kit/under-the-hood/commands/migrate/">churchkit migrate</a></li><li><a href="/church-kit/under-the-hood/commands/next/">churchkit next</a></li><li><a href="/church-kit/under-the-hood/commands/note/">churchkit note</a></li><li><a href="/church-kit/under-the-hood/commands/pass/">churchkit pass</a></li><li><a href="/church-kit/under-the-hood/commands/people/">churchkit people</a></li><li><a href="/church-kit/under-the-hood/commands/pieces/">churchkit pieces</a></li><li><a href="/church-kit/under-the-hood/commands/place/">churchkit place</a></li><li><a href="/church-kit/under-the-hood/commands/plan/">churchkit plan</a></li><li><a href="/church-kit/under-the-hood/commands/provider/">churchkit provider</a></li><li><a href="/church-kit/under-the-hood/commands/providers/">churchkit providers</a></li><li><a href="/church-kit/under-the-hood/commands/pull/">churchkit pull</a></li><li><a href="/church-kit/under-the-hood/commands/reference/">churchkit reference</a></li><li><a href="/church-kit/under-the-hood/commands/remind/">churchkit remind</a></li><li><a href="/church-kit/under-the-hood/commands/report/">churchkit report</a></li><li><a href="/church-kit/under-the-hood/commands/requests/">churchkit requests</a></li><li><a href="/church-kit/under-the-hood/commands/run/">churchkit run</a></li><li><a href="/church-kit/under-the-hood/commands/save/">churchkit save</a></li><li><a href="/church-kit/under-the-hood/commands/save-order/">churchkit save-order</a></li><li><a href="/church-kit/under-the-hood/commands/send/">churchkit send</a></li><li><a href="/church-kit/under-the-hood/commands/serving/">churchkit serving</a></li><li><a href="/church-kit/under-the-hood/commands/set/">churchkit set</a></li><li><a href="/church-kit/under-the-hood/commands/setup/">churchkit setup</a></li><li><a href="/church-kit/under-the-hood/commands/show/">churchkit show</a></li><li><a href="/church-kit/under-the-hood/commands/skills/">churchkit skills</a></li><li><a href="/church-kit/under-the-hood/commands/songs/">churchkit songs</a></li><li><a href="/church-kit/under-the-hood/commands/start/">churchkit start</a></li><li><a href="/church-kit/under-the-hood/commands/tasks/">churchkit tasks</a></li><li><a href="/church-kit/under-the-hood/commands/tell/">churchkit tell</a></li><li><a href="/church-kit/under-the-hood/commands/tool/">churchkit tool</a></li><li><a href="/church-kit/under-the-hood/commands/tools/">churchkit tools</a></li><li><a href="/church-kit/under-the-hood/commands/transcripts/">churchkit transcripts</a></li><li><a href="/church-kit/under-the-hood/commands/unset/">churchkit unset</a></li><li><a href="/church-kit/under-the-hood/commands/update/">churchkit update</a></li><li><a href="/church-kit/under-the-hood/commands/use/">churchkit use</a></li><li><a href="/church-kit/under-the-hood/commands/version/">churchkit version</a></li><li><a href="/church-kit/under-the-hood/commands/who/">churchkit who</a></li></ol></details><details class="grp"><summary>Under the hood: providers</summary><ol><li><a href="/church-kit/under-the-hood/providers/agent/">The provider agent</a></li><li><a href="/church-kit/under-the-hood/providers/chat/">The provider chat</a></li><li><a href="/church-kit/under-the-hood/providers/church-website/">The provider church-website</a></li><li><a href="/church-kit/under-the-hood/providers/churchtrac/">The provider churchtrac</a></li><li><a href="/church-kit/under-the-hood/providers/drive/">The provider drive</a></li><li><a href="/church-kit/under-the-hood/providers/email/">The provider email</a></li><li><a href="/church-kit/under-the-hood/providers/facebook/">The provider facebook</a></li><li><a href="/church-kit/under-the-hood/providers/folder/">The provider folder</a></li><li><a href="/church-kit/under-the-hood/providers/gemini/">The provider gemini</a></li><li><a href="/church-kit/under-the-hood/providers/github/">The provider github</a></li><li><a href="/church-kit/under-the-hood/providers/github-pages/">The provider github-pages</a></li><li><a href="/church-kit/under-the-hood/providers/muse-network/">The provider muse-network</a></li><li><a href="/church-kit/under-the-hood/providers/podcast/">The provider podcast</a></li><li><a href="/church-kit/under-the-hood/providers/spotify/">The provider spotify</a></li><li><a href="/church-kit/under-the-hood/providers/youtube/">The provider youtube</a></li></ol></details></details><details class="proj"><summary>Sermon Indexer</summary><a class="over" href="/sermon-indexer/">Overview</a><details class="grp"><summary>Getting started</summary><ol><li><a href="/sermon-indexer/beside-what-you-have/">Add it beside what your church already does</a></li><li><a href="/sermon-indexer/online/">Putting it online</a></li></ol></details><details class="grp"><summary>Making it yours</summary><ol><li><a href="/sermon-indexer/look/">Making it look like your church</a></li><li><a href="/sermon-indexer/inside/">Inside the church&#39;s own website</a></li><li><a href="/sermon-indexer/players/">Listening and watching</a></li><li><a href="/sermon-indexer/scripture/">Scripture on the site</a></li><li><a href="/sermon-indexer/sections/">Sections of your own</a></li></ol></details><details class="grp"><summary>Reference</summary><ol><li><a href="/sermon-indexer/data/">The data it reads</a></li><li><a href="/sermon-indexer/form/">The pages without a frame</a></li><li><a href="/sermon-indexer/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Rafters</summary><a class="over" href="/rafters/">Overview</a></details><details class="proj" open><summary>VivaVox</summary><a class="over" href="/vivavox/" aria-current="page">Overview</a><details class="grp" open><summary>Guides</summary><ol><li><a href="/vivavox/freeshow/">Starting and stopping from FreeShow</a></li></ol></details></details><details class="proj"><summary>ExAuditu</summary><a class="over" href="/exauditu/">Overview</a><details class="grp"><summary>The guides</summary><ol><li><a href="/exauditu/getting-started/">Getting started</a></li><li><a href="/exauditu/audio-sources/">Audio sources</a></li><li><a href="/exauditu/speech-engines/">Speech engines</a></li><li><a href="/exauditu/bible-plugin/">The Bible plugin</a></li><li><a href="/exauditu/phrases-plugin/">The Phrases plugin</a></li><li><a href="/exauditu/actions/">Actions</a></li><li><a href="/exauditu/settings-file/">The settings file</a></li><li><a href="/exauditu/command-line/">The command line</a></li><li><a href="/exauditu/writing-a-plugin/">Writing a plugin</a></li><li><a href="/exauditu/troubleshooting/">When something goes wrong</a></li></ol></details><details class="grp"><summary>More</summary><ol><li><a href="/exauditu/readme/">ExAuditu&#39;s guides</a></li><li><a href="/exauditu/reference/plugins/">Plugins and their details</a></li><li><a href="/exauditu/reference/settings/">Every setting</a></li></ol></details></details><details class="proj"><summary>Study</summary><a class="over" href="/about-study/">Overview</a><details class="grp"><summary>Using it</summary><ol><li><a href="/about-study/using/">Using Study</a></li></ol></details><details class="grp"><summary>The data</summary><ol><li><a href="/about-study/sources/">Sources and licenses</a></li><li><a href="/about-study/data/">The data files</a></li></ol></details><details class="grp"><summary>Working on it</summary><ol><li><a href="/about-study/building/">Building Study</a></li></ol></details></details><details class="proj"><summary>Lectern</summary><a class="over" href="/lectern/">Overview</a></details><details class="proj"><summary>Scriptorium</summary><a class="over" href="/scriptorium/">Overview</a></details></details><script>
+        if (matchMedia('(max-width: 52rem)').matches) document.currentScript.previousElementSibling.open = false;
+      </script></nav><main class="doc"><section class="results" data-results hidden aria-live="polite"></section><div data-page><article class="prose landing" data-pagefind-body data-pagefind-meta="project:VivaVox"><p align="center">
+  <img src="https://raw.githubusercontent.com/solafide-dev/vivavox/main/docs/images/banner.png" alt="VivaVox: a simple audio recorder with an HTTP API" width="800">
+</p>
+<h1 id="vivavox">VivaVox</h1>
+<p>VivaVox is a small, free audio recorder from <a href="https://solafide.dev">Sola Fide</a>. It records from an audio input, saves the recording as WAV, FLAC or MP3, and hosts an HTTP API and a small web page, so a person or another program can start and stop recordings. It runs on Windows, macOS and Linux, either as a desktop app with a window and tray icon, or headless from the command line.</p>
+<p>Its main purpose is to be a simple recorder that other software can drive. One example is <a href="https://freeshow.app">FreeShow</a>, which can send a web request when a slide is shown, so the first slide of a sermon can start the recording and the next item can stop it. See <a href="/vivavox/freeshow/">docs/freeshow.md</a>. What happens to a recording afterwards is up to you: VivaVox saves the file, and can call a <a href="#api">webhook</a> to say it is finished.</p>
+<p>The name comes from Luther’s <em>viva vox evangelii</em>, “the living voice of the gospel”.</p>
+<h2 id="what-it-can-do">What it can do</h2>
+<ul>
+<li>Record from any input device the system offers, in mono or stereo, at a chosen sample rate.</li>
+<li>Record chosen inputs of a sound interface, for example only input 1, or inputs 3 and 4 of a mixing desk.</li>
+<li>Show the input level before you record, so you can see the microphone is live.</li>
+<li>Save as WAV, FLAC or MP3, with a file name built from the date and time.</li>
+<li>Clean up the voice as it records, if you turn that on, and keep the raw recording beside it (see <a href="#voice-clean-up">Voice clean-up</a>).</li>
+<li>Start and stop from the web page, the tray menu, or the HTTP API. Starting while already recording, and stopping while idle, do nothing, so a repeated request is harmless.</li>
+<li>Give a recording its name when starting it.</li>
+<li>List, play, download and delete recordings, in the page or over the API, so a program on another computer can fetch the file.</li>
+<li>Stop by itself after a maximum length, and refuse to start when the disk is nearly full.</li>
+<li>Keep a recording usable if the computer loses power or the program is killed (see <a href="#if-a-recording-is-interrupted">If a recording is interrupted</a>).</li>
+<li>Keep its settings in one TOML file, which the web page and the API can both change.</li>
+<li>Call a webhook when a recording starts, finishes or fails.</li>
+<li>Open by itself when you sign in to the computer, waiting in the tray.</li>
+<li>Require an API token, if one is set.</li>
+</ul>
+<h2 id="screenshots">Screenshots</h2>
+<p>The web page, which is the same in the desktop app and in a browser when VivaVox runs headless.</p>
+<table>
+<thead>
+<tr>
+<th>Ready</th>
+<th>Recording</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><img alt="The VivaVox page before recording: the input and its level, and the latest recordings with buttons to play, download and delete" loading="lazy" decoding="async" width="1800" height="1280" src="/_astro/screenshot-idle.DxQsxP65_19ejBn.webp"></td>
+<td><img alt="The VivaVox page while recording, showing the elapsed time, the level and the file being written" loading="lazy" decoding="async" width="1800" height="1280" src="/_astro/screenshot-recording.CgTdH8n8_Z1novvt.webp"></td>
+</tr>
+</tbody>
+</table>
+<p>The settings. The same settings can be changed in <code>config.toml</code> or through the API.</p>
+<p><img alt="The settings in the VivaVox page" loading="lazy" decoding="async" width="1800" height="2030" src="/_astro/screenshot-settings.BNBpEFzc_Z2hMhsp.webp"></p>
+<h2 id="guides">Guides</h2>
+<table>
+<thead>
+<tr>
+<th>Guide</th>
+<th>What it covers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="/vivavox/freeshow/">Starting and stopping from FreeShow</a></td>
+<td>Slide actions that start the recording on the sermon’s first slide and stop it on the next item.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="download">Download</h2>
+<p>Downloads are on the <a href="https://github.com/solafide-dev/vivavox/releases">Releases page</a>. There is one installer per system, and it installs everything: the desktop app (window and tray icon), the command-line program for running headless, and ffmpeg. You do not choose between versions, and there is nothing else to install.</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Download</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><code>.msi</code> or <code>-setup.exe</code></td>
+</tr>
+<tr>
+<td>macOS, Apple silicon</td>
+<td><code>..._aarch64.dmg</code></td>
+</tr>
+<tr>
+<td>macOS, Intel</td>
+<td><code>..._x64.dmg</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>.deb</code>, <code>.AppImage</code> or <code>.rpm</code></td>
+</tr>
+</tbody>
+</table>
+<p>The builds are not code-signed yet, so the system may warn you the first time:</p>
+<ul>
+<li><strong>Windows:</strong> SmartScreen may say “Windows protected your PC”. Choose <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+<li><strong>macOS:</strong> if Gatekeeper says the app cannot be opened because it is from an unidentified developer, right-click (or Control-click) the app and choose <strong>Open</strong>, then <strong>Open</strong> again. Or open <strong>System Settings > Privacy &#x26; Security</strong> and choose <strong>Open Anyway</strong>.</li>
+</ul>
+<p>On Linux, install the <code>.deb</code> with <code>sudo apt install ./VivaVox_*.deb</code> (or the <code>.rpm</code> with your package manager). For the AppImage, make it executable first (<code>chmod +x VivaVox*.AppImage</code>). The desktop app needs WebKitGTK 4.1, which most desktops already have; the <code>.deb</code> and <code>.rpm</code> install it if needed.</p>
+<h2 id="run">Run</h2>
+<p><strong>Desktop app.</strong> Open VivaVox. It lives in the system tray (menu bar on macOS), with Open VivaVox, Start recording, Stop recording and Quit, and shows the web page in a window. Closing the window hides it to the tray; recording and the API carry on. The tray icon has a red dot while VivaVox is recording. Quit from the tray.</p>
+<p><strong>Headless.</strong> The same install includes the command-line program <code>vivavox</code>, which runs the recorder, the API and the web page without a window or tray. Use it on a machine with no desktop, from a service, or over SSH.</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Where the command-line program is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><code>vivavox.exe</code> in the install folder (<code>%LOCALAPPDATA%\VivaVox</code> by default). The installer adds that folder to your PATH, so <code>vivavox</code> works in a new terminal. The desktop app is <code>vivavox-app.exe</code> in the same folder.</td>
+</tr>
+<tr>
+<td>macOS</td>
+<td><code>/Applications/VivaVox.app/Contents/MacOS/vivavox</code>. To call it as <code>vivavox</code>, add an optional link: <code>sudo ln -s /Applications/VivaVox.app/Contents/MacOS/vivavox /usr/local/bin/vivavox</code>.</td>
+</tr>
+<tr>
+<td>Linux, <code>.deb</code> or <code>.rpm</code></td>
+<td><code>/usr/bin/vivavox</code>. The desktop app is <code>/usr/bin/vivavox-app</code>.</td>
+</tr>
+<tr>
+<td>Linux, AppImage</td>
+<td>Inside the AppImage, beside the app. Run the AppImage itself with <code>--headless</code>, or extract it with <code>./VivaVox*.AppImage --appimage-extract</code> and run <code>squashfs-root/usr/bin/vivavox</code>.</td>
+</tr>
+</tbody>
+</table>
+<pre><code>vivavox --headless
+</code></pre>
+<p>It prints the address it listens on, <code>http://127.0.0.1:5111/</code> by default. Open that address in a browser for the same page the desktop app shows, or use the API.</p>
+<p>The desktop app also runs headless by itself when it is started with <code>--headless</code>, or on Linux when there is no display (<code>DISPLAY</code> and <code>WAYLAND_DISPLAY</code> both unset), so it does not fail on a machine without a desktop.</p>
+<p>Other commands:</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>vivavox devices</code></td>
+<td>Lists input devices</td>
+</tr>
+<tr>
+<td><code>vivavox config-path</code></td>
+<td>Prints where the config file is</td>
+</tr>
+<tr>
+<td><code>vivavox show-config</code></td>
+<td>Prints the config, creating it with defaults if it does not exist</td>
+</tr>
+<tr>
+<td><code>--config &#x3C;file></code></td>
+<td>Uses another config file</td>
+</tr>
+<tr>
+<td><code>--fake-audio</code></td>
+<td>Records a generated tone instead of a real input, for trying it without a sound card</td>
+</tr>
+</tbody>
+</table>
+<h3 id="run-at-startup">Run at startup</h3>
+<p><strong>Desktop app.</strong> In Settings, under <strong>This computer</strong>, set <strong>When you sign in</strong> to <strong>Open VivaVox</strong> (<code>start_at_login = true</code>). VivaVox then opens each time you sign in to the computer, in the tray without its window, ready to record. Click the tray icon for the window.</p>
+<p><strong>Headless.</strong> Start <code>vivavox --headless</code> from whatever starts programs on the machine. On Linux that is a systemd user service; on Windows, Task Scheduler.</p>
+<h2 id="configuration">Configuration</h2>
+<p>The config file is <code>config.toml</code> in the system’s config folder for VivaVox:</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><code>%APPDATA%\solafide\VivaVox\config\config.toml</code></td>
+</tr>
+<tr>
+<td>macOS</td>
+<td><code>~/Library/Application Support/dev.solafide.VivaVox/config.toml</code></td>
+</tr>
+<tr>
+<td>Linux</td>
+<td><code>~/.config/vivavox/config.toml</code></td>
+</tr>
+</tbody>
+</table>
+<p><code>VIVAVOX_CONFIG_DIR</code> changes the folder, and <code>--config</code> picks a file directly. The file is created with defaults the first time VivaVox runs.</p>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Default</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>device</code></td>
+<td><code>""</code></td>
+<td>Input device name, as listed by <code>vivavox devices</code> or <code>GET /devices</code>. Empty means the system default.</td>
+</tr>
+<tr>
+<td><code>channels</code></td>
+<td><code>2</code></td>
+<td><code>1</code> (mono) or <code>2</code> (stereo).</td>
+</tr>
+<tr>
+<td><code>input_channels</code></td>
+<td><code>[]</code></td>
+<td>Which of the device’s inputs to record, counted from 1. See <a href="#choosing-inputs">Choosing inputs</a>.</td>
+</tr>
+<tr>
+<td><code>monitor</code></td>
+<td><code>true</code></td>
+<td>Show the input level when not recording too. VivaVox listens to the input for this only while its page is open and can be seen.</td>
+</tr>
+<tr>
+<td><code>sample_rate</code></td>
+<td><code>48000</code></td>
+<td>In Hz, 8000 to 192000. If the device cannot do this rate, VivaVox records at the nearest one it can and converts.</td>
+</tr>
+<tr>
+<td><code>format</code></td>
+<td><code>"wav"</code></td>
+<td><code>"wav"</code>, <code>"flac"</code> or <code>"mp3"</code>.</td>
+</tr>
+<tr>
+<td><code>mp3_bitrate_kbps</code></td>
+<td><code>192</code></td>
+<td>MP3 bit rate: 64, 96, 128, 160, 192, 224, 256 or 320.</td>
+</tr>
+<tr>
+<td><code>voice_cleanup</code></td>
+<td><code>false</code></td>
+<td>Clean up the voice while recording. See <a href="#voice-clean-up">Voice clean-up</a>.</td>
+</tr>
+<tr>
+<td><code>keep_raw</code></td>
+<td><code>true</code></td>
+<td>With <code>voice_cleanup</code> on, also keep the untouched recording, as <code>&#x3C;name>-raw</code>. Does nothing when <code>voice_cleanup</code> is off.</td>
+</tr>
+<tr>
+<td><code>output_dir</code></td>
+<td>Music folder, <code>VivaVox</code> subfolder</td>
+<td>Where recordings are saved.</td>
+</tr>
+<tr>
+<td><code>filename_pattern</code></td>
+<td><code>"{date}-{time}"</code></td>
+<td>File name without extension. <code>{date}</code> is <code>YYYY-MM-DD</code>, <code>{time}</code> is <code>HH-MM-SS</code>, <code>{datetime}</code> is both. If the name is taken, <code>-2</code>, <code>-3</code> and so on are added.</td>
+</tr>
+<tr>
+<td><code>max_minutes</code></td>
+<td><code>180</code></td>
+<td>Stop automatically after this many minutes. <code>0</code> means no limit.</td>
+</tr>
+<tr>
+<td><code>min_free_mb</code></td>
+<td><code>500</code></td>
+<td>Refuse to start if less than this much disk space is free.</td>
+</tr>
+<tr>
+<td><code>bind</code></td>
+<td><code>"127.0.0.1:5111"</code></td>
+<td>Address and port for the API and web page. Use <code>"0.0.0.0:5111"</code> to allow other computers on the network, and set a token if you do. Takes effect after a restart.</td>
+</tr>
+<tr>
+<td><code>token</code></td>
+<td><code>""</code></td>
+<td>If set, every API call must send this token.</td>
+</tr>
+<tr>
+<td><code>webhook_url</code></td>
+<td><code>""</code></td>
+<td>If set, VivaVox sends a JSON POST here when something happens. See <a href="#webhook">Webhook</a>.</td>
+</tr>
+<tr>
+<td><code>webhook_events</code></td>
+<td><code>["recording_finished", "recording_failed"]</code></td>
+<td>Which events are sent: any of <code>"recording_started"</code>, <code>"recording_finished"</code> and <code>"recording_failed"</code>.</td>
+</tr>
+<tr>
+<td><code>start_at_login</code></td>
+<td><code>false</code></td>
+<td>Desktop app: open VivaVox, in the tray, when you sign in. See <a href="#run-at-startup">Run at startup</a>.</td>
+</tr>
+<tr>
+<td><code>ffmpeg_path</code></td>
+<td><code>""</code></td>
+<td>Where ffmpeg is. Empty means: beside the VivaVox program, then on <code>PATH</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>Unknown keys are refused, so a typo is reported rather than ignored. Changes made in the web page or through the API are saved back to this file. If you edit the file by hand while VivaVox is running, restart it.</p>
+<h2 id="choosing-inputs">Choosing inputs</h2>
+<p>A sound interface or mixing desk often has more inputs than the one or two a recording uses. Pick them in the page, under <strong>Records from</strong>, or with <code>input_channels</code>:</p>
+<table>
+<thead>
+<tr>
+<th><code>channels</code></th>
+<th><code>input_channels</code></th>
+<th>What is recorded</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>2</code></td>
+<td><code>[]</code></td>
+<td>The device’s first two inputs, as left and right. A device with one input is recorded on both sides.</td>
+</tr>
+<tr>
+<td><code>2</code></td>
+<td><code>[3, 4]</code></td>
+<td>Input 3 as left, input 4 as right.</td>
+</tr>
+<tr>
+<td><code>2</code></td>
+<td><code>[1]</code></td>
+<td>Input 1 on both sides. Use this when a microphone is plugged into the first input of a two-input interface, so the recording is not silent on one side.</td>
+</tr>
+<tr>
+<td><code>1</code></td>
+<td><code>[]</code></td>
+<td>All the device’s inputs, mixed.</td>
+</tr>
+<tr>
+<td><code>1</code></td>
+<td><code>[1]</code></td>
+<td>Input 1 only.</td>
+</tr>
+<tr>
+<td><code>1</code></td>
+<td><code>[1, 2, 5]</code></td>
+<td>Those inputs, mixed.</td>
+</tr>
+</tbody>
+</table>
+<p><code>GET /devices</code> says how many inputs each device has. Naming an input the device does not have stops the recording from starting, with a message saying so.</p>
+<h2 id="voice-clean-up">Voice clean-up</h2>
+<p>Voice clean-up is off unless you turn it on, with <strong>Clean up the voice</strong> in the settings or <code>voice_cleanup = true</code>. It is meant for speech, and it will spoil music: leave it off if you record singing. While recording, it:</p>
+<ol>
+<li>cuts rumble below the voice (under 80 Hz);</li>
+<li>takes out steady background noise, such as fans and hiss, with <a href="https://jmvalin.ca/demo/rnnoise/">RNNoise</a>;</li>
+<li>gently evens out loud and quiet passages;</li>
+<li>holds back sudden peaks so they do not distort.</li>
+</ol>
+<p>It does not make the recording louder, and it can come out a little quieter; set the loudness when you prepare the recording for publishing.</p>
+<p>The cleaned recording has the usual name, for example <code>2026-12-20-10-30-00.wav</code>. Unless you set <code>keep_raw = false</code>, the untouched recording is saved beside it as <code>2026-12-20-10-30-00-raw.wav</code>, in the same format, so you can go back to it if the clean-up does not sound right. Two files take twice the space: in stereo WAV at 48 kHz, about 1.4 GB an hour instead of 0.7 GB. A program that watches the recordings folder will see both files, and should skip names ending in <code>-raw</code>.</p>
+<p>If the clean-up cannot run, for example because <code>ffmpeg_path</code> points to an ffmpeg without the filters it needs, VivaVox records without it and shows a warning, so the recording is not lost.</p>
+<h2 id="api">API</h2>
+<p>All responses are JSON. If <code>token</code> is set, send it as <code>Authorization: Bearer &#x3C;token></code> or as <code>?token=&#x3C;token></code>.</p>
+<table>
+<thead>
+<tr>
+<th>Request</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>GET /status</code></td>
+<td>The current state: <code>state</code> (<code>idle</code> or <code>recording</code>), <code>recording</code>, <code>file</code>, <code>started_at</code>, <code>elapsed_seconds</code>, <code>level</code> (0 to 1), <code>device</code>, <code>format</code>, <code>monitoring</code> (the input is open only to show its level), <code>input_error</code> (why it could not be opened for that), <code>desktop</code> (the desktop app, not headless), <code>last_recording</code>, <code>last_error</code>.</td>
+</tr>
+<tr>
+<td><code>POST /start</code> or <code>GET /start</code></td>
+<td>Starts recording. If already recording, does nothing. Returns <code>{"started": true/false, "status": {...}}</code>. <code>409</code> if it cannot start (no device, disk nearly full, ffmpeg missing).</td>
+</tr>
+<tr>
+<td><code>/start?name=&#x3C;name></code></td>
+<td>Starts recording under that file name, in place of <code>filename_pattern</code>, for this one recording. The name can use <code>{date}</code>, <code>{time}</code> and <code>{datetime}</code>, and takes no extension. A JSON body <code>{"name": "..."}</code> does the same. <code>422</code> if the name cannot be a file name.</td>
+</tr>
+<tr>
+<td><code>POST /stop</code> or <code>GET /stop</code></td>
+<td>Stops recording and finishes the file. If idle, does nothing. Returns <code>{"stopped": true/false, "recording": {...} or null, "status": {...}}</code>.</td>
+</tr>
+<tr>
+<td><code>GET /devices</code></td>
+<td><code>{"devices": [{"name", "is_default", "channels", "sample_rates"}]}</code></td>
+</tr>
+<tr>
+<td><code>GET /recordings</code></td>
+<td><code>{"recordings": [{"name", "path", "size_bytes", "modified", "partial"}]}</code>, newest first.</td>
+</tr>
+<tr>
+<td><code>GET /recordings/&#x3C;name></code></td>
+<td>The recording itself, by its <code>name</code> from the list. A <code>Range</code> header fetches part of it. <code>404</code> if there is no such recording.</td>
+</tr>
+<tr>
+<td><code>DELETE /recordings/&#x3C;name></code></td>
+<td>Deletes that recording. <code>409</code> if it is the one being made now.</td>
+</tr>
+<tr>
+<td><code>GET /config</code></td>
+<td>The config, plus <code>config_path</code>.</td>
+</tr>
+<tr>
+<td><code>PATCH /config</code></td>
+<td>Changes only the fields sent, for example <code>{"format": "mp3"}</code>.</td>
+</tr>
+<tr>
+<td><code>PUT /config</code></td>
+<td>Replaces the config; fields left out go back to their defaults.</td>
+</tr>
+<tr>
+<td><code>WS /events</code></td>
+<td>A websocket. Sends <code>{"type": "state", "status": {...}}</code> on connect and whenever recording starts or stops, <code>{"type": "level", "level": 0.42}</code> about ten times a second while recording (and while idle, if <code>monitor</code> is on), <code>{"type": "finished", "recording": {...}}</code>, and <code>{"type": "config"}</code> when a setting changes.</td>
+</tr>
+<tr>
+<td><code>GET /</code></td>
+<td>The web page.</td>
+</tr>
+</tbody>
+</table>
+<p>A config change that is not valid returns <code>422</code> with a list of <code>problems</code>. A missing or wrong token returns <code>401</code>.</p>
+<p>Examples:</p>
+<pre><code>curl http://127.0.0.1:5111/start
+curl -g "http://127.0.0.1:5111/start?name=sermon-{date}"    # -g: leave the braces alone
+curl http://127.0.0.1:5111/status
+curl http://127.0.0.1:5111/stop
+curl -O http://127.0.0.1:5111/recordings/sermon-2026-12-20.wav
+curl -X DELETE http://127.0.0.1:5111/recordings/sermon-2026-12-20.wav
+curl -X PATCH http://127.0.0.1:5111/config -H "Content-Type: application/json" -d '{"format": "flac"}'
+</code></pre>
+<h3 id="webhook">Webhook</h3>
+<p>When <code>webhook_url</code> is set, VivaVox sends a JSON POST there for each event named in <code>webhook_events</code>:</p>
+<table>
+<thead>
+<tr>
+<th><code>event</code></th>
+<th>When</th>
+<th>What comes with it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>recording_started</code></td>
+<td>A recording has started. Not sent unless you add it to <code>webhook_events</code>.</td>
+<td><code>recording</code>: <code>path</code>, <code>name</code>, <code>format</code>, <code>started_at</code>, <code>voice_cleanup</code>, <code>raw_path</code>.</td>
+</tr>
+<tr>
+<td><code>recording_finished</code></td>
+<td>A recording has ended and its file is complete.</td>
+<td><code>recording</code>, as below.</td>
+</tr>
+<tr>
+<td><code>recording_failed</code></td>
+<td>A recording could not start, or ended by itself because something went wrong, such as the device being unplugged.</td>
+<td><code>error</code>, and <code>recording</code>: what was saved, as below, or <code>null</code> if nothing was.</td>
+</tr>
+</tbody>
+</table>
+<p>A finished recording:</p>
+<pre><code class="language-json">{
+  "event": "recording_finished",
+  "recording": {
+    "path": "...",
+    "name": "2026-12-20-10-30-00.wav",
+    "format": "wav",
+    "started_at": "...",
+    "finished_at": "...",
+    "duration_seconds": 2410.3,
+    "size_bytes": 463000000,
+    "reason": "requested",
+    "error": null,
+    "voice_cleanup": false,
+    "raw_path": null,
+    "warning": null
+  }
+}
+</code></pre>
+<p><code>reason</code> is <code>requested</code>, <code>max_length</code> or <code>shutdown</code>, and <code>error</code> in a <code>recording_failed</code>. <code>voice_cleanup</code> says whether the file at <code>path</code> was cleaned up, <code>raw_path</code> is the raw recording if one was kept, and <code>warning</code> says why the clean-up was skipped, if it was. <code>POST /stop</code> returns the same <code>recording</code>.</p>
+<h2 id="if-a-recording-is-interrupted">If a recording is interrupted</h2>
+<p>If the input device stops working during a recording (it is unplugged, say), VivaVox closes the recording, keeps what was recorded up to then, and shows the reason.</p>
+<p>While recording, the file is written as <code>&#x3C;name>.part.&#x3C;ext></code> and renamed to <code>&#x3C;name>.&#x3C;ext></code> when the recording stops. A raw recording kept by the voice clean-up is treated the same way.</p>
+<ul>
+<li>If VivaVox itself is killed or crashes, ffmpeg sees its input close and finishes the file normally.</li>
+<li>If the computer loses power, or ffmpeg is killed, the <code>.part</code> file is left behind. The next time VivaVox starts, it repairs the file and renames it. WAV files have their header sizes fixed from the file’s length; FLAC and MP3 are made of separate frames, so a cut-off file still plays up to where it ends.</li>
+</ul>
+<p>WAV is the default because it is the simplest to recover.</p>
+<h2 id="build-from-source">Build from source</h2>
+<p>You need Rust (stable) and, for the desktop app, the <a href="https://v2.tauri.app/start/prerequisites/">Tauri prerequisites</a> for your system.</p>
+<pre><code>git clone https://github.com/solafide-dev/vivavox
+cd vivavox
+scripts/fetch-ffmpeg.sh x86_64-unknown-linux-gnu        # the bundled ffmpeg, for your target
+scripts/bundle-cli.sh x86_64-unknown-linux-gnu          # the command-line program the installers carry
+cargo tauri build                                      # desktop app and installers
+</code></pre>
+<p>Run the tests with <code>cargo test --workspace</code>. They use a generated tone, so no sound card is needed, and <code>ffprobe</code> to check the files.</p>
+<h2 id="license">License</h2>
+<p>VivaVox is MIT licensed; see <a href="https://github.com/solafide-dev/vivavox/blob/main/LICENSE">LICENSE</a>.</p>
+<p>The downloads bundle ffmpeg as a separate program that VivaVox runs. The Windows and Linux downloads include an LGPL build of ffmpeg from <a href="https://github.com/BtbN/FFmpeg-Builds">BtbN/FFmpeg-Builds</a>, and its license text is included. The macOS downloads include a GPL build from <a href="https://ffmpeg.martin-riedl.de/">ffmpeg.martin-riedl.de</a>. ffmpeg’s source is available from <a href="https://ffmpeg.org/download.html">ffmpeg.org</a> and from those build projects.</p>
+<p>The voice clean-up uses a trained noise model from <a href="https://github.com/GregorR/rnnoise-models">GregorR/rnnoise-models</a>, whose author states it is not subject to copyright.</p></article><p class="source">This page is <a href="https://github.com/solafide-dev/vivavox/blob/main/README.md">README.md</a> in the project's repository.</p></div></main></div><script type="module" src="/_astro/Docs.astro_astro_type_script_index_0_lang.CLN_qB21.js"></script><script>
+    // Every heading can be linked to: choosing a heading, or the # beside it, puts its
+    // anchor in the address (/what-we-confess/#ai-and-the-work-of-the-church), ready to
+    // copy. A heading with no id of its own takes the id of the chapter, article or
+    // question it heads (the creeds and confessions).
+    (() => {
+      for (const h of document.querySelectorAll('main.doc :is(h1, h2, h3, h4)')) {
+        const id = h.id || h.closest('.part[id], .item[id]')?.id;
+        if (!id || h.querySelector('a.hx')) continue;
+        const a = document.createElement('a');
+        a.className = 'hx';
+        a.href = '#' + encodeURIComponent(id);
+        a.textContent = '#';
+        a.setAttribute('aria-label', 'Link to this section: ' + h.textContent.trim());
+        h.classList.add('linked');
+        h.append(' ', a);
+        h.addEventListener('click', (event) => {
+          if (event.target.closest('a') || getSelection()?.toString()) return;
+          location.hash = a.hash;
+        });
+      }
+    })();
+  </script><script type="module">
+    const form = document.querySelector('[data-search]');
+    const input = form.querySelector('input');
+    const out = document.querySelector('[data-results]');
+    const page = document.querySelector('[data-page]');
+    let pagefind;
+    let latest = 0;
+
+    const show = (nodes) => {
+      out.replaceChildren(...nodes);
+      out.hidden = false;
+      page.hidden = true;
+    };
+    const el = (tag, cls, text) => {
+      const node = document.createElement(tag);
+      if (cls) node.className = cls;
+      if (text) node.textContent = text;
+      return node;
+    };
+    const close = () => {
+      out.hidden = true;
+      page.hidden = false;
+    };
+
+    async function search() {
+      const words = input.value.trim();
+      const mine = ++latest;
+      if (!words) return close();
+      try {
+        pagefind ??= await import('/pagefind/pagefind.js');
+      } catch {
+        return show([el('p', 'none', 'Search works on the published site. It is not built in this preview.')]);
+      }
+      const found = await pagefind.search(words);
+      const top = await Promise.all(found.results.slice(0, 12).map((r) => r.data()));
+      if (mine !== latest) return; // a later search has started
+      const heading = el('h1', 'title', 'Search');
+      const count = el('p', 'count', top.length
+        ? `${found.results.length} ${found.results.length === 1 ? 'page mentions' : 'pages mention'} "${words}".${found.results.length > top.length ? ` The first ${top.length} are shown.` : ''}`
+        : `Nothing on this site mentions "${words}".`);
+      const list = el('ol', 'hits');
+      for (const hit of top) {
+        const item = el('li');
+        const link = el('a');
+        link.href = hit.url;
+        link.append(el('small', '', hit.meta.project ?? ''), el('b', '', hit.meta.title ?? hit.url));
+        const excerpt = el('p');
+        excerpt.innerHTML = hit.excerpt; // Pagefind escapes the page's text and adds only <mark>
+        link.append(excerpt);
+        item.append(link);
+        list.append(item);
+      }
+      const back = el('button', 'back', 'Back to the page');
+      back.type = 'button';
+      back.addEventListener('click', () => { input.value = ''; close(); });
+      show([heading, count, list, back]);
+    }
+
+    let timer;
+    input.addEventListener('input', () => { clearTimeout(timer); timer = setTimeout(search, 180); });
+    form.addEventListener('submit', (event) => { event.preventDefault(); clearTimeout(timer); search(); });
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape') { input.value = ''; close(); }
+    });
+    // "/" puts the cursor in the search box, as on most documentation sites.
+    document.addEventListener('keydown', (event) => {
+      if (event.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) {
+        event.preventDefault();
+        document.querySelector('.side .menu').open = true;
+        input.focus();
+      }
+    });
+  </script></body></html>
