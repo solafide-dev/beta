@@ -32,8 +32,8 @@ judgment or a pair of hands. People decide what goes out.</p>
 <ol>
 <li><strong>Which steps are ready?</strong> A step is ready when every step with an arrow into it is done.</li>
 <li><strong>Whose move is each one?</strong> The tool says: code, the agent, or a person.</li>
-<li><strong>Who takes it?</strong> Code steps start in the background. The agent’s steps line up in its queue. Each step is marked as taken before
-anyone begins it, so nothing is done twice.</li>
+<li><strong>Who takes it?</strong> ChurchKit does the code steps itself. The rest line up as tasks. Each one is marked as taken before anyone
+begins it, so nothing is done twice.</li>
 </ol>
 <p>Here is one flow at two moments. Gray is done. Blue is ready, and code takes it. Green is ready, and the agent takes it. A dashed box isn’t ready yet.</p>
 <p><strong>The transcript is done:</strong></p>
@@ -94,35 +94,38 @@ anyone begins it, so nothing is done twice.</li>
   class Y,F agent
   class A,PY,PF,PW later
 </code></pre>
-<p>Finishing the picture made the video ready. Code starts on the video while the agent goes on to the YouTube text. Nobody planned
-that overlap. The arrows made it happen. The question to the pastor stays closed until the picture and all three texts are done.</p>
-<h3 id="code-keeps-going-while-the-agent-works">Code keeps going while the agent works</h3>
-<p><code>churchkit go</code> starts the code steps in the background and stays to watch them. As soon as there’s a task for the agent, it hands that over. The
-agent does it and runs <code>churchkit answer</code>, which saves the answer and either hands over the next task or goes back to watching.</p>
+<p>Finishing the picture made the video ready. Nobody had to plan that. The arrows made it happen. The question to the pastor stays closed
+until the picture and all three texts are done.</p>
+<h3 id="when-a-step-needs-an-ai">When a step needs an AI</h3>
+<p>ChurchKit first does everything code can do. Then it looks at the tasks that are left, and asks one question about each: <strong>is there a helper that can do
+this?</strong></p>
 <pre><code class="language-mermaid">flowchart TD
-  watch["The command watches&#x3C;br>the background work"]
-  fine{"Is it still&#x3C;br>running?"}
-  restart["Start it again,&#x3C;br>from the step it was on"]
-  task{"Is there a task&#x3C;br>for the agent?"}
-  hand["Hand it over"]
+  code["Do everything&#x3C;br>code can do"]
+  left{"Is a task left&#x3C;br>that needs an AI?"}
+  helper{"Can a helper&#x3C;br>do it?"}
+  give["Give it to the helper&#x3C;br>and carry on"]
+  stop["Stop, and hand it&#x3C;br>to the agent"]
   answer["The agent does it and&#x3C;br>runs churchkit answer"]
+  over(["Done, or waiting&#x3C;br>on a person"])
 
-  watch --> fine
-  fine -->|no| restart
-  restart --> watch
-  fine -->|yes| task
-  task -->|not yet| watch
-  task -->|yes| hand
-  hand --> answer
-  answer --> watch
+  code --> left
+  left -->|no| over
+  left -->|yes| helper
+  helper -->|yes| give
+  helper -->|no| stop
+  stop --> answer
+  give --> code
+  answer --> code
 </code></pre>
-<p>So a long step, like transcribing a sermon, is never left alone. Either the command is watching it, or the agent is busy with a task and comes
-right back. If the background work has stopped for any reason, ChurchKit notices and starts it again.</p>
-<p>The command ends when everything is done, or when all that’s left is waiting on a person. Some agents can’t leave a command running for long. For
-those, it stops after a set time and says to run <code>churchkit go</code> again. Nothing is lost in between.</p>
-<p>A question to a person doesn’t hold up the queue. It’s one open question among the rest.</p>
-<p>Results are saved one at a time, so two things that finish in the same second can’t overwrite each other. Everything ChurchKit needs to
-continue is in the church’s own folder, not in the running program.</p>
+<p><strong>Without a helper, ChurchKit and the agent take turns.</strong> <code>churchkit go</code> stops and hands over a task. The agent does it and runs <code>churchkit answer</code>. If more tasks
+are waiting, it gets the next one right away. When there are none left, code takes its next turn. This works with every agent, because all it takes is running a
+command, following instructions and running another command.</p>
+<p><strong>With a helper, nothing has to stop.</strong> ChurchKit gives the task to the helper and goes on with the other steps. When the answer comes in, it’s checked like any
+other, and whatever it makes ready comes next.</p>
+<p>A church can start without helpers and add one later. The flow stays the same.</p>
+<p>A question to a person doesn’t hold up anything else. ChurchKit goes on with the steps that don’t depend on the answer.</p>
+<p>If the computer restarts, the next <code>churchkit go</code> picks up where it stopped, and the step that was running is done over. Everything it needs for that is in the
+church’s own folder.</p>
 <h2 id="who-does-what">Who does what</h2>
 <p><strong>ChurchKit is the program.</strong> It knows the order of the steps, what each one needs, who has to approve what, and what has already gone out. It
 never guesses, and it does the same thing the same way every week.</p>
@@ -139,14 +142,14 @@ piece of work at a time, with exact instructions. It never looks at the graph to
   agent -->|runs| kit
   kit -->|starts, for one task| helper
 </code></pre>
-<p><strong>The agent runs ChurchKit.</strong> A church has one. It’s always there, in a chat or on a schedule. It works through its queue, and it’s the
+<p><strong>The agent runs ChurchKit.</strong> A church has one. It’s always there, in a chat or on a schedule. It works through the tasks it’s handed, and it’s the
 one that talks to people.</p>
-<p><strong>ChurchKit runs a helper.</strong> A helper is started with one task and is gone when the task is done. It never talks to people. A church can have none, one, or
-several working at the same time. A helper reached through an API can only think: text goes in, and text comes out. One on the command line can also work with
-files, and some can use a browser.</p>
-<p>Both get the same tasks, in the same form, and their answers are checked the same way. If a helper can’t do a task, it goes back into the agent’s
-queue. So nothing depends on having a helper. It can make some work faster, or take work off an agent that’s close to its weekly limit.
-The church chooses which tasks go to a helper, such as writing summaries.</p>
+<p><strong>ChurchKit runs a helper.</strong> A helper gets one task and is gone when the task is done. It never talks to people. A church can have none, one, or
+several working at the same time. What each one can do is different. A model reached through an API can only think: text goes in, and text comes out. An AI on
+the command line can also work with files. Some agents can start workers of their own, and those can be helpers too.</p>
+<p>Both get the same tasks, in the same form, and their answers are checked the same way. If a helper can’t do a task, it goes to the agent. So
+nothing depends on having a helper. It can make some work faster, or take work off an agent that’s close to its weekly limit. The church chooses
+which tasks go to a helper, such as writing summaries.</p>
 <p>A helper is a provider, like the others below, and the church has to connect it first. Some cost money, and an API sends the church’s words to
 another company. ChurchKit says both before the church turns one on.</p>
 <h2 id="the-parts">The parts</h2>
