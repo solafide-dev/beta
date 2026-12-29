@@ -27,14 +27,108 @@ judgment or a pair of hands. People decide what goes out.</p>
   yes -->|yes| outbox
   outbox --> place
 </code></pre>
-<p>After each step, ChurchKit picks the next one, until nothing is left that can be done. Steps that don’t depend on each other don’t wait for
-each other. If one is stuck, the rest go on.</p>
+<h2 id="how-it-knows-whats-next">How it knows what’s next</h2>
+<p>A flow is a graph. Every time anything finishes, ChurchKit asks the same three questions:</p>
+<ol>
+<li><strong>Which steps are ready?</strong> A step is ready when every step with an arrow into it is done.</li>
+<li><strong>Whose move is each one?</strong> The tool says: code, the agent, or a person.</li>
+<li><strong>Who takes it?</strong> Code steps start in the background. The agent’s steps line up in its queue. Each step is marked as taken before
+anyone begins it, so nothing is done twice.</li>
+</ol>
+<p>Here is one flow at two moments. Gray is done. Blue is ready, and code takes it. Green is ready, and the agent takes it. A dashed box isn’t ready yet.</p>
+<p><strong>The transcript is done:</strong></p>
+<pre><code class="language-mermaid">flowchart LR
+  T["Transcribe"]
+  S["Subtitles"]
+  P["Picture"]
+  W["Website text"]
+  Y["YouTube text"]
+  F["Facebook text"]
+  V["Video"]
+  A["Ask the pastor"]
+  PY["Post to YouTube"]
+  PF["Post to Facebook"]
+  PW["Update website"]
+
+  T --> S &#x26; P &#x26; W &#x26; Y &#x26; F
+  P --> V
+  P &#x26; W &#x26; Y &#x26; F --> A
+  S &#x26; V &#x26; A --> PY
+  A --> PF &#x26; PW
+
+  classDef done fill:#5b6270,stroke:#5b6270,color:#fff
+  classDef code fill:#2f6fdb,stroke:#2f6fdb,color:#fff
+  classDef agent fill:#15805a,stroke:#15805a,color:#fff
+  classDef later fill:transparent,stroke:#888,color:#aaa,stroke-dasharray:4 3
+  class T done
+  class S code
+  class P,W,Y,F agent
+  class V,A,PY,PF,PW later
+</code></pre>
+<p><strong>The agent has finished the picture and the website text:</strong></p>
+<pre><code class="language-mermaid">flowchart LR
+  T["Transcribe"]
+  S["Subtitles"]
+  P["Picture"]
+  W["Website text"]
+  Y["YouTube text"]
+  F["Facebook text"]
+  V["Video"]
+  A["Ask the pastor"]
+  PY["Post to YouTube"]
+  PF["Post to Facebook"]
+  PW["Update website"]
+
+  T --> S &#x26; P &#x26; W &#x26; Y &#x26; F
+  P --> V
+  P &#x26; W &#x26; Y &#x26; F --> A
+  S &#x26; V &#x26; A --> PY
+  A --> PF &#x26; PW
+
+  classDef done fill:#5b6270,stroke:#5b6270,color:#fff
+  classDef code fill:#2f6fdb,stroke:#2f6fdb,color:#fff
+  classDef agent fill:#15805a,stroke:#15805a,color:#fff
+  classDef later fill:transparent,stroke:#888,color:#aaa,stroke-dasharray:4 3
+  class T,S,P,W done
+  class V code
+  class Y,F agent
+  class A,PY,PF,PW later
+</code></pre>
+<p>Finishing the picture made the video ready. Code starts on the video while the agent goes on to the YouTube text. Nobody planned
+that overlap. The arrows made it happen. The question to the pastor stays closed until the picture and all three texts are done.</p>
+<h3 id="code-keeps-going-while-the-agent-works">Code keeps going while the agent works</h3>
+<p><code>churchkit go</code> starts the code steps in the background and gives the agent its first task. Each <code>churchkit answer</code> saves the answer and
+hands back the next task right away. When the agent’s queue is empty and code is still working, the command waits a few minutes, and then either
+hands over the next task or says to run <code>churchkit go</code> again.</p>
+<p>A question to a person doesn’t hold up the queue. It’s one open question among the rest.</p>
+<p>If the background process stops, because the computer restarted or for any other reason, the next <code>churchkit go</code> starts it again. The
+step it was on is done over. Results are saved one at a time, so two things that finish in the same second can’t overwrite
+each other.</p>
 <h2 id="who-does-what">Who does what</h2>
 <p><strong>ChurchKit is the program.</strong> It knows the order of the steps, what each one needs, who has to approve what, and what has already gone out. It
 never guesses, and it does the same thing the same way every week.</p>
 <p><strong>The agent does what a program can’t.</strong> It writes a summary, designs a card, uses a website, or carries a message to someone. It gets one small
-piece of work at a time, with exact instructions.</p>
+piece of work at a time, with exact instructions. It never looks at the graph to choose for itself.</p>
 <p><strong>People decide.</strong> They give the title, approve the picture, or say what’s wrong with it. The agent never says yes for them.</p>
+<h3 id="agents-and-helpers">Agents and helpers</h3>
+<p>An AI can have two very different places in ChurchKit. The difference isn’t which product it is. It’s who starts whom.</p>
+<pre><code class="language-mermaid">flowchart TD
+  agent["&#x3C;b>The agent&#x3C;/b>&#x3C;br>Muse, GrokBot"]
+  kit["ChurchKit"]
+  helper["&#x3C;b>A helper&#x3C;/b>&#x3C;br>an AI on the command line,&#x3C;br>or a model's API"]
+
+  agent -->|runs| kit
+  kit -->|starts, for one task| helper
+</code></pre>
+<p><strong>The agent runs ChurchKit.</strong> A church has one. It’s always there, in a chat or on a schedule. It works through its queue, and it’s the
+one that talks to people.</p>
+<p><strong>ChurchKit runs a helper.</strong> A helper is started with one task and is gone when the task is done. It never talks to people. A church can have none, one, or
+several working at the same time. A helper reached through an API can only think: text goes in, and text comes out. One on the command line can also work with
+files, and some can use a browser.</p>
+<p>Both get the same tasks, in the same form, and their answers are checked the same way. If a helper can’t do a task, it goes back into the agent’s
+queue. So nothing depends on having a helper. It only makes some work faster.</p>
+<p>A helper is a provider, like the others below, and the church has to connect it first. Some cost money, and an API sends the church’s words to
+another company. ChurchKit says both before the church turns one on.</p>
 <h2 id="the-parts">The parts</h2>
 <p>These are the words the rest of the guides use. Each one means one thing.</p>
 <pre><code class="language-mermaid">flowchart TD
@@ -54,8 +148,7 @@ piece of work at a time, with exact instructions.</p>
 <h3 id="flow">Flow</h3>
 <p>What a church wants done, as steps. A flow says which steps there are, which ones have to come first, and how each tool is set. The church
 owns its flows. ChurchKit comes with examples, and doesn’t pick one for you.</p>
-<p>A flow isn’t a list to work down. It’s a graph: each step names the steps it comes after. That’s how ChurchKit knows that
-the video can be made while the posts are being written, and that neither may go out before the pastor’s yes.</p>
+<p>Each step names the steps it comes after. Those are the arrows in the graph above.</p>
 <h3 id="tool">Tool</h3>
 <p>Does one step. It has a <strong>tool contract</strong> that says what goes in and what comes out, and ChurchKit checks both.</p>
 <p>From the outside, every tool looks the same: something goes in, and one result comes out. On the inside, a tool can have steps of its own. Some are
